@@ -1,5 +1,25 @@
 [
   {
+    "uid": "vanshb03:106cd4a6-03be-43d8-b43f-48655a7c5711",
+    "source": "vanshb03",
+    "company": "Wyvern",
+    "title": "Data Science Intern",
+    "category": "Software",
+    "locations": [
+      "Remote",
+      "Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "url": "https://go.vansh.nyc/1M8",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1795713816,
+    "first_seen": 1795974039,
+    "emailed": true
+  },
+  {
     "uid": "pittcsc:f2a2ded2-d68e-48f3-93f7-97c6a629d121",
     "source": "pittcsc",
     "company": "Onto Innovation",
@@ -132951,7 +132971,7 @@
     ],
     "url": "https://go.vansh.nyc/VF",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793110276,
     "first_seen": 1793118512,
     "emailed": true
