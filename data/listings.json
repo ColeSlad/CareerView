@@ -1,5 +1,570 @@
 [
   {
+    "uid": "simplify:432e60f0-f4e4-4063-bb04-172b596b03a8",
+    "source": "simplify",
+    "company": "Nucor",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Rock Hill, SC"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796025313,
+    "first_seen": 1796039597,
+    "emailed": true
+  },
+  {
+    "uid": "simplify:e9b7ba96-1fa9-4822-a207-495549d58286",
+    "source": "simplify",
+    "company": "Dymon Asia Capital",
+    "title": "Quantitative Research Intern - Systematic Futures",
+    "category": "Quant",
+    "locations": [
+      "London, UK",
+      "Singapore"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796009332,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:e84c9944-c428-4580-a943-cb580209929f",
+    "source": "simplify",
+    "company": "Dymon Asia Capital",
+    "title": "Quantitative Engineering & Data Internship - Systematic Futures",
+    "category": "Quant",
+    "locations": [
+      "London, UK",
+      "Singapore"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796009578,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:01fb0906-c350-482e-85ac-e0dc2c16dab9",
+    "source": "simplify",
+    "company": "Live Nation Entertainment",
+    "title": "Strategy and Analytics Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Beverly Hills, CA"
+    ],
+    "terms": [
+      "Spring 2027"
+    ],
+    "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1795996800,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:6ee7b98c-ff40-48fa-9739-71119f369879",
+    "source": "pittcsc",
+    "company": "Rogers Behavioral Health",
+    "title": "Therapist \u2013 PHP/Iop",
+    "category": "Software",
+    "locations": [
+      "Brown Deer, WI"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://rogersbh.wd1.myworkdayjobs.com/rbhcareer/job/Brown-Deer-Area/Therapist---PHP-IOP---PRN_R6262",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775295357,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:118e6b90-16a8-45d0-9591-bb56963d862d",
+    "source": "pittcsc",
+    "company": "Magna",
+    "title": "Manufacturing Execution Systems \u2013 Intern/Co-op - Manufacturing Execution Systems",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Oakville, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Milton-Ontario-CA/Manufacturing-Execution-Systems--MES--Co-Op---Starting-in-May_R00234315",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775295067,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:2c554e43-09c8-4009-b2d5-8f7ab7483a4c",
+    "source": "pittcsc",
+    "company": "Applied Materials",
+    "title": "Technical Communications Product Marketing Intern",
+    "category": "Product",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2026-Summer-Technical-Communications-Product-Marketing-Intern----MBA--Santa-Clara--CA-_R2612486",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775298179,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:0b61fe7e-5cd3-4e1d-93df-eda5182e28ad",
+    "source": "pittcsc",
+    "company": "Hitachi",
+    "title": "Engineering Apprentice",
+    "category": "Hardware",
+    "locations": [
+      "London, UK"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://gtsgbu.wd3.myworkdayjobs.com/Careers/job/London/Engineering-Apprentice---London_R1011714",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775297541,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:e8669deb-1438-44f0-8a10-7b9de7fb4987",
+    "source": "pittcsc",
+    "company": "Bank of Montreal",
+    "title": "Intern System Support",
+    "category": "Software",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Intern-System-Support_R260010147",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775294005,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:20db2bc7-8d7c-4d5c-94ff-27efcdac3c3c",
+    "source": "pittcsc",
+    "company": "Hitachi",
+    "title": "Engineering Apprentice",
+    "category": "Hardware",
+    "locations": [
+      "Trafford, UK"
+    ],
+    "terms": [
+      "Spring 2026"
+    ],
+    "url": "https://gtsgbu.wd3.myworkdayjobs.com/Careers/job/Cheadle/Engineering-Apprentice---Cheadle_R1011715-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775298843,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:9953f9cb-be32-4a67-b5fb-4c63e192fa0c",
+    "source": "pittcsc",
+    "company": "Leonardo",
+    "title": "Electronic Engineering MEng Placement",
+    "category": "Hardware",
+    "locations": [
+      "Edinburgh, UK"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Electronic-Engineering-MEng-Placement_R0022696",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775298369,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:1e3d0751-b36f-4b53-b139-470c513e9700",
+    "source": "pittcsc",
+    "company": "Lumentum",
+    "title": "Test Development Intern",
+    "category": "Hardware",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Test-Development-Intern_2026256",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775297659,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:03b68629-1d9e-48db-a6bf-fc407f1ba2ec",
+    "source": "pittcsc",
+    "company": "Pennsylvania State University",
+    "title": "Student Researcher",
+    "category": "Software",
+    "locations": [
+      "State College, PA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Student-Researcher_REQ_0000066220-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775298525,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:76e28dd9-7696-47d4-a2bc-f95190292e54",
+    "source": "pittcsc",
+    "company": "Draper",
+    "title": "Electro-Mechanical Instrument Co-op",
+    "category": "Hardware",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Co-op_JR002200",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775294143,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:832ddf0c-e94f-40c0-9e5f-6192ce15e6ed",
+    "source": "pittcsc",
+    "company": "Johnson & Johnson",
+    "title": "Surgery Design & Development Co-op",
+    "category": "Hardware",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/J-J-Surgery-Cincinnati--Design---Dev-Co-op--Summer-2026_R-056996-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775298314,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:6b334889-b208-4090-bd77-92be572d30d4",
+    "source": "pittcsc",
+    "company": "KLA",
+    "title": "Environmental Health and Safety Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Ann Arbor, MI"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Environmental-Health-and-Safety-Internship_2635201",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775294568,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:67284dc7-b91d-4c8e-a900-c4146a2c65ae",
+    "source": "pittcsc",
+    "company": "Rogers Behavioral Health",
+    "title": "Therapist \u2013 PHP/Iop",
+    "category": "Software",
+    "locations": [
+      "Wauwatosa, WI",
+      "Wisconsin"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://rogersbh.wd1.myworkdayjobs.com/rbhcareer/job/Lincoln-Center-Clinic-West-Allis-WI/Therapist---PHP-IOP---PRN_R6264",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775295357,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:376c80b1-b9f4-4e5d-978a-3f771d45dcf3",
+    "source": "pittcsc",
+    "company": "Rockwell Automation",
+    "title": "Business Operation - Motion Control",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Cambridge, ON, Canada",
+      "Kitchener, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Cambridge-Ontario-Canada/Co-op--Business-Operation--Motion-Control-_R26-522-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775295631,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:83190747-5351-452e-8749-354606aaa085",
+    "source": "pittcsc",
+    "company": "Resmed",
+    "title": "Automation Intern",
+    "category": "Software",
+    "locations": [
+      "Norcross, GA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/Atlanta-GA-United-States/Automation-Intern_JR_047985",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775295035,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:e2d6d929-2607-404b-9236-5d8d27a6c02e",
+    "source": "pittcsc",
+    "company": "LivaNova",
+    "title": "Product Development Intern",
+    "category": "Hardware",
+    "locations": [
+      "Houston, TX"
+    ],
+    "terms": [
+      "Summer 2024"
+    ],
+    "url": "https://livanova.wd5.myworkdayjobs.com/search/job/Houston-Texas-United-States/Product-Development-Intern_JR-14216",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775295352,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:a4d76612-8c17-43cd-ae7e-d0bcebd21928",
+    "source": "pittcsc",
+    "company": "GE Appliances",
+    "title": "Engineering Intern/Co-op",
+    "category": "Hardware",
+    "locations": [
+      "Calhoun, GA"
+    ],
+    "terms": [
+      "Winter 2027",
+      "Spring 2027"
+    ],
+    "url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-LaFayette-GA/Engineering-Co-op-Spring-2027_REQ-24836",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775299204,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:87038396-7c1b-4246-9ad9-8b94a90b878c",
+    "source": "pittcsc",
+    "company": "Viavi Solutions",
+    "title": "Engineering Intern",
+    "category": "Hardware",
+    "locations": [
+      "Germantown, MD",
+      "Chandler, AZ"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Chandler-AZ-USA/Engineering-Intern_260004229-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775300473,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:e4a9cd5c-c3aa-48be-a157-12ddd0b2f0ef",
+    "source": "pittcsc",
+    "company": "Caterpillar Inc.",
+    "title": "Instrumentation Lab Apprentice",
+    "category": "Hardware",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Green-Valley-Arizona/TPG-Instrumentation-Lab-Apprentice_R0000360299",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775297685,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:3d78503d-c126-4019-84f7-1c588ed78516",
+    "source": "pittcsc",
+    "company": "Lowe's ",
+    "title": "Associate AI Engineer",
+    "category": "Software",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Associate-AI-Engineer---Launchpad_JR-02449005",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775299338,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:da381839-45f1-492c-83ef-635ca1d1a9c9",
+    "source": "pittcsc",
+    "company": "Hitachi",
+    "title": "Site Deployment Intern",
+    "category": "Hardware",
+    "locations": [
+      "Montreal, QC, Canada"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://gtsgbu.wd3.myworkdayjobs.com/Careers/job/Montreal/Site-Deployment--Intern-4-Months-_R1012175",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775297538,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:686e276d-49c6-45d3-8197-15cf65299b77",
+    "source": "pittcsc",
+    "company": "GE Healthcare",
+    "title": "Field Engineer Intern",
+    "category": "Hardware",
+    "locations": [
+      "Louisville, KY",
+      "Columbus, OH"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Engineer-Apprentice--Louisville--KY--Columbus--OH-_R4035200-2",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775295205,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:8133b5fd-8359-4a5e-9f4e-f84691be0e81",
+    "source": "pittcsc",
+    "company": "Centific",
+    "title": "Vision Research Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Vision-Research-Intern_JR106812-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775297773,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:37247c5e-c5de-413e-8c5c-b0d07229626a",
+    "source": "pittcsc",
+    "company": "Insulet Corporation",
+    "title": "Co-op \u2013 Systems Engineering-Design Verification",
+    "category": "Hardware",
+    "locations": [
+      "Acton, MA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts-Acton---Office/Co-op--Systems-Engineering--Design-Verification--July---December-2026--Onsite-_REQ-2026-15209",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775297366,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:e87333f1-ebc0-4b1f-9b3d-d03e91215e9f",
+    "source": "pittcsc",
+    "company": "Tencent",
+    "title": "Software Engineer Intern - Backend Development",
+    "category": "Software",
+    "locations": [
+      "London, UK"
+    ],
+    "terms": [
+      "Winter 2026",
+      "Spring 2026",
+      "Summer 2026",
+      "Fall 2026",
+      "Winter 2027",
+      "Spring 2027",
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/UK-London/Software-Engineering-Intern--Backend-Development_R107174-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775296938,
+    "first_seen": 1796039597,
+    "emailed": false
+  },
+  {
     "uid": "simplify:37d341cc-fdae-4247-9560-7bcd7e6f2e54",
     "source": "simplify",
     "company": "Travelers",
@@ -8915,7 +9480,7 @@
     ],
     "url": "https://go.vansh.nyc/1KS",
     "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
+    "active": false,
     "date_posted": 1795576287,
     "first_seen": 1795753754,
     "emailed": true
@@ -13287,7 +13852,7 @@
     ],
     "url": "https://go.vansh.nyc/1JA",
     "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
+    "active": false,
     "date_posted": 1795564800,
     "first_seen": 1795650533,
     "emailed": true
@@ -15748,7 +16313,7 @@
     ],
     "url": "https://go.vansh.nyc/1Ik",
     "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
+    "active": false,
     "date_posted": 1795459145,
     "first_seen": 1795555991,
     "emailed": true
@@ -42009,7 +42574,7 @@
     ],
     "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-Developer---CASS-Software-Development-Group_JR0001296",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791158400,
     "first_seen": 1794733991,
     "emailed": true
@@ -44186,7 +44751,7 @@
     ],
     "url": "https://jobs.nexteraenergy.com/job/Juno-Beach-Summer-Intern-Technical-FL-33408/1450749000/?ats=successfactors",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1794613564,
     "first_seen": 1794625417,
     "emailed": true
@@ -55690,7 +56255,7 @@
     ],
     "url": "https://careers.comed.com/jobs/33847?icims=1&lang=en-us",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794431820,
     "first_seen": 1794446985,
     "emailed": false
@@ -58747,25 +59312,6 @@
     "emailed": false
   },
   {
-    "uid": "pittcsc:64c8d9dc-bc95-428c-ba90-182adf5dbae4",
-    "source": "pittcsc",
-    "company": "Hewlett Packard (HP)",
-    "title": "NPI Process and Tooling Engineer",
-    "category": "Hardware",
-    "locations": [
-      "Corvallis, OR"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States-of-America/NPI-Process-and-Tooling-Engineer_3158575-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1773672380,
-    "first_seen": 1794410909,
-    "emailed": false
-  },
-  {
     "uid": "simplify:cceaa90f-ed2e-4df2-b29a-b53f8da47d99",
     "source": "simplify",
     "company": "Apple",
@@ -58991,6 +59537,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1773672495,
+    "first_seen": 1794410909,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:64c8d9dc-bc95-428c-ba90-182adf5dbae4",
+    "source": "pittcsc",
+    "company": "Hewlett Packard (HP)",
+    "title": "NPI Process and Tooling Engineer",
+    "category": "Hardware",
+    "locations": [
+      "Corvallis, OR"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States-of-America/NPI-Process-and-Tooling-Engineer_3158575-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1773672380,
     "first_seen": 1794410909,
     "emailed": false
   },
@@ -96806,7 +97371,7 @@
     ],
     "url": "https://go.vansh.nyc/1cz",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793685978,
     "first_seen": 1793689256,
     "emailed": true
@@ -125053,7 +125618,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902078002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792492568,
     "first_seen": 1793238823,
     "emailed": false
@@ -125073,7 +125638,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902082002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792492923,
     "first_seen": 1793238823,
     "emailed": false
@@ -125113,7 +125678,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902004002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792490655,
     "first_seen": 1793238823,
     "emailed": false
@@ -125151,7 +125716,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902588002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792505542,
     "first_seen": 1793238823,
     "emailed": false
@@ -125170,7 +125735,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902141002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792495896,
     "first_seen": 1793238823,
     "emailed": false
@@ -164521,25 +165086,6 @@
     "emailed": false
   },
   {
-    "uid": "pittcsc:868c73e1-0ed2-4510-9f7c-797e2a10058c",
-    "source": "pittcsc",
-    "company": "Strategic Education",
-    "title": "AI Engineering Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Minneapolis, MN"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://strayer.wd1.myworkdayjobs.com/en-US/SEI/job/Minneapolis-MN/AI-Engineering-Intern_R29538",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1771976687,
-    "first_seen": 1792717291,
-    "emailed": false
-  },
-  {
     "uid": "pittcsc:52262866-e890-4c75-b261-67e6ab3df43d",
     "source": "pittcsc",
     "company": "Ciena",
@@ -165752,6 +166298,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1771976696,
+    "first_seen": 1792717291,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:868c73e1-0ed2-4510-9f7c-797e2a10058c",
+    "source": "pittcsc",
+    "company": "Strategic Education",
+    "title": "AI Engineering Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://strayer.wd1.myworkdayjobs.com/en-US/SEI/job/Minneapolis-MN/AI-Engineering-Intern_R29538",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1771976687,
     "first_seen": 1792717291,
     "emailed": false
   },
@@ -177003,7 +177568,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894376002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792506470,
     "first_seen": 1792509930,
     "emailed": false
@@ -177063,7 +177628,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8879329002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792506470,
     "first_seen": 1792509930,
     "emailed": false
@@ -177082,7 +177647,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894770002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792506465,
     "first_seen": 1792509930,
     "emailed": false
@@ -177101,7 +177666,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894753002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792506468,
     "first_seen": 1792509930,
     "emailed": false
@@ -177120,7 +177685,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894363002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792506468,
     "first_seen": 1792509930,
     "emailed": false
@@ -196080,7 +196645,7 @@
     ],
     "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686-1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791936000,
     "first_seen": 1792022398,
     "emailed": false
@@ -198113,7 +198678,7 @@
     ],
     "url": "https://jobs.aon.com/jobs/108017?icims=1",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1791842765,
     "first_seen": 1791979675,
     "emailed": false
@@ -211383,7 +211948,7 @@
     ],
     "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791417600,
     "first_seen": 1791506590,
     "emailed": true
@@ -218838,7 +219403,7 @@
     ],
     "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791244800,
     "first_seen": 1791336469,
     "emailed": true
@@ -219124,7 +219689,7 @@
     ],
     "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791244800,
     "first_seen": 1791336469,
     "emailed": true
@@ -232734,23 +233299,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7992752003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Government Operations Intern Spring 2027",
-    "category": "Software",
-    "locations": [
-      "Washington, DC"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7992752003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1790966567,
-    "first_seen": 1790966707,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:rocketlab:8001399003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -232768,19 +233316,19 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:rocketlab:8001401003",
+    "uid": "greenhouse:rocketlab:7992752003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
-    "title": "Government Operations Intern Summer 2027",
+    "title": "Government Operations Intern Spring 2027",
     "category": "Software",
     "locations": [
-      "Littleton, CO"
+      "Washington, DC"
     ],
     "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8001401003",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7992752003",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1790966553,
+    "date_posted": 1790966567,
     "first_seen": 1790966707,
     "emailed": true
   },
@@ -232798,6 +233346,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1790966530,
+    "first_seen": 1790966707,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:rocketlab:8001401003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Government Operations Intern Summer 2027",
+    "category": "Software",
+    "locations": [
+      "Littleton, CO"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8001401003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1790966553,
     "first_seen": 1790966707,
     "emailed": true
   },
@@ -238732,23 +239297,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8194291",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Data Analyst, Intern",
-    "category": "Software",
-    "locations": [
-      "New York, Seattle, South San Francisco HQ"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1790867129,
-    "first_seen": 1790872912,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8194287",
     "source": "greenhouse",
     "company": "Stripe",
@@ -238762,6 +239310,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1790867136,
+    "first_seen": 1790872912,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8194291",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Data Analyst, Intern",
+    "category": "Software",
+    "locations": [
+      "New York, Seattle, South San Francisco HQ"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1790867129,
     "first_seen": 1790872912,
     "emailed": false
   },
@@ -283605,23 +284170,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7990270003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Systems Engineering Intern Summer 2027",
-    "category": "Software",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789678770,
-    "first_seen": 1789680805,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:rocketlab:7990272003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -283635,6 +284183,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789678706,
+    "first_seen": 1789680805,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:rocketlab:7990270003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Systems Engineering Intern Summer 2027",
+    "category": "Software",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789678770,
     "first_seen": 1789680805,
     "emailed": true
   },
@@ -289954,6 +290519,23 @@
     "emailed": false
   },
   {
+    "uid": "greenhouse:rocketlab:7984564003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Manufacturing Engineering Intern Summer 2027",
+    "category": "Other",
+    "locations": [
+      "Long Beach, CA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789585356,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
     "uid": "greenhouse:rocketlab:7988835003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -289971,19 +290553,19 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7984564003",
+    "uid": "greenhouse:rocketlab:7989904003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
-    "title": "Manufacturing Engineering Intern Summer 2027",
+    "title": "Mechanical Engineering Intern Summer 2027",
     "category": "Other",
     "locations": [
-      "Long Beach, CA"
+      "Silver Spring, MD"
     ],
     "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989904003",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1789585356,
+    "date_posted": 1789585428,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -290018,23 +290600,6 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789134006,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
-    "uid": "greenhouse:rocketlab:7989904003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Mechanical Engineering Intern Summer 2027",
-    "category": "Other",
-    "locations": [
-      "Silver Spring, MD"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989904003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789585428,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -290090,23 +290655,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7986872003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Security Analyst Intern Spring 2027",
-    "category": "Software",
-    "locations": [
-      "Albuquerque, NM"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986872003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789591356,
-    "first_seen": 1789665337,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:rocketlab:7986954003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -290120,6 +290668,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789591324,
+    "first_seen": 1789665337,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:rocketlab:7986872003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Security Analyst Intern Spring 2027",
+    "category": "Software",
+    "locations": [
+      "Albuquerque, NM"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986872003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789591356,
     "first_seen": 1789665337,
     "emailed": true
   },
@@ -327617,23 +328182,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:datadog:8114186",
-    "source": "greenhouse",
-    "company": "Datadog",
-    "title": "Software Engineering Intern",
-    "category": "Software",
-    "locations": [
-      "Paris, France"
-    ],
-    "terms": [],
-    "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788876406,
-    "first_seen": 1788877835,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:datadog:8114161",
     "source": "greenhouse",
     "company": "Datadog",
@@ -327647,6 +328195,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1788876269,
+    "first_seen": 1788877835,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:datadog:8114186",
+    "source": "greenhouse",
+    "company": "Datadog",
+    "title": "Software Engineering Intern",
+    "category": "Software",
+    "locations": [
+      "Paris, France"
+    ],
+    "terms": [],
+    "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788876406,
     "first_seen": 1788877835,
     "emailed": false
   },
@@ -367991,25 +368556,6 @@
     "emailed": false
   },
   {
-    "uid": "simplify:76e28dd9-7696-47d4-a2bc-f95190292e54",
-    "source": "simplify",
-    "company": "Draper",
-    "title": "Electro-Mechanical Instrument Co-op",
-    "category": "Hardware",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Co-op_JR002200",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775294143,
-    "first_seen": 1788130939,
-    "emailed": false
-  },
-  {
     "uid": "simplify:a4678341-a73b-4379-abff-6475074d2843",
     "source": "simplify",
     "company": "DNV",
@@ -370910,7 +371456,7 @@
     "emailed": true
   },
   {
-    "uid": "simplify:119ba1cb-df5a-4b95-9bed-4d76527e4280",
+    "uid": "simplify:169ee4eb-3319-4a8b-9ea1-9e765661b92b",
     "source": "simplify",
     "company": "Later",
     "title": "AI Automation Engineer Co-op",
@@ -420620,255 +421166,6 @@
     "emailed": false
   },
   {
-    "uid": "simplify:6ee7b98c-ff40-48fa-9739-71119f369879",
-    "source": "simplify",
-    "company": "Rogers Behavioral Health",
-    "title": "Therapist \u2013 PHP/Iop",
-    "category": "Software",
-    "locations": [
-      "Brown Deer, WI"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://rogersbh.wd1.myworkdayjobs.com/rbhcareer/job/Brown-Deer-Area/Therapist---PHP-IOP---PRN_R6262",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775295357,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:118e6b90-16a8-45d0-9591-bb56963d862d",
-    "source": "simplify",
-    "company": "Magna",
-    "title": "Manufacturing Execution Systems \u2013 Intern/Co-op - Manufacturing Execution Systems",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Oakville, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Milton-Ontario-CA/Manufacturing-Execution-Systems--MES--Co-Op---Starting-in-May_R00234315",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775295067,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:2c554e43-09c8-4009-b2d5-8f7ab7483a4c",
-    "source": "simplify",
-    "company": "Applied Materials",
-    "title": "Technical Communications Product Marketing Intern",
-    "category": "Product",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2026-Summer-Technical-Communications-Product-Marketing-Intern----MBA--Santa-Clara--CA-_R2612486",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775298179,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:0b61fe7e-5cd3-4e1d-93df-eda5182e28ad",
-    "source": "simplify",
-    "company": "Hitachi",
-    "title": "Engineering Apprentice",
-    "category": "Hardware",
-    "locations": [
-      "London, UK"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://gtsgbu.wd3.myworkdayjobs.com/Careers/job/London/Engineering-Apprentice---London_R1011714",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775297541,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:e8669deb-1438-44f0-8a10-7b9de7fb4987",
-    "source": "simplify",
-    "company": "Bank of Montreal",
-    "title": "Intern System Support",
-    "category": "Software",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Intern-System-Support_R260010147",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775294005,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:20db2bc7-8d7c-4d5c-94ff-27efcdac3c3c",
-    "source": "simplify",
-    "company": "Hitachi",
-    "title": "Engineering Apprentice",
-    "category": "Hardware",
-    "locations": [
-      "Trafford, UK"
-    ],
-    "terms": [
-      "Spring 2026"
-    ],
-    "url": "https://gtsgbu.wd3.myworkdayjobs.com/Careers/job/Cheadle/Engineering-Apprentice---Cheadle_R1011715-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775298843,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:9953f9cb-be32-4a67-b5fb-4c63e192fa0c",
-    "source": "simplify",
-    "company": "Leonardo",
-    "title": "Electronic Engineering MEng Placement",
-    "category": "Hardware",
-    "locations": [
-      "Edinburgh, UK"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Electronic-Engineering-MEng-Placement_R0022696",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775298369,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:1e3d0751-b36f-4b53-b139-470c513e9700",
-    "source": "simplify",
-    "company": "Lumentum",
-    "title": "Test Development Intern",
-    "category": "Hardware",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Test-Development-Intern_2026256",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775297659,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:03b68629-1d9e-48db-a6bf-fc407f1ba2ec",
-    "source": "simplify",
-    "company": "Pennsylvania State University",
-    "title": "Student Researcher",
-    "category": "Software",
-    "locations": [
-      "State College, PA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Student-Researcher_REQ_0000066220-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775298525,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:832ddf0c-e94f-40c0-9e5f-6192ce15e6ed",
-    "source": "simplify",
-    "company": "Johnson & Johnson",
-    "title": "Surgery Design & Development Co-op",
-    "category": "Hardware",
-    "locations": [
-      "Cincinnati, OH"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/J-J-Surgery-Cincinnati--Design---Dev-Co-op--Summer-2026_R-056996-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775298314,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:6b334889-b208-4090-bd77-92be572d30d4",
-    "source": "simplify",
-    "company": "KLA",
-    "title": "Environmental Health and Safety Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Ann Arbor, MI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Environmental-Health-and-Safety-Internship_2635201",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775294568,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:67284dc7-b91d-4c8e-a900-c4146a2c65ae",
-    "source": "simplify",
-    "company": "Rogers Behavioral Health",
-    "title": "Therapist \u2013 PHP/Iop",
-    "category": "Software",
-    "locations": [
-      "Wauwatosa, WI",
-      "Wisconsin"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://rogersbh.wd1.myworkdayjobs.com/rbhcareer/job/Lincoln-Center-Clinic-West-Allis-WI/Therapist---PHP-IOP---PRN_R6264",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775295357,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:376c80b1-b9f4-4e5d-978a-3f771d45dcf3",
-    "source": "simplify",
-    "company": "Rockwell Automation",
-    "title": "Business Operation - Motion Control",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Cambridge, ON, Canada",
-      "Kitchener, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Cambridge-Ontario-Canada/Co-op--Business-Operation--Motion-Control-_R26-522-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775295631,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:c4e24730-a914-4a01-833d-7eb1d40c2174",
     "source": "simplify",
     "company": "RTX",
@@ -420888,25 +421185,6 @@
     "emailed": true
   },
   {
-    "uid": "simplify:83190747-5351-452e-8749-354606aaa085",
-    "source": "simplify",
-    "company": "Resmed",
-    "title": "Automation Intern",
-    "category": "Software",
-    "locations": [
-      "Norcross, GA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/Atlanta-GA-United-States/Automation-Intern_JR_047985",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775295035,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:905c17f5-b0a8-40ec-bcd1-c70ae19f5560",
     "source": "simplify",
     "company": "Motorola",
@@ -420922,122 +421200,6 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1775311576,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:e2d6d929-2607-404b-9236-5d8d27a6c02e",
-    "source": "simplify",
-    "company": "LivaNova",
-    "title": "Product Development Intern",
-    "category": "Hardware",
-    "locations": [
-      "Houston, TX"
-    ],
-    "terms": [
-      "Summer 2024"
-    ],
-    "url": "https://livanova.wd5.myworkdayjobs.com/search/job/Houston-Texas-United-States/Product-Development-Intern_JR-14216",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775295352,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:a4d76612-8c17-43cd-ae7e-d0bcebd21928",
-    "source": "simplify",
-    "company": "GE Appliances",
-    "title": "Engineering Intern/Co-op",
-    "category": "Hardware",
-    "locations": [
-      "Calhoun, GA"
-    ],
-    "terms": [
-      "Winter 2027",
-      "Spring 2027"
-    ],
-    "url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-LaFayette-GA/Engineering-Co-op-Spring-2027_REQ-24836",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775299204,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:87038396-7c1b-4246-9ad9-8b94a90b878c",
-    "source": "simplify",
-    "company": "Viavi Solutions",
-    "title": "Engineering Intern",
-    "category": "Hardware",
-    "locations": [
-      "Germantown, MD",
-      "Chandler, AZ"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Chandler-AZ-USA/Engineering-Intern_260004229-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775300473,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:e4a9cd5c-c3aa-48be-a157-12ddd0b2f0ef",
-    "source": "simplify",
-    "company": "Caterpillar Inc.",
-    "title": "Instrumentation Lab Apprentice",
-    "category": "Hardware",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Green-Valley-Arizona/TPG-Instrumentation-Lab-Apprentice_R0000360299",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775297685,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:3d78503d-c126-4019-84f7-1c588ed78516",
-    "source": "simplify",
-    "company": "Lowe's ",
-    "title": "Associate AI Engineer",
-    "category": "Software",
-    "locations": [
-      "Charlotte, NC"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Associate-AI-Engineer---Launchpad_JR-02449005",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775299338,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:da381839-45f1-492c-83ef-635ca1d1a9c9",
-    "source": "simplify",
-    "company": "Hitachi",
-    "title": "Site Deployment Intern",
-    "category": "Hardware",
-    "locations": [
-      "Montreal, QC, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://gtsgbu.wd3.myworkdayjobs.com/Careers/job/Montreal/Site-Deployment--Intern-4-Months-_R1012175",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775297538,
     "first_seen": 1784003708,
     "emailed": true
   },
@@ -421482,26 +421644,6 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1775484299,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:686e276d-49c6-45d3-8197-15cf65299b77",
-    "source": "simplify",
-    "company": "GE Healthcare",
-    "title": "Field Engineer Intern",
-    "category": "Hardware",
-    "locations": [
-      "Louisville, KY",
-      "Columbus, OH"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Engineer-Apprentice--Louisville--KY--Columbus--OH-_R4035200-2",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775295205,
     "first_seen": 1784003708,
     "emailed": true
   },
@@ -427197,25 +427339,6 @@
     "emailed": true
   },
   {
-    "uid": "simplify:8133b5fd-8359-4a5e-9f4e-f84691be0e81",
-    "source": "simplify",
-    "company": "Centific",
-    "title": "Vision Research Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Vision-Research-Intern_JR106812-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775297773,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:a931a581-749c-46b2-9290-036d3b52589f",
     "source": "simplify",
     "company": "Cummins",
@@ -428810,25 +428933,6 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1776070898,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:37247c5e-c5de-413e-8c5c-b0d07229626a",
-    "source": "simplify",
-    "company": "Insulet Corporation",
-    "title": "Co-op \u2013 Systems Engineering-Design Verification",
-    "category": "Hardware",
-    "locations": [
-      "Acton, MA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts-Acton---Office/Co-op--Systems-Engineering--Design-Verification--July---December-2026--Onsite-_REQ-2026-15209",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775297366,
     "first_seen": 1784003708,
     "emailed": true
   },
@@ -453489,32 +453593,6 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1778490427,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:e87333f1-ebc0-4b1f-9b3d-d03e91215e9f",
-    "source": "simplify",
-    "company": "Tencent",
-    "title": "Software Engineer Intern - Backend Development",
-    "category": "Software",
-    "locations": [
-      "London, UK"
-    ],
-    "terms": [
-      "Winter 2026",
-      "Spring 2026",
-      "Summer 2026",
-      "Fall 2026",
-      "Winter 2027",
-      "Spring 2027",
-      "Summer 2027",
-      "Fall 2027"
-    ],
-    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/UK-London/Software-Engineering-Intern--Backend-Development_R107174-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775296938,
     "first_seen": 1784003708,
     "emailed": true
   },
