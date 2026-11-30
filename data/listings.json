@@ -1,5 +1,62 @@
 [
   {
+    "uid": "simplify:b71d0248-c58c-4ea6-ac3f-a086a68eec41",
+    "source": "simplify",
+    "company": "Meta",
+    "title": "Research Scientist Intern - PyTorch On-Device - PhD",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://www.metacareers.com/jobs/1446699654285629",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1795996014,
+    "first_seen": 1796004098,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:269e761c-536a-4662-96bc-25fed7fdfab9",
+    "source": "pittcsc",
+    "company": "Goosehead Insurance",
+    "title": "Data Science Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Lakewood, CO"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://goosehead.wd503.myworkdayjobs.com/Careers/job/Westlake/Data-Science-Intern_JR103804",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775264883,
+    "first_seen": 1796004098,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:439ec2b3-ea5e-43c9-9de6-e07a7504b184",
+    "source": "pittcsc",
+    "company": "Bloom Energy",
+    "title": "Failure Analysis Engineering Intern",
+    "category": "Hardware",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Failure-Analysis-Engineering-Intern_JR-21213",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775264871,
+    "first_seen": 1796004098,
+    "emailed": false
+  },
+  {
     "uid": "pittcsc:a57c6197-5278-4d83-a21b-f2fadcf1dcf8",
     "source": "pittcsc",
     "company": "Genuine Parts Company",
@@ -161676,7 +161733,7 @@
     ],
     "url": "https://go.vansh.nyc/gP",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792771505,
     "first_seen": 1792776757,
     "emailed": true
@@ -420442,65 +420499,6 @@
     "emailed": false
   },
   {
-    "uid": "simplify:7a89ba2d-d26f-4bea-a13f-380d6933b7b5",
-    "source": "simplify",
-    "company": "Crusoe",
-    "title": "Product Manager Intern",
-    "category": "Product",
-    "locations": [
-      "SF"
-    ],
-    "terms": [
-      "Winter 2026",
-      "Spring 2027",
-      "Summer 2027"
-    ],
-    "url": "https://jobs.ashbyhq.com/Crusoe/a2795433-0c9a-4035-bd32-d0272a936aae/application",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775264930,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:269e761c-536a-4662-96bc-25fed7fdfab9",
-    "source": "simplify",
-    "company": "Goosehead Insurance",
-    "title": "Data Science Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Lakewood, CO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://goosehead.wd503.myworkdayjobs.com/Careers/job/Westlake/Data-Science-Intern_JR103804",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775264883,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:439ec2b3-ea5e-43c9-9de6-e07a7504b184",
-    "source": "simplify",
-    "company": "Bloom Energy",
-    "title": "Failure Analysis Engineering Intern",
-    "category": "Hardware",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Failure-Analysis-Engineering-Intern_JR-21213",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775264871,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:fb68609e-4629-46a5-bb48-28b682c697a7",
     "source": "simplify",
     "company": "Securitas",
@@ -511595,6 +511593,27 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1775254138,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:7a89ba2d-d26f-4bea-a13f-380d6933b7b5",
+    "source": "pittcsc",
+    "company": "Crusoe",
+    "title": "Product Manager Intern",
+    "category": "Product",
+    "locations": [
+      "SF"
+    ],
+    "terms": [
+      "Winter 2026",
+      "Spring 2027",
+      "Summer 2027"
+    ],
+    "url": "https://jobs.ashbyhq.com/Crusoe/a2795433-0c9a-4035-bd32-d0272a936aae/application",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775264930,
     "first_seen": 1784003708,
     "emailed": true
   },
