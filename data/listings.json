@@ -1,5 +1,100 @@
 [
   {
+    "uid": "pittcsc:4e27b302-b661-4e1d-ac6d-1b4931f4114d",
+    "source": "pittcsc",
+    "company": "Trane Technologies",
+    "title": "Analytics & Data Science Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://careers.tranetechnologies.com/global/en/job/92502564",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775714921,
+    "first_seen": 1796455700,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:76a26c72-015e-4cc9-8c41-67ead0955ae4",
+    "source": "pittcsc",
+    "company": "Hewlett Packard Enterprise",
+    "title": "Product Marketing Intern",
+    "category": "Product",
+    "locations": [
+      "Spring, TX"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Product-Marketing-Intern_1202315-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775714921,
+    "first_seen": 1796455700,
+    "emailed": false
+  },
+  {
+    "uid": "vanshb03:3b639eb7-4514-4935-bbe6-bb29da832c1b",
+    "source": "vanshb03",
+    "company": "Lazard",
+    "title": "Data Governance Intern",
+    "category": "Software",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1T8",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796428800,
+    "first_seen": 1796455700,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:d2d08302-a154-490f-81b4-13a41e1d9666",
+    "source": "vanshb03",
+    "company": "University Corporation for Atmospheric Research",
+    "title": "NSF Unidata Student Intern",
+    "category": "Software",
+    "locations": [
+      "Boulder, CO"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1T9",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796428800,
+    "first_seen": 1796455700,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:14c21807-beeb-442c-b623-ed3382f76efc",
+    "source": "vanshb03",
+    "company": "General Dynamics Information Technology",
+    "title": "Security Technical Intern",
+    "category": "Software",
+    "locations": [
+      "Windsor Mill, MD"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1Ta",
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "date_posted": 1796428800,
+    "first_seen": 1796455700,
+    "emailed": true
+  },
+  {
     "uid": "simplify:47254cbe-8e4e-4823-9498-2c31032a6739",
     "source": "simplify",
     "company": "NVIDIA",
@@ -76686,7 +76781,7 @@
     ],
     "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/AI-Automation-Intern_R58148",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793923200,
     "first_seen": 1794013759,
     "emailed": false
@@ -95425,7 +95520,7 @@
     ],
     "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Product-Management-Intern--Insurance_R118879",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793661420,
     "first_seen": 1793663916,
     "emailed": false
@@ -168596,7 +168691,7 @@
     ],
     "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081663-1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791763200,
     "first_seen": 1791846744,
     "emailed": false
@@ -196650,7 +196745,7 @@
     ],
     "url": "https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Schofield-WI/Application-Developer-Co-op_JR104721",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790294400,
     "first_seen": 1790361087,
     "emailed": true
@@ -243381,7 +243476,7 @@
     ],
     "url": "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Westchester-IL/Global-Supply-Chain-Data-Science-Intern_Req-40226-1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788825600,
     "first_seen": 1788912591,
     "emailed": false
@@ -250302,7 +250397,7 @@
     ],
     "url": "https://cna.wd1.myworkdayjobs.com/CNA_Careers/job/Chicago-IL-USA/Technology-Internship-Program--Software-Engineering-_R-8107",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788480000,
     "first_seen": 1788563942,
     "emailed": true
@@ -328189,44 +328284,6 @@
     "date_posted": 1784020124,
     "first_seen": 1784026751,
     "emailed": false
-  },
-  {
-    "uid": "simplify:4e27b302-b661-4e1d-ac6d-1b4931f4114d",
-    "source": "simplify",
-    "company": "Trane Technologies",
-    "title": "Analytics & Data Science Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Minneapolis, MN"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://careers.tranetechnologies.com/global/en/job/92502564",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775714921,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:76a26c72-015e-4cc9-8c41-67ead0955ae4",
-    "source": "simplify",
-    "company": "Hewlett Packard Enterprise",
-    "title": "Product Marketing Intern",
-    "category": "Product",
-    "locations": [
-      "Spring, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Product-Marketing-Intern_1202315-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775714921,
-    "first_seen": 1784003708,
-    "emailed": true
   },
   {
     "uid": "simplify:05e0144d-4638-4675-a404-a01fc305640b",
