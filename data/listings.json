@@ -1,5 +1,100 @@
 [
   {
+    "uid": "simplify:13deec22-62db-4b11-acc6-91cc61cf63fc",
+    "source": "simplify",
+    "company": "Snap",
+    "title": "Research Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796342400,
+    "first_seen": 1796438281,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:f19abac7-34db-421e-bbfb-6b4bf288fca8",
+    "source": "simplify",
+    "company": "Starfish Space",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Tukwila, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796428800,
+    "first_seen": 1796438281,
+    "emailed": true
+  },
+  {
+    "uid": "simplify:a74c7ee2-e18b-4cae-8c98-32b386320bdc",
+    "source": "simplify",
+    "company": "Tencent",
+    "title": "Large Model Algorithm Researcher Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796342400,
+    "first_seen": 1796438281,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:c877731f-88a4-44d1-85b7-eab9d5e72212",
+    "source": "simplify",
+    "company": "TerraPower",
+    "title": "Operations Technical Data Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Everett, WA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796435851,
+    "first_seen": 1796438281,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:1ef13ad3-5d4b-4911-8d51-49546d1b1efa",
+    "source": "simplify",
+    "company": "Applied Materials",
+    "title": "Product Line Management Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796342400,
+    "first_seen": 1796438281,
+    "emailed": false
+  },
+  {
     "uid": "simplify:cabe2b00-9374-4614-b8b4-b94d56ea38b6",
     "source": "simplify",
     "company": "RaceTrac",
@@ -16895,7 +16990,7 @@
     ],
     "url": "https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Data-Scientist-Intern--Bachelor-s--Austin--TX-_R2627409",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793145600,
     "first_seen": 1796232989,
     "emailed": false
@@ -38808,7 +38903,7 @@
     ],
     "url": "https://jobs.smartrecruiters.com/QSL/744000162086264",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794924471,
     "first_seen": 1795392695,
     "emailed": false
@@ -45066,7 +45161,7 @@
     ],
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8401116",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795129523,
     "first_seen": 1795138043,
     "emailed": false
@@ -211451,7 +211546,7 @@
     ],
     "url": "https://careers.trccompanies.com/jobs/26840?icims=1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1789693685,
     "first_seen": 1789710706,
     "emailed": false
@@ -224614,7 +224709,7 @@
     ],
     "url": "https://www.citadelsecurities.com/careers/details/quantitative-researcher-post-doctoral-intern-us/",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1789510633,
     "first_seen": 1789514229,
     "emailed": false
@@ -235906,7 +236001,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/testnisc/jobs/8191885",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1789078115,
     "first_seen": 1789082791,
     "emailed": false
@@ -389133,7 +389228,7 @@
     ],
     "url": "https://www.citadelsecurities.com/careers/details/software-engineer-intern-us/",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1783318197,
     "first_seen": 1784003708,
     "emailed": true
