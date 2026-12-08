@@ -1,5 +1,418 @@
 [
   {
+    "uid": "simplify:5135f927-9c76-4273-8570-74a45860bf08",
+    "source": "simplify",
+    "company": "Intel",
+    "title": "Data Science and Analytics Graduate Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Hillsboro, OR"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1796688000,
+    "first_seen": 1796769557,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:cc17add4-62e6-4e8e-9cda-57b5b7f0f02d",
+    "source": "simplify",
+    "company": "Marmon Holdings",
+    "title": "ERP Data Reporting Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796688000,
+    "first_seen": 1796769557,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:bd306e49-f421-4641-bfb3-23ea37ddb4e4",
+    "source": "simplify",
+    "company": "Marmon Holdings",
+    "title": "AI Development Intern - Data Services",
+    "category": "Software",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796688000,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "simplify:e28e5e49-8df3-46f0-afb3-82afbe06f60f",
+    "source": "simplify",
+    "company": "RAVE Aerospace",
+    "title": "Product Management Intern",
+    "category": "Product",
+    "locations": [
+      "Brea, CA"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "url": "https://apply.workable.com/raveaerospace/j/3DB5554B06/apply",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796765823,
+    "first_seen": 1796769557,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:e0e4bbf9-704d-4b91-a44f-4b0a8ca4be36",
+    "source": "pittcsc",
+    "company": "RTX",
+    "title": "Industrial Intern - Software Engineering",
+    "category": "Software",
+    "locations": [
+      "Hereford, UK"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/Malvern-Worcestershire/Industrial-Placement---Software-Engineering_01833151",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776031588,
+    "first_seen": 1796769557,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:15aced23-28d6-42cd-8fdd-bd680d750720",
+    "source": "pittcsc",
+    "company": "CoorsTek",
+    "title": "Computational Materials Engineering Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Golden, CO"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Computational-Materials-Engineering-Intern_R-113367",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776031586,
+    "first_seen": 1796769557,
+    "emailed": false
+  },
+  {
+    "uid": "vanshb03:0374a350-4e7d-433a-9ef1-aebba170cd78",
+    "source": "vanshb03",
+    "company": "Takeda",
+    "title": "R&D Quality Data Science Intern",
+    "category": "Software",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1V2",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796668770,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:4a0f83cd-7e38-4f36-a66b-a929127c2c5d",
+    "source": "vanshb03",
+    "company": "HRL Laboratories, LLC",
+    "title": "GNC Embedded Software Engineer Co-op",
+    "category": "Software",
+    "locations": [
+      "Malibu, CA"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "url": "https://go.vansh.nyc/1V3",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796752176,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:092c6058-8f2c-415c-83e0-9ab10bdeb275",
+    "source": "vanshb03",
+    "company": "Lucid Motors",
+    "title": "IT AI Engineering Intern",
+    "category": "Software",
+    "locations": [
+      "Newark, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1V4",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796756057,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:4dd33215-5f06-4cf9-a1a6-3b3c6ab958cd",
+    "source": "vanshb03",
+    "company": "Smartsheet Job Ads",
+    "title": "Software Engineering Intern, Knowledge Graph",
+    "category": "Software",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1V5",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796757606,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:84bf8bf2-86de-48cf-ac7d-bbd411fdbf5d",
+    "source": "vanshb03",
+    "company": "Samsung Research America Internship",
+    "title": "Computational Designer, 3D Specialist Intern",
+    "category": "Software",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1V7",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796757914,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:e3ffdbd1-56f9-4691-9930-658bd06681c2",
+    "source": "vanshb03",
+    "company": "Samsung Research America Internship",
+    "title": "Computational Designer Intern",
+    "category": "Software",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1V8",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796757854,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:d3d5fdb9-c25d-45d7-a617-31fea9a73ee2",
+    "source": "vanshb03",
+    "company": "Kensington",
+    "title": "FPGA Digital Design Engineering Intern",
+    "category": "Software",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1V9",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1790959879,
+    "first_seen": 1796769557,
+    "emailed": false
+  },
+  {
+    "uid": "vanshb03:16ae4151-3fd1-4b2a-9fce-a5a6628a733e",
+    "source": "vanshb03",
+    "company": "The American Housing Corporation",
+    "title": "Software Engineering Intern",
+    "category": "Software",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1Va",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796750366,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:7e4b1b0e-7ae2-45e1-b7bb-e54f667a8f0d",
+    "source": "vanshb03",
+    "company": "Waymo",
+    "title": "Machine Learning Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1Vb",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796760489,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:b45805b0-7a4f-4d17-ae3b-6385377d1072",
+    "source": "vanshb03",
+    "company": "AbbVie",
+    "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+    "category": "Software",
+    "locations": [
+      "North Chicago, IL"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1Vc",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796760432,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:b182c7a7-e103-4555-8a5e-deb496dbe785",
+    "source": "vanshb03",
+    "company": "Mercury",
+    "title": "Software Engineering Intern",
+    "category": "Software",
+    "locations": [
+      "New York, NY",
+      "San Francisco, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1Vd",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796762231,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:3d5110ba-6b8e-47b7-ad78-37c758e6b27e",
+    "source": "vanshb03",
+    "company": "Keysight Technologies",
+    "title": "AI and Business Analytics Intern",
+    "category": "Software",
+    "locations": [
+      "Santa Rosa, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1Ve",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796765842,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:c2fe4a66-946b-43fc-a9d5-512042cd68d8",
+    "source": "vanshb03",
+    "company": "LinkedIn",
+    "title": "Information Security Engineering Intern, Detection and Response",
+    "category": "Software",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1Vf",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796765552,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:dvtrading:4761840005",
+    "source": "greenhouse",
+    "company": "DV Trading",
+    "title": "Accounting Intern - Summer 2027",
+    "category": "Other",
+    "locations": [
+      "Chicago"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4761840005",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1796755962,
+    "first_seen": 1796769557,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:mercury:6284031004",
+    "source": "greenhouse",
+    "company": "Mercury",
+    "title": "Software Engineering Intern - Summer 2027",
+    "category": "Software",
+    "locations": [
+      "New York, NY or San Francisco, CA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1796761335,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:waymo:8464008",
+    "source": "greenhouse",
+    "company": "Waymo",
+    "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+    "category": "Software",
+    "locations": [
+      "Mountain View, California"
+    ],
+    "terms": [],
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1796760162,
+    "first_seen": 1796769557,
+    "emailed": true
+  },
+  {
     "uid": "simplify:444e88ea-8054-4ab6-8e87-855ba40b6f8e",
     "source": "simplify",
     "company": "Keyrock",
@@ -858,7 +1271,7 @@
     ],
     "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2254-1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796601600,
     "first_seen": 1796696342,
     "emailed": false
@@ -877,7 +1290,7 @@
     ],
     "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2255",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796601600,
     "first_seen": 1796696342,
     "emailed": false
@@ -2313,7 +2726,7 @@
     ],
     "url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796601600,
     "first_seen": 1796688244,
     "emailed": true
@@ -8674,7 +9087,7 @@
     ],
     "url": "https://go.vansh.nyc/1ST",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796408233,
     "first_seen": 1796435732,
     "emailed": true
@@ -8826,7 +9239,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796408233,
     "first_seen": 1796428122,
     "emailed": true
@@ -12096,7 +12509,7 @@
     ],
     "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Data-Analyst_R143620",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796256000,
     "first_seen": 1796365382,
     "emailed": false
@@ -15295,7 +15708,7 @@
     ],
     "url": "https://go.vansh.nyc/1Q5",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793404800,
     "first_seen": 1796296720,
     "emailed": true
@@ -16983,7 +17396,7 @@
     ],
     "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/New-York---225-Liberty-Street/Index-Research-Intern_R-6743",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796169600,
     "first_seen": 1796276337,
     "emailed": false
@@ -23587,7 +24000,7 @@
     ],
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790893158,
     "first_seen": 1796232989,
     "emailed": false
@@ -29233,7 +29646,7 @@
     ],
     "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796083200,
     "first_seen": 1796160808,
     "emailed": true
@@ -31078,7 +31491,7 @@
     ],
     "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Risk-Analytics-and-Reporting_JR0033364",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793836800,
     "first_seen": 1796092615,
     "emailed": false
@@ -33410,7 +33823,7 @@
     ],
     "url": "https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794787200,
     "first_seen": 1795871754,
     "emailed": false
@@ -35429,7 +35842,7 @@
     ],
     "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795478400,
     "first_seen": 1795830808,
     "emailed": false
@@ -36597,7 +37010,7 @@
     ],
     "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795651200,
     "first_seen": 1795830808,
     "emailed": false
@@ -36978,7 +37391,7 @@
     ],
     "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electrical-Characterization-Graduate-Intern_R017278",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795046400,
     "first_seen": 1795830808,
     "emailed": false
@@ -45187,7 +45600,7 @@
     ],
     "url": "https://www.playfly.com/careers?gh_jid=4486378009",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795443440,
     "first_seen": 1795465796,
     "emailed": false
@@ -47736,7 +48149,7 @@
     ],
     "url": "https://recruiting.ultipro.com/fid1002/JobBoard/f4c0b704-935f-13c8-e696-6c4aa3318a47/OpportunityDetail?opportunityId=43cf33e0-3efc-43f2-9ddd-4cf8052217b0",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795219148,
     "first_seen": 1795222578,
     "emailed": false
@@ -47893,7 +48306,7 @@
     ],
     "url": "https://go.vansh.nyc/1FE",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1760724439,
     "first_seen": 1795222578,
     "emailed": true
@@ -48273,7 +48686,7 @@
     ],
     "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=b5aef546-676b-4f7a-8c20-acfa8f25069f",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795216943,
     "first_seen": 1795220357,
     "emailed": false
@@ -50370,7 +50783,7 @@
     ],
     "url": "https://go.vansh.nyc/1Fk",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794960000,
     "first_seen": 1795220357,
     "emailed": true
@@ -51684,7 +52097,7 @@
     ],
     "url": "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795160325,
     "first_seen": 1795166023,
     "emailed": true
@@ -57428,23 +57841,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:akunacapital:8018853",
-    "source": "greenhouse",
-    "company": "Akuna Capital",
-    "title": "Software Engineer Intern - Python, Summer 2027",
-    "category": "Software",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "terms": [],
-    "url": "https://www.akunacapital.com/careers/job/8018853/?gh_jid=8018853",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1783966899,
-    "first_seen": 1794951884,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:rocketlab:8205829003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -57462,23 +57858,6 @@
     "emailed": false
   },
   {
-    "uid": "ashby:crusoe:5855c2d8-492e-44a0-88ba-6b67c08194ef",
-    "source": "ashby",
-    "company": "Crusoe",
-    "title": "Marketing Operations Intern",
-    "category": "Other",
-    "locations": [
-      "Bellevue, WA - US"
-    ],
-    "terms": [],
-    "url": "https://jobs.ashbyhq.com/Crusoe/5855c2d8-492e-44a0-88ba-6b67c08194ef/application",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1796681686,
-    "first_seen": 1794951884,
-    "emailed": false
-  },
-  {
     "uid": "ashby:crusoe:c73e5d49-fcc0-4a27-97aa-020183b9002c",
     "source": "ashby",
     "company": "Crusoe",
@@ -57492,23 +57871,6 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1796680093,
-    "first_seen": 1794951884,
-    "emailed": false
-  },
-  {
-    "uid": "ashby:crusoe:5180783d-08fa-4da5-a967-baae5c26aada",
-    "source": "ashby",
-    "company": "Crusoe",
-    "title": "Marketing Operations Intern",
-    "category": "Other",
-    "locations": [
-      "San Francisco, CA - US, USA"
-    ],
-    "terms": [],
-    "url": "https://jobs.ashbyhq.com/Crusoe/5180783d-08fa-4da5-a967-baae5c26aada/application",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1796681634,
     "first_seen": 1794951884,
     "emailed": false
   },
@@ -58463,7 +58825,7 @@
     ],
     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000161930950",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794870739,
     "first_seen": 1794886940,
     "emailed": true
@@ -66562,7 +66924,7 @@
     ],
     "url": "https://go.vansh.nyc/1xZ",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794441600,
     "first_seen": 1794528633,
     "emailed": true
@@ -66678,23 +67040,6 @@
     "sponsorship": "U.S. Citizenship is Required",
     "active": true,
     "date_posted": 1794526868,
-    "first_seen": 1794528633,
-    "emailed": true
-  },
-  {
-    "uid": "greenhouse:muonspace:5294028007",
-    "source": "greenhouse",
-    "company": "Muon Space",
-    "title": "Security Engineering Intern (Summer 2027)",
-    "category": "Software",
-    "locations": [
-      "Mountain View, CA "
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5294028007",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1794524787,
     "first_seen": 1794528633,
     "emailed": true
   },
@@ -72633,7 +72978,7 @@
     ],
     "url": "https://go.vansh.nyc/1tm",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788875225,
     "first_seen": 1794379626,
     "emailed": true
@@ -75006,7 +75351,7 @@
     ],
     "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Treasury---Payment-Solutions-Strategy-Internship--Summer-2027--4-months-_R260031382",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794268800,
     "first_seen": 1794354126,
     "emailed": false
@@ -84782,7 +85127,7 @@
     ],
     "url": "https://www.metacareers.com/jobs/1667187061776108",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794007688,
     "first_seen": 1794013759,
     "emailed": false
@@ -92370,7 +92715,7 @@
     ],
     "url": "https://careers-mineralstech.icims.com/jobs/4896/job?mobile=true&needsRedirect=false",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792540800,
     "first_seen": 1793872644,
     "emailed": false
@@ -97543,7 +97888,7 @@
     ],
     "url": "https://go.vansh.nyc/1eD",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788875225,
     "first_seen": 1793753546,
     "emailed": true
@@ -107684,7 +108029,7 @@
     ],
     "url": "https://go.vansh.nyc/136",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793404800,
     "first_seen": 1793494874,
     "emailed": true
@@ -109693,7 +110038,7 @@
     ],
     "url": "https://peraton.jibeapply.com/jobs/171537?icims=1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790784420,
     "first_seen": 1793431940,
     "emailed": false
@@ -113089,23 +113434,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8333122",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "Toronto"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8333122",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377161,
-    "first_seen": 1793386205,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8333074",
     "source": "greenhouse",
     "company": "Stripe",
@@ -113121,6 +113449,23 @@
     "date_posted": 1793377166,
     "first_seen": 1793386205,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:stripe:8333122",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Master's Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377161,
+    "first_seen": 1793386205,
+    "emailed": false
   },
   {
     "uid": "greenhouse:stripe:8328664",
@@ -114402,7 +114747,7 @@
     ],
     "url": "https://qualcomm.eightfold.ai/careers/job/446721862430",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793312674,
     "first_seen": 1793319364,
     "emailed": false
@@ -119666,7 +120011,7 @@
     ],
     "url": "https://qualcomm.eightfold.ai/careers/job/446721829439",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793226135,
     "first_seen": 1793230714,
     "emailed": false
@@ -123254,7 +123599,7 @@
     ],
     "url": "https://jobs.ashbyhq.com/zus-health/985c43c5-3c2a-4174-831d-b53ef0d6308c/application?embed=true",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791936000,
     "first_seen": 1793154342,
     "emailed": true
@@ -125570,7 +125915,7 @@
     ],
     "url": "https://go.vansh.nyc/W2",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793073600,
     "first_seen": 1793126935,
     "emailed": true
@@ -148354,7 +148699,7 @@
     ],
     "url": "https://go.vansh.nyc/gf",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791849600,
     "first_seen": 1792776757,
     "emailed": true
@@ -160974,7 +161319,7 @@
     ],
     "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Robot-Manipulation_R8278",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792368000,
     "first_seen": 1792452876,
     "emailed": false
@@ -179658,7 +180003,7 @@
     ],
     "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/National-and-Regional-Carflow-Intern---Summer-2027---Franklin--TN_R00214227",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791417600,
     "first_seen": 1791506590,
     "emailed": false
@@ -181675,7 +182020,7 @@
     ],
     "url": "https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern--IT-Data--Analytics----Automation_2026-1414",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791331200,
     "first_seen": 1791419269,
     "emailed": false
@@ -182305,7 +182650,7 @@
     ],
     "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Engineering-Intern---Summer-2027_R_14662",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791331200,
     "first_seen": 1791390165,
     "emailed": false
@@ -183078,7 +183423,7 @@
     ],
     "url": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/San-Jose/Software-Development-Engineer-Intern--San-Jose--CA-_RP1039076",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791244800,
     "first_seen": 1791337249,
     "emailed": true
@@ -183789,7 +184134,7 @@
     ],
     "url": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Seattle/Software-Development-Engineer-Intern--Seattle--WA-_RP1039073",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791244800,
     "first_seen": 1791336469,
     "emailed": true
@@ -193127,23 +193472,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:8001401003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Government Operations Intern Summer 2027",
-    "category": "Software",
-    "locations": [
-      "Littleton, CO"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8001401003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1790966553,
-    "first_seen": 1790966707,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:rocketlab:7992754003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -193157,6 +193485,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1790966530,
+    "first_seen": 1790966707,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:rocketlab:8001401003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Government Operations Intern Summer 2027",
+    "category": "Software",
+    "locations": [
+      "Littleton, CO"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8001401003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1790966553,
     "first_seen": 1790966707,
     "emailed": true
   },
@@ -195867,23 +196212,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:pinterest:8138080",
-    "source": "greenhouse",
-    "company": "Pinterest",
-    "title": "Machine Learning Intern 2027 (Toronto)",
-    "category": "Software",
-    "locations": [
-      "Toronto, ON, CA"
-    ],
-    "terms": [],
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1790874187,
-    "first_seen": 1790880589,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:pinterest:8214757",
     "source": "greenhouse",
     "company": "Pinterest",
@@ -196946,7 +197274,7 @@
     ],
     "url": "https://careers.rivian.com/jobs/33810?icims=1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790817591,
     "first_seen": 1790818744,
     "emailed": false
@@ -197155,7 +197483,7 @@
     ],
     "url": "https://jobs.ashbyhq.com/dandy/52bcfe21-dfa6-4669-8b58-b995c6e97b31/application?embed=true",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790807072,
     "first_seen": 1790809979,
     "emailed": false
@@ -197673,7 +198001,7 @@
     ],
     "url": "https://careers.rivian.com/jobs/33874?icims=1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790806533,
     "first_seen": 1790809979,
     "emailed": false
@@ -197836,7 +198164,7 @@
     ],
     "url": "https://careers.rivian.com/jobs/33820?icims=1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790806532,
     "first_seen": 1790808050,
     "emailed": false
@@ -199071,23 +199399,6 @@
     "active": true,
     "date_posted": 1792206838,
     "first_seen": 1790748155,
-    "emailed": false
-  },
-  {
-    "uid": "greenhouse:muonspace:5252677007",
-    "source": "greenhouse",
-    "company": "Muon Space",
-    "title": "GNC Hardware Engineering Intern (Summer 2027)",
-    "category": "Other",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5252677007",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1790729090,
-    "first_seen": 1790729322,
     "emailed": false
   },
   {
@@ -200572,7 +200883,7 @@
     ],
     "url": "https://www.optimumcareers.com/job/Bethpage-Intern-Mobile-Device-Product-Management-NY-11714/1434760800/?ats=successfactors",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1790691605,
     "first_seen": 1790714550,
     "emailed": false
@@ -207548,7 +207859,7 @@
     ],
     "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Robot-Perception_R8113-1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790121600,
     "first_seen": 1790205299,
     "emailed": false
@@ -216717,7 +217028,7 @@
     ],
     "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Software-Engineering-Fellowship---Summer-2027_34824",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1789689600,
     "first_seen": 1789780717,
     "emailed": false
@@ -220734,23 +221045,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7990270003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Systems Engineering Intern Summer 2027",
-    "category": "Software",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789678770,
-    "first_seen": 1789680805,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:rocketlab:7990272003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -220764,6 +221058,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789678706,
+    "first_seen": 1789680805,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:rocketlab:7990270003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Systems Engineering Intern Summer 2027",
+    "category": "Software",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789678770,
     "first_seen": 1789680805,
     "emailed": true
   },
@@ -224140,23 +224451,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:dvtrading:4732700005",
-    "source": "greenhouse",
-    "company": "DV Trading",
-    "title": "Client Platforms Engineer Intern - Summer 2027",
-    "category": "Software",
-    "locations": [
-      "London"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732700005",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789049470,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:dvtrading:4732697005",
     "source": "greenhouse",
     "company": "DV Trading",
@@ -224172,6 +224466,23 @@
     "date_posted": 1789049314,
     "first_seen": 1789665337,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:dvtrading:4732700005",
+    "source": "greenhouse",
+    "company": "DV Trading",
+    "title": "Client Platforms Engineer Intern - Summer 2027",
+    "category": "Software",
+    "locations": [
+      "London"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732700005",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789049470,
+    "first_seen": 1789665337,
+    "emailed": false
   },
   {
     "uid": "greenhouse:dvtrading:4691295005",
@@ -224191,23 +224502,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:epicgames:6138134004",
-    "source": "greenhouse",
-    "company": "Epic Games",
-    "title": "Machine Learning Intern",
-    "category": "Software",
-    "locations": [
-      "BLANK,BLANK,Multiple Locations"
-    ],
-    "terms": [],
-    "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1786119174,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:epicgames:5708589004",
     "source": "greenhouse",
     "company": "Epic Games",
@@ -224218,6 +224512,23 @@
     ],
     "terms": [],
     "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1786119174,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:epicgames:6138134004",
+    "source": "greenhouse",
+    "company": "Epic Games",
+    "title": "Machine Learning Intern",
+    "category": "Software",
+    "locations": [
+      "BLANK,BLANK,Multiple Locations"
+    ],
+    "terms": [],
+    "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
     "sponsorship": null,
     "active": true,
     "date_posted": 1786119174,
@@ -224240,23 +224551,6 @@
     "date_posted": 1787156367,
     "first_seen": 1789665337,
     "emailed": false
-  },
-  {
-    "uid": "greenhouse:flyzipline:7982302003",
-    "source": "greenhouse",
-    "company": "Zipline ",
-    "title": "Commercial Marketplace Strategy and Operations Intern MBA (Spring 2027)",
-    "category": "Software",
-    "locations": [
-      "South San Francisco, California, USA"
-    ],
-    "terms": [],
-    "url": "https://www.zipline.com/open-roles/7982302003?gh_jid=7982302003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788394518,
-    "first_seen": 1789665337,
-    "emailed": true
   },
   {
     "uid": "greenhouse:flyzipline:7985002003",
@@ -224939,23 +225233,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:lyft:8796124002",
-    "source": "greenhouse",
-    "company": "Lyft",
-    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-    "category": "Software",
-    "locations": [
-      "New York, NY"
-    ],
-    "terms": [],
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789145227,
-    "first_seen": 1789665337,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:lyft:8767723002",
     "source": "greenhouse",
     "company": "Lyft",
@@ -224973,6 +225250,23 @@
     "emailed": true
   },
   {
+    "uid": "greenhouse:lyft:8796124002",
+    "source": "greenhouse",
+    "company": "Lyft",
+    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+    "category": "Software",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [],
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789145227,
+    "first_seen": 1789665337,
+    "emailed": true
+  },
+  {
     "uid": "greenhouse:lyft:8767697002",
     "source": "greenhouse",
     "company": "Lyft",
@@ -224986,23 +225280,6 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789145291,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
-    "uid": "greenhouse:lyft:8767715002",
-    "source": "greenhouse",
-    "company": "Lyft",
-    "title": "Software Engineer Intern, Backend (Summer 2027 - Mexico)",
-    "category": "Software",
-    "locations": [
-      "Mexico City, Mexico"
-    ],
-    "terms": [],
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8767715002?gh_jid=8767715002",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789145394,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -225381,23 +225658,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7988835003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Manufacturing Engineering Intern Summer 2027",
-    "category": "Other",
-    "locations": [
-      "Middle River, MD"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789591304,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:rocketlab:7984564003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -225411,6 +225671,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789585356,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:rocketlab:7988835003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Manufacturing Engineering Intern Summer 2027",
+    "category": "Other",
+    "locations": [
+      "Middle River, MD"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789591304,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -225483,23 +225760,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7986954003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Security Analyst Intern Spring 2027",
-    "category": "Software",
-    "locations": [
-      "Long Beach, CA"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986954003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789591324,
-    "first_seen": 1789665337,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:rocketlab:7986872003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -225513,6 +225773,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789591356,
+    "first_seen": 1789665337,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:rocketlab:7986954003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Security Analyst Intern Spring 2027",
+    "category": "Software",
+    "locations": [
+      "Long Beach, CA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986954003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789591324,
     "first_seen": 1789665337,
     "emailed": true
   },
@@ -225704,23 +225981,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:tanium:8180996",
-    "source": "greenhouse",
-    "company": "Tanium",
-    "title": "Sales Intern \u2013\u00a0Summer 2027",
-    "category": "Other",
-    "locations": [
-      "Addison, TX (Hybrid)"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/tanium/jobs/8180996",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788959230,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:tanium:8181014",
     "source": "greenhouse",
     "company": "Tanium",
@@ -225734,6 +225994,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1788900825,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:tanium:8180996",
+    "source": "greenhouse",
+    "company": "Tanium",
+    "title": "Sales Intern \u2013\u00a0Summer 2027",
+    "category": "Other",
+    "locations": [
+      "Addison, TX (Hybrid)"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8180996",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788959230,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -225755,23 +226032,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:towerresearchcapital:8138524",
-    "source": "greenhouse",
-    "company": "Tower Research Capital",
-    "title": "Quantitative Developer Intern",
-    "category": "Software",
-    "locations": [
-      "Singapore"
-    ],
-    "terms": [],
-    "url": "https://www.tower-research.com/open-positions/?gh_jid=8138524",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1787036559,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:towerresearchcapital:7011493",
     "source": "greenhouse",
     "company": "Tower Research Capital",
@@ -225785,6 +226045,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1750874239,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:towerresearchcapital:8138524",
+    "source": "greenhouse",
+    "company": "Tower Research Capital",
+    "title": "Quantitative Developer Intern",
+    "category": "Software",
+    "locations": [
+      "Singapore"
+    ],
+    "terms": [],
+    "url": "https://www.tower-research.com/open-positions/?gh_jid=8138524",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1787036559,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -225904,23 +226181,6 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1786121245,
-    "first_seen": 1789665337,
-    "emailed": true
-  },
-  {
-    "uid": "greenhouse:vardaspace:7824817003",
-    "source": "greenhouse",
-    "company": "Varda Space Industries",
-    "title": "Structures Engineering Internship - Spring 2027",
-    "category": "Software",
-    "locations": [
-      "El Segundo, California, United States"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824817003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1786121253,
     "first_seen": 1789665337,
     "emailed": true
   },
@@ -231181,7 +231441,7 @@
     ],
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Minneapolis-MN/Intern---ASIC-Validation_JR111823",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1789430400,
     "first_seen": 1789514229,
     "emailed": false
@@ -232483,7 +232743,7 @@
     ],
     "url": "https://careers.hfsinclair.com/job/Dallas-Monitoring-and-Optimization-Engineer-Intern-TX-75219/1430069700/?ats=successfactors",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1789482121,
     "first_seen": 1789485573,
     "emailed": false
@@ -242555,7 +242815,7 @@
     ],
     "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Technology-Summer-Analyst---Various-Locations---NAELFY27_R00355981",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788998400,
     "first_seen": 1789082791,
     "emailed": false
@@ -252357,7 +252617,7 @@
     ],
     "url": "https://jobs.smartrecruiters.com/M3USA/744000148244649",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788876321,
     "first_seen": 1788878664,
     "emailed": true
@@ -256634,7 +256894,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171692",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788561966,
     "first_seen": 1788563942,
     "emailed": true
@@ -267403,7 +267663,7 @@
     ],
     "url": "https://careersus-shure.icims.com/jobs/4967/job?mobile=true&needsRedirect=false",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788401120,
     "first_seen": 1788428589,
     "emailed": false
@@ -287240,19 +287500,21 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:imc:4842595101",
-    "source": "greenhouse",
-    "company": "IMC",
-    "title": "Quant Performance Engineer Intern - Summer 2027",
+    "uid": "simplify:81f31a55-3c12-476c-bb99-e74e63986e74",
+    "source": "simplify",
+    "company": "IMC Trading",
+    "title": "Performance Engineer Intern",
     "category": "Software",
     "locations": [
-      "Chicago, United States"
+      "Chicago, IL"
     ],
-    "terms": [],
+    "terms": [
+      "Summer 2027"
+    ],
     "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4842595101",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1787866779,
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1787869657,
     "first_seen": 1787872722,
     "emailed": true
   },
@@ -289707,7 +289969,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/whitewatermidstream/jobs/5217853007",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1787763856,
     "first_seen": 1787767728,
     "emailed": false
@@ -335032,44 +335294,6 @@
     "date_posted": 1784020124,
     "first_seen": 1784026751,
     "emailed": false
-  },
-  {
-    "uid": "simplify:e0e4bbf9-704d-4b91-a44f-4b0a8ca4be36",
-    "source": "simplify",
-    "company": "RTX",
-    "title": "Industrial Intern - Software Engineering",
-    "category": "Software",
-    "locations": [
-      "Hereford, UK"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/Malvern-Worcestershire/Industrial-Placement---Software-Engineering_01833151",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776031588,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:15aced23-28d6-42cd-8fdd-bd680d750720",
-    "source": "simplify",
-    "company": "CoorsTek",
-    "title": "Computational Materials Engineering Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Golden, CO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Computational-Materials-Engineering-Intern_R-113367",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776031586,
-    "first_seen": 1784003708,
-    "emailed": true
   },
   {
     "uid": "simplify:3b67fbae-f90f-4a69-8f60-ec73bb398ac4",
@@ -388740,25 +388964,6 @@
     "emailed": true
   },
   {
-    "uid": "simplify:89853369-c8a2-4952-91b2-8db159dfbd9c",
-    "source": "simplify",
-    "company": "GRVTY",
-    "title": "Russian Multi-Disciplined Language Analyst",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Odenton, MD"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://job-boards.greenhouse.io/grvty/jobs/4217623009",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776031976,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:d3d4026f-7692-4702-b165-7ab30790335c",
     "source": "simplify",
     "company": "Worcester Polytechnic Institute",
@@ -395266,7 +395471,7 @@
     ],
     "url": "https://boards.greenhouse.io/embed/job_app?token=8049938",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1783549628,
     "first_seen": 1784003708,
     "emailed": true
@@ -396874,7 +397079,7 @@
     ],
     "url": "https://www.akunacapital.com/careers/job/8018853/?gh_jid=8018853",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1783980581,
     "first_seen": 1784003708,
     "emailed": true
@@ -400219,6 +400424,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1775772398,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:89853369-c8a2-4952-91b2-8db159dfbd9c",
+    "source": "pittcsc",
+    "company": "GRVTY",
+    "title": "Russian Multi-Disciplined Language Analyst",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Odenton, MD"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://job-boards.greenhouse.io/grvty/jobs/4217623009",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776031976,
     "first_seen": 1784003708,
     "emailed": true
   },
