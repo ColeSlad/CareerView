@@ -1,5 +1,67 @@
 [
   {
+    "uid": "vanshb03:6c0ee6cb-b42a-4179-ade6-a10093318af3",
+    "source": "vanshb03",
+    "company": "Emerson Collective",
+    "title": "Technology Intern, CRM AI Enablement",
+    "category": "Software",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1WJ",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1795131793,
+    "first_seen": 1796882113,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:e994443d-13bb-4c7a-91ee-e578e761c45b",
+    "source": "vanshb03",
+    "company": "Nabors",
+    "title": "IT Cybersecurity Intern",
+    "category": "Software",
+    "locations": [
+      "Houston, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1WL",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1794787200,
+    "first_seen": 1796882113,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:05a2faaa-dc57-44a1-ac09-9b54de80320a",
+    "source": "vanshb03",
+    "company": "Lockheed Martin",
+    "title": "AI Intern, IT Health Digital Solutions",
+    "category": "Software",
+    "locations": [
+      "Fort Worth, TX",
+      "Orlando, FL",
+      "Owego, NY",
+      "Littleton, CO",
+      "Middlebury, CT",
+      "Arlington, VA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/1WM",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796879251,
+    "first_seen": 1796882113,
+    "emailed": true
+  },
+  {
     "uid": "pittcsc:ce132c3f-1fa7-4782-9ab5-64f452d94dfe",
     "source": "pittcsc",
     "company": "S&P Global ",
@@ -86930,23 +86992,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:duolingo:8933791002",
-    "source": "greenhouse",
-    "company": "Duolingo",
-    "title": "Product Designer, Thrive Intern",
-    "category": "Software",
-    "locations": [
-      "Pittsburgh, PA"
-    ],
-    "terms": [],
-    "url": "https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1794254405,
-    "first_seen": 1794264343,
-    "emailed": true
-  },
-  {
     "uid": "workday:micron:/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--Dry-Etch_JR107326",
     "source": "workday",
     "company": "Micron",
@@ -118975,23 +119020,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8333074",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "San Francisco, New York City, Seattle"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377166,
-    "first_seen": 1793386205,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:stripe:8333122",
     "source": "greenhouse",
     "company": "Stripe",
@@ -119007,6 +119035,23 @@
     "date_posted": 1793377161,
     "first_seen": 1793386205,
     "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8333074",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Master's Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "San Francisco, New York City, Seattle"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377166,
+    "first_seen": 1793386205,
+    "emailed": true
   },
   {
     "uid": "greenhouse:stripe:8328664",
@@ -125647,7 +125692,7 @@
     ],
     "url": "https://fau.wd1.myworkdayjobs.com/FAU/job/Boca-Raton/Data-Analyst-Internship_REQ23060",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793145600,
     "first_seen": 1793230714,
     "emailed": false
@@ -237968,23 +238013,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8130805",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Software Engineer, Intern (Summer)",
-    "category": "Software",
-    "locations": [
-      "Toronto"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8130805",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788218508,
-    "first_seen": 1789514229,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8128745",
     "source": "greenhouse",
     "company": "Stripe",
@@ -238000,6 +238028,23 @@
     "date_posted": 1788214845,
     "first_seen": 1789514229,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:stripe:8130805",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Software Engineer, Intern (Summer)",
+    "category": "Software",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788218508,
+    "first_seen": 1789514229,
+    "emailed": false
   },
   {
     "uid": "greenhouse:stripe:8097801",
