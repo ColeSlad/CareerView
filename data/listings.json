@@ -1,5 +1,138 @@
 [
   {
+    "uid": "pittcsc:03c99f54-2456-40e5-9542-860a3d2f1c60",
+    "source": "pittcsc",
+    "company": "Lumentum",
+    "title": "Process Software Automation Co-op/Intern",
+    "category": "Software",
+    "locations": [
+      "Ottawa, ON, Canada"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Process-Software-Automation-Co-op-Intern_2026516",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776780681,
+    "first_seen": 1797523584,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:9cae0d6c-f499-44c5-a5a9-5234789fde77",
+    "source": "pittcsc",
+    "company": "Viavi Solutions",
+    "title": "Software Development Intern",
+    "category": "Hardware",
+    "locations": [
+      "Germantown, MD"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Development-Intern_260004594-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776780410,
+    "first_seen": 1797523584,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:82d96a08-e59e-4f51-9e70-54d3f74e23c2",
+    "source": "pittcsc",
+    "company": "Royal Bank of Canada",
+    "title": "Global Risk Analytics Intern - Grm - 4 Months",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Global-Risk-Analytics-Intern--4-Months-_R-0000168758-2",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776780505,
+    "first_seen": 1797523584,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:e1e01a47-7e14-4e65-b489-57688b4d6cf4",
+    "source": "pittcsc",
+    "company": "ABB",
+    "title": "Software Intern",
+    "category": "Hardware",
+    "locations": [
+      "Pointe-Claire, QC, Canada"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Summer-2026_JR00031678-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776781259,
+    "first_seen": 1797523584,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:913b635e-054e-4fb0-ae27-8a27e80eee96",
+    "source": "pittcsc",
+    "company": "Royal Bank of Canada",
+    "title": "Global Risk Analytics Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Global-Risk-Analytics-Intern--4-Months-_R-0000168758-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776780760,
+    "first_seen": 1797523584,
+    "emailed": false
+  },
+  {
+    "uid": "vanshb03:1a5bc177-4471-4aff-9239-15ea5540f893",
+    "source": "vanshb03",
+    "company": "The New York Times",
+    "title": "Cybersecurity Intern",
+    "category": "Software",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/23y",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797518255,
+    "first_seen": 1797523584,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:02275379-0865-48aa-bf57-b016aaba4ed7",
+    "source": "vanshb03",
+    "company": "Vertiv",
+    "title": "AI Intern",
+    "category": "Software",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "url": "https://go.vansh.nyc/23z",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797467822,
+    "first_seen": 1797523584,
+    "emailed": true
+  },
+  {
     "uid": "simplify:0bd6b639-e650-429c-b3cd-128c427e9cef",
     "source": "simplify",
     "company": "WSP",
@@ -4818,7 +4951,7 @@
     ],
     "url": "https://go.vansh.nyc/22A",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797379200,
     "first_seen": 1797444415,
     "emailed": true
@@ -22136,7 +22269,7 @@
     ],
     "url": "https://go.vansh.nyc/1Xm",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796860800,
     "first_seen": 1796961356,
     "emailed": true
@@ -23975,19 +24108,19 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:asana:8443383",
+    "uid": "greenhouse:asana:8443434",
     "source": "greenhouse",
     "company": "Asana",
     "title": "Software Engineer Intern",
     "category": "Software",
     "locations": [
-      "Warsaw"
+      "Reykjav\u00edk"
     ],
     "terms": [],
-    "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1796934287,
+    "date_posted": 1796934281,
     "first_seen": 1796945126,
     "emailed": false
   },
@@ -24009,19 +24142,19 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:asana:8443434",
+    "uid": "greenhouse:asana:8443383",
     "source": "greenhouse",
     "company": "Asana",
     "title": "Software Engineer Intern",
     "category": "Software",
     "locations": [
-      "Reykjav\u00edk"
+      "Warsaw"
     ],
     "terms": [],
-    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+    "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1796934281,
+    "date_posted": 1796934287,
     "first_seen": 1796945126,
     "emailed": false
   },
@@ -66225,7 +66358,7 @@
     ],
     "url": "https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Spring-Intern_R26043805",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795478400,
     "first_seen": 1795830808,
     "emailed": false
@@ -66702,7 +66835,7 @@
     ],
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1794873600,
     "first_seen": 1795830808,
     "emailed": true
@@ -66857,7 +66990,7 @@
     ],
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1794873600,
     "first_seen": 1795830808,
     "emailed": true
@@ -70417,7 +70550,7 @@
     ],
     "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1795628067,
     "first_seen": 1795657856,
     "emailed": false
@@ -71094,38 +71227,42 @@
     "emailed": false
   },
   {
-    "uid": "lever:veeva:f277bc52-1dd6-4447-ac3b-a6127e625ec7",
-    "source": "lever",
-    "company": "Veeva",
-    "title": "Intern Software Engineer (Summer 2027)",
+    "uid": "simplify:9fed7089-fee2-42d5-9fda-8831aeb4c8ec",
+    "source": "simplify",
+    "company": "Veeva Systems",
+    "title": "Software Engineer Intern",
     "category": "Software",
     "locations": [
-      "California - Pleasanton"
+      "Pleasanton, CA"
     ],
-    "terms": [],
+    "terms": [
+      "Summer 2027"
+    ],
     "url": "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply",
-    "sponsorship": null,
+    "sponsorship": "Other",
     "active": true,
-    "date_posted": 1786639939,
+    "date_posted": 1795649752,
     "first_seen": 1795650533,
-    "emailed": false
+    "emailed": true
   },
   {
-    "uid": "lever:veeva:4738ae75-9f7b-4082-b129-69fb82f6d7b2",
-    "source": "lever",
-    "company": "Veeva",
-    "title": "Intern Software Engineer (Summer 2027)",
+    "uid": "simplify:6311d082-0432-408e-9686-a1c52be3cc65",
+    "source": "simplify",
+    "company": "Veeva Systems",
+    "title": "Software Engineer Intern",
     "category": "Software",
     "locations": [
-      "Massachusetts - Boston"
+      "Boston, MA"
     ],
-    "terms": [],
+    "terms": [
+      "Summer 2027"
+    ],
     "url": "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply",
-    "sponsorship": null,
+    "sponsorship": "Other",
     "active": true,
-    "date_posted": 1786639977,
+    "date_posted": 1795649750,
     "first_seen": 1795650533,
-    "emailed": false
+    "emailed": true
   },
   {
     "uid": "vanshb03:c2a12afb-39bf-40f2-bee7-0f807d7d875b",
@@ -84114,7 +84251,7 @@
     ],
     "url": "https://go.vansh.nyc/1Df",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795124808,
     "first_seen": 1795126615,
     "emailed": true
@@ -84266,7 +84403,7 @@
     ],
     "url": "https://go.vansh.nyc/1Dn",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795124808,
     "first_seen": 1795126615,
     "emailed": true
@@ -103609,7 +103746,7 @@
     ],
     "url": "https://go.vansh.nyc/1uq",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788912000,
     "first_seen": 1794379626,
     "emailed": true
@@ -143346,23 +143483,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8333074",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "San Francisco, New York City, Seattle"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377166,
-    "first_seen": 1793386205,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:stripe:8333122",
     "source": "greenhouse",
     "company": "Stripe",
@@ -143378,6 +143498,23 @@
     "date_posted": 1793377161,
     "first_seen": 1793386205,
     "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8333074",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Master's Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "San Francisco, New York City, Seattle"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377166,
+    "first_seen": 1793386205,
+    "emailed": true
   },
   {
     "uid": "greenhouse:stripe:8328664",
@@ -253748,23 +253885,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:dvtrading:4732700005",
-    "source": "greenhouse",
-    "company": "DV Trading",
-    "title": "Client Platforms Engineer Intern - Summer 2027",
-    "category": "Software",
-    "locations": [
-      "London"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732700005",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789049470,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:dvtrading:4732697005",
     "source": "greenhouse",
     "company": "DV Trading",
@@ -253780,6 +253900,23 @@
     "date_posted": 1789049314,
     "first_seen": 1789665337,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:dvtrading:4732700005",
+    "source": "greenhouse",
+    "company": "DV Trading",
+    "title": "Client Platforms Engineer Intern - Summer 2027",
+    "category": "Software",
+    "locations": [
+      "London"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732700005",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789049470,
+    "first_seen": 1789665337,
+    "emailed": false
   },
   {
     "uid": "greenhouse:dvtrading:4691295005",
@@ -254105,23 +254242,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:jumptrading:8027941",
-    "source": "greenhouse",
-    "company": "Jump Trading",
-    "title": "Campus Quantitative Trader (Intern)",
-    "category": "Software",
-    "locations": [
-      "Singapore"
-    ],
-    "terms": [],
-    "url": "https://www.jumptrading.com/hr/job?gh_jid=8027941",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1785740424,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:jumptrading:8050772",
     "source": "greenhouse",
     "company": "Jump Trading",
@@ -254139,19 +254259,19 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:jumptrading:8027952",
+    "uid": "greenhouse:jumptrading:8027941",
     "source": "greenhouse",
     "company": "Jump Trading",
-    "title": "Campus Systems Engineer (Intern)",
+    "title": "Campus Quantitative Trader (Intern)",
     "category": "Software",
     "locations": [
       "Singapore"
     ],
     "terms": [],
-    "url": "https://www.jumptrading.com/hr/job?gh_jid=8027952",
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8027941",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1785740411,
+    "date_posted": 1785740424,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -254171,6 +254291,23 @@
     "date_posted": 1783546769,
     "first_seen": 1789665337,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:jumptrading:8027952",
+    "source": "greenhouse",
+    "company": "Jump Trading",
+    "title": "Campus Systems Engineer (Intern)",
+    "category": "Software",
+    "locations": [
+      "Singapore"
+    ],
+    "terms": [],
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8027952",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1785740411,
+    "first_seen": 1789665337,
+    "emailed": false
   },
   {
     "uid": "greenhouse:lyft:8796124002",
@@ -255435,57 +255572,6 @@
     "emailed": true
   },
   {
-    "uid": "lever:veeva:bd55ddbb-577f-4961-aeeb-c3736af0b110",
-    "source": "lever",
-    "company": "Veeva",
-    "title": "Implementation Consultant Intern",
-    "category": "Software",
-    "locations": [
-      "China - Shanghai"
-    ],
-    "terms": [],
-    "url": "https://jobs.lever.co/veeva/bd55ddbb-577f-4961-aeeb-c3736af0b110/apply",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1725556358,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
-    "uid": "lever:veeva:87ae81ed-831f-4bc3-b12b-bf9a77f954c0",
-    "source": "lever",
-    "company": "Veeva",
-    "title": "Intern Technical Consultant",
-    "category": "Software",
-    "locations": [
-      "China - Shanghai"
-    ],
-    "terms": [],
-    "url": "https://jobs.lever.co/veeva/87ae81ed-831f-4bc3-b12b-bf9a77f954c0/apply",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1697205771,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
-    "uid": "lever:veeva:f7cea665-3f74-4f37-8e49-80e4d0805c3a",
-    "source": "lever",
-    "company": "Veeva",
-    "title": "Technology Consulting Intern - Entry-Level",
-    "category": "Software",
-    "locations": [
-      "Hungary - Budapest"
-    ],
-    "terms": [],
-    "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a/apply",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1636717212,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "lever:waabi:62700386-b9db-4c78-aec3-5ef59cbe841e",
     "source": "lever",
     "company": "Waabi",
@@ -255777,6 +255863,57 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1783607768,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "lever:veeva:bd55ddbb-577f-4961-aeeb-c3736af0b110",
+    "source": "lever",
+    "company": "Veeva",
+    "title": "Implementation Consultant Intern",
+    "category": "Software",
+    "locations": [
+      "China - Shanghai"
+    ],
+    "terms": [],
+    "url": "https://jobs.lever.co/veeva/bd55ddbb-577f-4961-aeeb-c3736af0b110/apply",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1725556358,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "lever:veeva:87ae81ed-831f-4bc3-b12b-bf9a77f954c0",
+    "source": "lever",
+    "company": "Veeva",
+    "title": "Intern Technical Consultant",
+    "category": "Software",
+    "locations": [
+      "China - Shanghai"
+    ],
+    "terms": [],
+    "url": "https://jobs.lever.co/veeva/87ae81ed-831f-4bc3-b12b-bf9a77f954c0/apply",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1697205771,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "lever:veeva:f7cea665-3f74-4f37-8e49-80e4d0805c3a",
+    "source": "lever",
+    "company": "Veeva",
+    "title": "Technology Consulting Intern - Entry-Level",
+    "category": "Software",
+    "locations": [
+      "Hungary - Budapest"
+    ],
+    "terms": [],
+    "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a/apply",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1636717212,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -261224,23 +261361,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:stripe:8130883",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Software Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "Singapore"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8130883",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788759860,
-    "first_seen": 1789514229,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8130867",
     "source": "greenhouse",
     "company": "Stripe",
@@ -261254,6 +261374,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1788215438,
+    "first_seen": 1789514229,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8130883",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Software Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "Singapore"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788759860,
     "first_seen": 1789514229,
     "emailed": false
   },
@@ -363655,120 +363792,6 @@
     "emailed": false
   },
   {
-    "uid": "simplify:03c99f54-2456-40e5-9542-860a3d2f1c60",
-    "source": "simplify",
-    "company": "Lumentum",
-    "title": "Process Software Automation Co-op/Intern",
-    "category": "Software",
-    "locations": [
-      "Ottawa, ON, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Process-Software-Automation-Co-op-Intern_2026516",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776780681,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:37f29c1c-945f-4e13-8bd8-5361bc6de5c8",
-    "source": "simplify",
-    "company": "LHV Bank",
-    "title": "Data & AI Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "London, UK"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://job-boards.eu.greenhouse.io/lhvuk/jobs/4846737101",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776780930,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:9cae0d6c-f499-44c5-a5a9-5234789fde77",
-    "source": "simplify",
-    "company": "Viavi Solutions",
-    "title": "Software Development Intern",
-    "category": "Hardware",
-    "locations": [
-      "Germantown, MD"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Development-Intern_260004594-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776780410,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:82d96a08-e59e-4f51-9e70-54d3f74e23c2",
-    "source": "simplify",
-    "company": "Royal Bank of Canada",
-    "title": "Global Risk Analytics Intern - Grm - 4 Months",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Global-Risk-Analytics-Intern--4-Months-_R-0000168758-2",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776780505,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:e1e01a47-7e14-4e65-b489-57688b4d6cf4",
-    "source": "simplify",
-    "company": "ABB",
-    "title": "Software Intern",
-    "category": "Hardware",
-    "locations": [
-      "Pointe-Claire, QC, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Summer-2026_JR00031678-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776781259,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:913b635e-054e-4fb0-ae27-8a27e80eee96",
-    "source": "simplify",
-    "company": "Royal Bank of Canada",
-    "title": "Global Risk Analytics Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Global-Risk-Analytics-Intern--4-Months-_R-0000168758-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776780760,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:f2d42428-7ccc-4bf4-b8af-e474e3e7bc0a",
     "source": "simplify",
     "company": "Mohawk",
@@ -420651,6 +420674,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1776751615,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:37f29c1c-945f-4e13-8bd8-5361bc6de5c8",
+    "source": "pittcsc",
+    "company": "LHV Bank",
+    "title": "Data & AI Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "London, UK"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://job-boards.eu.greenhouse.io/lhvuk/jobs/4846737101",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776780930,
     "first_seen": 1784003708,
     "emailed": true
   },
