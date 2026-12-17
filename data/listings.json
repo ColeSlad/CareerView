@@ -1,5 +1,43 @@
 [
   {
+    "uid": "simplify:4f46a01a-d152-4a18-9cf9-ff106eede269",
+    "source": "simplify",
+    "company": "Susquehanna International Group",
+    "title": "Quantitative Research Intern",
+    "category": "Quant",
+    "locations": [
+      "Bala Cynwyd, PA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://careers-sig.icims.com/jobs/10817/job?mobile=true&needsRedirect=false",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1793865150,
+    "first_seen": 1797550296,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:04690200-00da-4592-b697-fc3f8a39af9c",
+    "source": "simplify",
+    "company": "Susquehanna International Group",
+    "title": "Quantitative Systematic Trading Intern",
+    "category": "Quant",
+    "locations": [
+      "Bala Cynwyd, PA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://careers-sig.icims.com/jobs/10821/job?mobile=true&needsRedirect=false",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1793865150,
+    "first_seen": 1797550296,
+    "emailed": false
+  },
+  {
     "uid": "pittcsc:ade6b810-b8e1-4dfa-9c06-063ac2e80631",
     "source": "pittcsc",
     "company": " MAG Aerospace",
@@ -4377,7 +4415,7 @@
     ],
     "url": "https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797379200,
     "first_seen": 1797466849,
     "emailed": false
@@ -35837,7 +35875,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796671698,
     "first_seen": 1796688244,
     "emailed": true
@@ -100152,7 +100190,7 @@
     ],
     "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Contract-Operations---Analytics_36238R-1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794441600,
     "first_seen": 1794507136,
     "emailed": false
@@ -120928,23 +120966,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8332681",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Product Design Intern",
-    "category": "Other",
-    "locations": [
-      "San Francisco, Seattle, New York City"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8332681",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793923040,
-    "first_seen": 1793925192,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8332683",
     "source": "greenhouse",
     "company": "Stripe",
@@ -120958,6 +120979,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1793923063,
+    "first_seen": 1793925192,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8332681",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Product Design Intern",
+    "category": "Other",
+    "locations": [
+      "San Francisco, Seattle, New York City"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793923040,
     "first_seen": 1793925192,
     "emailed": false
   },
@@ -145423,23 +145461,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8333074",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "San Francisco, New York City, Seattle"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377166,
-    "first_seen": 1793386205,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:stripe:8333122",
     "source": "greenhouse",
     "company": "Stripe",
@@ -145457,19 +145478,19 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8328662",
+    "uid": "greenhouse:stripe:8333074",
     "source": "greenhouse",
     "company": "Stripe",
-    "title": "PhD Machine Learning Engineer, Intern",
+    "title": "Master's Machine Learning Engineer, Intern",
     "category": "Software",
     "locations": [
       "San Francisco, New York City, Seattle"
     ],
     "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1793377168,
+    "date_posted": 1793377166,
     "first_seen": 1793386205,
     "emailed": true
   },
@@ -145489,6 +145510,23 @@
     "date_posted": 1793377164,
     "first_seen": 1793386205,
     "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8328662",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "PhD Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "San Francisco, New York City, Seattle"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377168,
+    "first_seen": 1793386205,
+    "emailed": true
   },
   {
     "uid": "lever:cfsenergy:41725c72-2242-4ae4-815a-21064d7d7d05",
@@ -192139,7 +192177,7 @@
     ],
     "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---London---Whitehall/Industrial-Placement-Sofware-Engineer_R0033508",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792454400,
     "first_seen": 1792508350,
     "emailed": false
@@ -242337,23 +242375,6 @@
     "date_posted": 1790110670,
     "first_seen": 1790114460,
     "emailed": false
-  },
-  {
-    "uid": "greenhouse:waymo:8223735",
-    "source": "greenhouse",
-    "company": "Waymo",
-    "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-    "category": "Software",
-    "locations": [
-      "San Francisco, CA, USA"
-    ],
-    "terms": [],
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1790108545,
-    "first_seen": 1790114460,
-    "emailed": true
   },
   {
     "uid": "simplify:fe96599b-ae9d-442a-bdf8-12a9be06b62c",
