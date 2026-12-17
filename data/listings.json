@@ -1,5 +1,120 @@
 [
   {
+    "uid": "simplify:89e7916d-4328-4fcd-8259-a7bbcfa1a6af",
+    "source": "simplify",
+    "company": "McGill University",
+    "title": "Back-End Research Assistant Intern",
+    "category": "Software",
+    "locations": [
+      "Qu\u00e9bec City, QC, Canada"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "url": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797465600,
+    "first_seen": 1797551807,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:778872a2-e614-4302-b890-a0c9409c5f29",
+    "source": "simplify",
+    "company": "McGill University",
+    "title": "Front-End Developer Intern",
+    "category": "Software",
+    "locations": [
+      "Qu\u00e9bec City, QC, Canada"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "url": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Front-End-Student-RA_JR0000084345",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797465600,
+    "first_seen": 1797551807,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:72890862-8feb-41ba-958e-e09cd458a753",
+    "source": "simplify",
+    "company": "Jain Global",
+    "title": "Commodities Quantitative Research Extern Intern",
+    "category": "Quant",
+    "locations": [
+      "London, UK",
+      "Houston, TX"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797465600,
+    "first_seen": 1797551807,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:5dd5b412-9b68-4ecc-8a0f-45c6c2c99c7d",
+    "source": "simplify",
+    "company": "Meta",
+    "title": "Research Scientist Intern - Multimodal Sensor Foundation Models",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Burlingame, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://www.metacareers.com/jobs/1559676779328422",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797549127,
+    "first_seen": 1797551807,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:87b86ebb-59fa-4558-977c-f13f2c841f14",
+    "source": "simplify",
+    "company": "Regal Rexnord",
+    "title": "Information Technology Co-op",
+    "category": "Software",
+    "locations": [
+      "Lincoln, MO"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797465600,
+    "first_seen": 1797551807,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:7f989744-eeef-4e50-ab1a-fdfedb1173fe",
+    "source": "vanshb03",
+    "company": "Rocket Companies",
+    "title": "Marketing Application Developer Intern",
+    "category": "Software",
+    "locations": [
+      "Detroit, MI"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/243",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797465600,
+    "first_seen": 1797551807,
+    "emailed": true
+  },
+  {
     "uid": "simplify:4f46a01a-d152-4a18-9cf9-ff106eede269",
     "source": "simplify",
     "company": "Susquehanna International Group",
@@ -52352,7 +52467,7 @@
     ],
     "url": "https://go.vansh.nyc/1Pt",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796247449,
     "first_seen": 1796276337,
     "emailed": true
@@ -55840,7 +55955,7 @@
     ],
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1789084800,
     "first_seen": 1796232989,
     "emailed": false
@@ -78043,7 +78158,7 @@
     ],
     "url": "https://go.vansh.nyc/1GZ",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1795392000,
     "first_seen": 1795465796,
     "emailed": true
@@ -121675,7 +121790,7 @@
     ],
     "url": "https://go.vansh.nyc/1jp",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793918172,
     "first_seen": 1793922774,
     "emailed": true
@@ -243621,7 +243736,7 @@
     ],
     "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790029561,
     "first_seen": 1790052231,
     "emailed": true
@@ -256153,23 +256268,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:lyft:8767723002",
-    "source": "greenhouse",
-    "company": "Lyft",
-    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-    "category": "Software",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [],
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789145225,
-    "first_seen": 1789665337,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:lyft:8796124002",
     "source": "greenhouse",
     "company": "Lyft",
@@ -256183,6 +256281,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789145227,
+    "first_seen": 1789665337,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:lyft:8767723002",
+    "source": "greenhouse",
+    "company": "Lyft",
+    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+    "category": "Software",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [],
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789145225,
     "first_seen": 1789665337,
     "emailed": true
   },
@@ -256510,23 +256625,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7984564003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Manufacturing Engineering Intern Summer 2027",
-    "category": "Other",
-    "locations": [
-      "Long Beach, CA"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789585356,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:rocketlab:7988835003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -256540,6 +256638,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789591304,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:rocketlab:7984564003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Manufacturing Engineering Intern Summer 2027",
+    "category": "Other",
+    "locations": [
+      "Long Beach, CA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789585356,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -329582,7 +329697,7 @@
     ],
     "url": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-Corporate/Software-Dev-Engineer-Intern_R263660",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1787184000,
     "first_seen": 1787209270,
     "emailed": true
