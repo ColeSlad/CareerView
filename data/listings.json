@@ -1,5 +1,66 @@
 [
   {
+    "uid": "pittcsc:be4ea7de-eb75-4670-951c-a997825e29b7",
+    "source": "pittcsc",
+    "company": "Johnson & Johnson",
+    "title": "Post Doc Scientist Data Science AI/ML Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Cambridge, MA",
+      "New Hope, PA",
+      "Ambler, PA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Zug-Switzerland/Post-Doc-Scientist-Data-Science-AI-ML_R-071095-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776751690,
+    "first_seen": 1797491160,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:674ef367-e33f-4289-b2c5-cbaf0ed7f53a",
+    "source": "pittcsc",
+    "company": "NVIDIA",
+    "title": "Software Engineering Intern - Robot Learning Platform",
+    "category": "Software",
+    "locations": [
+      "California",
+      "Santa Clara, CA",
+      "United States"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Robot-Learning-Platform---Fall-2026_JR2015575",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776751661,
+    "first_seen": 1797491160,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:16d8aa4f-5c2d-48e3-9ea2-4c8cba0e7881",
+    "source": "pittcsc",
+    "company": "S&P Global ",
+    "title": "ETF Analyst Intern - Business & Product Analysis",
+    "category": "Product",
+    "locations": [
+      "NYC"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/ETF-Analyst-Intern---Business---Product-Analysis_321942-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776751607,
+    "first_seen": 1797491160,
+    "emailed": false
+  },
+  {
     "uid": "simplify:d77a5d10-a5a4-49df-9701-7e019c69b4ec",
     "source": "simplify",
     "company": "Apple",
@@ -20618,7 +20679,7 @@
     ],
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202612-131160",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796860800,
     "first_seen": 1796961356,
     "emailed": false
@@ -23001,19 +23062,19 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:asana:8443434",
+    "uid": "greenhouse:asana:8443383",
     "source": "greenhouse",
     "company": "Asana",
     "title": "Software Engineer Intern",
     "category": "Software",
     "locations": [
-      "Reykjav\u00edk"
+      "Warsaw"
     ],
     "terms": [],
-    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+    "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1796934281,
+    "date_posted": 1796934287,
     "first_seen": 1796945126,
     "emailed": false
   },
@@ -23035,19 +23096,19 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:asana:8443383",
+    "uid": "greenhouse:asana:8443434",
     "source": "greenhouse",
     "company": "Asana",
     "title": "Software Engineer Intern",
     "category": "Software",
     "locations": [
-      "Warsaw"
+      "Reykjav\u00edk"
     ],
     "terms": [],
-    "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1796934287,
+    "date_posted": 1796934281,
     "first_seen": 1796945126,
     "emailed": false
   },
@@ -142447,23 +142508,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8333122",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "Toronto"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8333122",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377161,
-    "first_seen": 1793386205,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8333074",
     "source": "greenhouse",
     "company": "Stripe",
@@ -142481,19 +142525,19 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:stripe:8328664",
+    "uid": "greenhouse:stripe:8333122",
     "source": "greenhouse",
     "company": "Stripe",
-    "title": "PhD Machine Learning Engineer, Intern",
+    "title": "Master's Machine Learning Engineer, Intern",
     "category": "Software",
     "locations": [
       "Toronto"
     ],
     "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+    "url": "https://stripe.com/jobs/search?gh_jid=8333122",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1793377164,
+    "date_posted": 1793377161,
     "first_seen": 1793386205,
     "emailed": false
   },
@@ -142513,6 +142557,23 @@
     "date_posted": 1793377168,
     "first_seen": 1793386205,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:stripe:8328664",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "PhD Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377164,
+    "first_seen": 1793386205,
+    "emailed": false
   },
   {
     "uid": "lever:cfsenergy:41725c72-2242-4ae4-815a-21064d7d7d05",
@@ -184980,7 +185041,7 @@
     ],
     "url": "https://jobs.lever.co/analyticpartners/006928a3-9a6d-49a3-be4f-46d77f0bb302/apply",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792620672,
     "first_seen": 1792616196,
     "emailed": true
@@ -203937,7 +203998,7 @@
     ],
     "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1791763200,
     "first_seen": 1791846744,
     "emailed": false
@@ -249528,23 +249589,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7990270003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Systems Engineering Intern Summer 2027",
-    "category": "Software",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789678770,
-    "first_seen": 1789680805,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:rocketlab:7990272003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -249558,6 +249602,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789678706,
+    "first_seen": 1789680805,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:rocketlab:7990270003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Systems Engineering Intern Summer 2027",
+    "category": "Software",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789678770,
     "first_seen": 1789680805,
     "emailed": true
   },
@@ -252849,23 +252910,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:dvtrading:4732697005",
-    "source": "greenhouse",
-    "company": "DV Trading",
-    "title": "Client Platforms Engineer Intern - Summer 2027",
-    "category": "Software",
-    "locations": [
-      "New York"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732697005",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789049314,
-    "first_seen": 1789665337,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:dvtrading:4732700005",
     "source": "greenhouse",
     "company": "DV Trading",
@@ -252881,6 +252925,23 @@
     "date_posted": 1789049470,
     "first_seen": 1789665337,
     "emailed": false
+  },
+  {
+    "uid": "greenhouse:dvtrading:4732697005",
+    "source": "greenhouse",
+    "company": "DV Trading",
+    "title": "Client Platforms Engineer Intern - Summer 2027",
+    "category": "Software",
+    "locations": [
+      "New York"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732697005",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789049314,
+    "first_seen": 1789665337,
+    "emailed": true
   },
   {
     "uid": "greenhouse:dvtrading:4691295005",
@@ -253274,23 +253335,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:lyft:8767723002",
-    "source": "greenhouse",
-    "company": "Lyft",
-    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-    "category": "Software",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [],
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789145225,
-    "first_seen": 1789665337,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:lyft:8796124002",
     "source": "greenhouse",
     "company": "Lyft",
@@ -253304,6 +253348,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789145227,
+    "first_seen": 1789665337,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:lyft:8767723002",
+    "source": "greenhouse",
+    "company": "Lyft",
+    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+    "category": "Software",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [],
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789145225,
     "first_seen": 1789665337,
     "emailed": true
   },
@@ -253597,23 +253658,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7984943003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Manufacturing Engineering Intern Spring 2027",
-    "category": "Other",
-    "locations": [
-      "Long Beach, CA"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789585321,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:rocketlab:7987020003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -253627,6 +253671,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789585340,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:rocketlab:7984943003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Manufacturing Engineering Intern Spring 2027",
+    "category": "Other",
+    "locations": [
+      "Long Beach, CA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789585321,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -253954,23 +254015,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:towerresearchcapital:8138524",
-    "source": "greenhouse",
-    "company": "Tower Research Capital",
-    "title": "Quantitative Developer Intern",
-    "category": "Software",
-    "locations": [
-      "Singapore"
-    ],
-    "terms": [],
-    "url": "https://www.tower-research.com/open-positions/?gh_jid=8138524",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1787036559,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:towerresearchcapital:7011493",
     "source": "greenhouse",
     "company": "Tower Research Capital",
@@ -253984,6 +254028,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1750874239,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:towerresearchcapital:8138524",
+    "source": "greenhouse",
+    "company": "Tower Research Capital",
+    "title": "Quantitative Developer Intern",
+    "category": "Software",
+    "locations": [
+      "Singapore"
+    ],
+    "terms": [],
+    "url": "https://www.tower-research.com/open-positions/?gh_jid=8138524",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1787036559,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -362756,87 +362817,6 @@
     "emailed": false
   },
   {
-    "uid": "simplify:be4ea7de-eb75-4670-951c-a997825e29b7",
-    "source": "simplify",
-    "company": "Johnson & Johnson",
-    "title": "Post Doc Scientist Data Science AI/ML Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Cambridge, MA",
-      "New Hope, PA",
-      "Ambler, PA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Zug-Switzerland/Post-Doc-Scientist-Data-Science-AI-ML_R-071095-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776751690,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:674ef367-e33f-4289-b2c5-cbaf0ed7f53a",
-    "source": "simplify",
-    "company": "NVIDIA",
-    "title": "Software Engineering Intern - Robot Learning Platform",
-    "category": "Software",
-    "locations": [
-      "California",
-      "Santa Clara, CA",
-      "United States"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Robot-Learning-Platform---Fall-2026_JR2015575",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776751661,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:65d2f7c5-bd84-43d5-ac0d-207793327798",
-    "source": "simplify",
-    "company": "Zoox",
-    "title": "PhD Research Intern - Multi-Modal Foundation Encoder for Perception",
-    "category": "AI/ML/Data",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "terms": [
-      "Summer 2026",
-      "Fall 2026"
-    ],
-    "url": "https://jobs.lever.co/zoox/44721ec7-87ce-4b24-95a1-b949c6d9b17c/apply",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776751615,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:16d8aa4f-5c2d-48e3-9ea2-4c8cba0e7881",
-    "source": "simplify",
-    "company": "S&P Global ",
-    "title": "ETF Analyst Intern - Business & Product Analysis",
-    "category": "Product",
-    "locations": [
-      "NYC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/ETF-Analyst-Intern---Business---Product-Analysis_321942-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776751607,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:029427e5-d571-423d-84ca-6f3bcf7502ac",
     "source": "simplify",
     "company": "TikTok",
@@ -419832,6 +419812,26 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1776724264,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:65d2f7c5-bd84-43d5-ac0d-207793327798",
+    "source": "pittcsc",
+    "company": "Zoox",
+    "title": "PhD Research Intern - Multi-Modal Foundation Encoder for Perception",
+    "category": "AI/ML/Data",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "terms": [
+      "Summer 2026",
+      "Fall 2026"
+    ],
+    "url": "https://jobs.lever.co/zoox/44721ec7-87ce-4b24-95a1-b949c6d9b17c/apply",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776751615,
     "first_seen": 1784003708,
     "emailed": true
   },
