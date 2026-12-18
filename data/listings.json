@@ -1,5 +1,115 @@
 [
   {
+    "uid": "simplify:4fd88fc7-1ee2-4106-a046-2112be57bfae",
+    "source": "simplify",
+    "company": "Apple",
+    "title": "Software Engineer Intern - AI & Data Platforms",
+    "category": "Software",
+    "locations": [
+      "London, UK"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://jobs.apple.com/en-us/details/200699899",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797610159,
+    "first_seen": 1797615564,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:d64c7214-941a-40e9-b008-f75b9cc41364",
+    "source": "simplify",
+    "company": "Boston Dynamics",
+    "title": "Software Intern - Multiple Teams",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797552000,
+    "first_seen": 1797615564,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:43bd0e8c-ddb3-484b-a69b-e2cc6506260a",
+    "source": "simplify",
+    "company": "Medical Associates Clinic & Health Plans",
+    "title": "IT AI Development Intern",
+    "category": "Software",
+    "locations": [
+      "Dubuque, IA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797609877,
+    "first_seen": 1797615564,
+    "emailed": true
+  },
+  {
+    "uid": "vanshb03:c88011e2-e725-4461-9bea-f083c9dc9660",
+    "source": "vanshb03",
+    "company": "Hammond Power Solutions",
+    "title": "HRIS & Data Analytics Co-op",
+    "category": "Software",
+    "locations": [
+      "Guelph, Canada"
+    ],
+    "terms": [
+      "Winter"
+    ],
+    "url": "https://go.vansh.nyc/24N",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796398119,
+    "first_seen": 1797615564,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:rubrik:8166537",
+    "source": "greenhouse",
+    "company": "Rubrik Job Board",
+    "title": "Software Engineer (CPD) - Winter Intern",
+    "category": "Software",
+    "locations": [
+      "Bangalore"
+    ],
+    "terms": [],
+    "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788698842,
+    "first_seen": 1797615564,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:verkada:5326620007",
+    "source": "greenhouse",
+    "company": "Verkada",
+    "title": "Product Design Mechanical Engineer (Summer Co-op)",
+    "category": "Other",
+    "locations": [
+      "San Mateo, CA United States"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1797615241,
+    "first_seen": 1797615564,
+    "emailed": false
+  },
+  {
     "uid": "pittcsc:df3e5115-f1d2-477f-b7e8-20a275bf2d04",
     "source": "pittcsc",
     "company": "RTX",
@@ -285,6 +395,25 @@
     "emailed": false
   },
   {
+    "uid": "vanshb03:45b2d1e2-b50e-4f2b-b5e9-d91433e52350",
+    "source": "vanshb03",
+    "company": "GM Financial",
+    "title": "Data Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Fort Worth, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/24H",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797552000,
+    "first_seen": 1797610948,
+    "emailed": true
+  },
+  {
     "uid": "pittcsc:c35d1b43-249a-4765-8cf5-ae533ce5aaa6",
     "source": "pittcsc",
     "company": "Leidos",
@@ -319,25 +448,6 @@
     "sponsorship": "U.S. Citizenship is Required",
     "active": true,
     "date_posted": 1797441669,
-    "first_seen": 1797610948,
-    "emailed": true
-  },
-  {
-    "uid": "vanshb03:45b2d1e2-b50e-4f2b-b5e9-d91433e52350",
-    "source": "vanshb03",
-    "company": "GM Financial",
-    "title": "Data Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "Fort Worth, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "url": "https://go.vansh.nyc/24H",
-    "sponsorship": "Other",
-    "active": true,
-    "date_posted": 1797552000,
     "first_seen": 1797610948,
     "emailed": true
   },
@@ -3606,7 +3716,7 @@
     ],
     "url": "https://go.vansh.nyc/23B",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797465600,
     "first_seen": 1797534468,
     "emailed": true
@@ -29374,7 +29484,7 @@
     ],
     "url": "https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75/application?embed=true",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796774400,
     "first_seen": 1796876279,
     "emailed": false
@@ -96329,7 +96439,7 @@
     ],
     "url": "https://helcim.careers.hibob.com/jobs/aa77ff61-8d21-4cef-a633-9960bde8ca3a",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1794603401,
     "first_seen": 1794625417,
     "emailed": false
@@ -122652,23 +122762,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8332683",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Product Design Intern",
-    "category": "Other",
-    "locations": [
-      "Toronto"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8332683",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793923063,
-    "first_seen": 1793925192,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8332681",
     "source": "greenhouse",
     "company": "Stripe",
@@ -122682,6 +122775,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1793923040,
+    "first_seen": 1793925192,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8332683",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Product Design Intern",
+    "category": "Other",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793923063,
     "first_seen": 1793925192,
     "emailed": false
   },
@@ -129065,7 +129175,7 @@
     ],
     "url": "https://go.vansh.nyc/1gf",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1784145553,
     "first_seen": 1793809996,
     "emailed": true
@@ -189133,7 +189243,7 @@
     ],
     "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Decision-Science---Marketing---Communications-Intern_R-53354",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792540800,
     "first_seen": 1792622527,
     "emailed": false
@@ -200882,7 +200992,7 @@
     ],
     "url": "https://jobs.jobvite.com/src-inc/job/oC3GAfwF?nl=1&nl=1&fr=false",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788041539,
     "first_seen": 1792191648,
     "emailed": true
@@ -205014,23 +205124,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:sigmacomputing:8034205003",
-    "source": "greenhouse",
-    "company": "Sigma Computing",
-    "title": "Technical Writer Intern (Summer 2027)",
-    "category": "Software",
-    "locations": [
-      "New York, NY"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1792017542,
-    "first_seen": 1792017755,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:sigmacomputing:8034168003",
     "source": "greenhouse",
     "company": "Sigma Computing",
@@ -205044,6 +205137,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1792017539,
+    "first_seen": 1792017755,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:sigmacomputing:8034205003",
+    "source": "greenhouse",
+    "company": "Sigma Computing",
+    "title": "Technical Writer Intern (Summer 2027)",
+    "category": "Software",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1792017542,
     "first_seen": 1792017755,
     "emailed": true
   },
@@ -245307,7 +245417,7 @@
     ],
     "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1790029561,
     "first_seen": 1790052231,
     "emailed": true
@@ -264924,23 +265034,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8130805",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Software Engineer, Intern (Summer)",
-    "category": "Software",
-    "locations": [
-      "Toronto"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8130805",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788218508,
-    "first_seen": 1789514229,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8128745",
     "source": "greenhouse",
     "company": "Stripe",
@@ -264956,6 +265049,23 @@
     "date_posted": 1788214845,
     "first_seen": 1789514229,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:stripe:8130805",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Software Engineer, Intern (Summer)",
+    "category": "Software",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788218508,
+    "first_seen": 1789514229,
+    "emailed": false
   },
   {
     "uid": "greenhouse:stripe:8097801",
@@ -302833,7 +302943,7 @@
     ],
     "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017547",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788402957,
     "first_seen": 1788428589,
     "emailed": false
@@ -323207,7 +323317,7 @@
     "uid": "lever:palantir:09846827-b931-4a9f-bd64-c3bb8860187b",
     "source": "lever",
     "company": "Palantir",
-    "title": "Privacy and Civil Liberties Software Engineer, Internship",
+    "title": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
     "category": "Software",
     "locations": [
       "New York, NY"
@@ -343533,7 +343643,7 @@
     ],
     "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/MBA-Intern--Product-Management---Summer-2027_R2615805",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1786060800,
     "first_seen": 1786144163,
     "emailed": false
