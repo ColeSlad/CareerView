@@ -1,5 +1,43 @@
 [
   {
+    "uid": "pittcsc:9430a201-fe3c-436a-9cb4-361fb296ee24",
+    "source": "pittcsc",
+    "company": "General Dynamics Mission Systems",
+    "title": "Intern Software Engineer",
+    "category": "Software",
+    "locations": [
+      "Orlando, FL"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://careers-gdms.icims.com/jobs/72207/job?mobile=true&needsRedirect=false",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776924586,
+    "first_seen": 1797663233,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:75d6263f-2c21-46a5-90cc-31fedebf6aba",
+    "source": "pittcsc",
+    "company": "Halliburton",
+    "title": "Data Scientist Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Oxford, UK"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://jobs.halliburton.com/job/Abingdon-Abingdon_Data-Scientist-Internship-OXF-OX14-4RW/1384809800/?ats=successfactors",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776924325,
+    "first_seen": 1797663233,
+    "emailed": false
+  },
+  {
     "uid": "simplify:860eb396-9db2-4e40-bdff-8096c0e54d00",
     "source": "simplify",
     "company": "Redwood Research",
@@ -17475,7 +17513,7 @@
     ],
     "url": "https://jobs.ametek.com/job/Houston-AI-&-Analytics-Intern-TX-77064/1454377600/?ats=successfactors",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797303194,
     "first_seen": 1797313375,
     "emailed": false
@@ -31328,23 +31366,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:asana:8443434",
-    "source": "greenhouse",
-    "company": "Asana",
-    "title": "Software Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "Reykjav\u00edk"
-    ],
-    "terms": [],
-    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1796934281,
-    "first_seen": 1796945126,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:asana:8443370",
     "source": "greenhouse",
     "company": "Asana",
@@ -31375,6 +31396,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1796934287,
+    "first_seen": 1796945126,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:asana:8443434",
+    "source": "greenhouse",
+    "company": "Asana",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Reykjav\u00edk"
+    ],
+    "terms": [],
+    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1796934281,
     "first_seen": 1796945126,
     "emailed": false
   },
@@ -57723,25 +57761,6 @@
     "active": true,
     "date_posted": 1796075960,
     "first_seen": 1796248738,
-    "emailed": false
-  },
-  {
-    "uid": "simplify:9430a201-fe3c-436a-9cb4-361fb296ee24",
-    "source": "simplify",
-    "company": "General Dynamics Mission Systems",
-    "title": "Intern Software Engineer",
-    "category": "Software",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://careers-gdms.icims.com/jobs/72207/job?mobile=true&needsRedirect=false",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776924586,
-    "first_seen": 1796232989,
     "emailed": false
   },
   {
@@ -150302,23 +150321,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8333074",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "San Francisco, New York City, Seattle"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377166,
-    "first_seen": 1793386205,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:stripe:8333122",
     "source": "greenhouse",
     "company": "Stripe",
@@ -150334,6 +150336,23 @@
     "date_posted": 1793377161,
     "first_seen": 1793386205,
     "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8333074",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Master's Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "San Francisco, New York City, Seattle"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377166,
+    "first_seen": 1793386205,
+    "emailed": true
   },
   {
     "uid": "greenhouse:stripe:8328664",
@@ -164459,7 +164478,7 @@
     ],
     "url": "https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7/apply",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1793064670,
     "first_seen": 1793076751,
     "emailed": false
@@ -208151,23 +208170,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:sigmacomputing:8034205003",
-    "source": "greenhouse",
-    "company": "Sigma Computing",
-    "title": "Technical Writer Intern (Summer 2027)",
-    "category": "Software",
-    "locations": [
-      "New York, NY"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1792017542,
-    "first_seen": 1792017755,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:sigmacomputing:8034168003",
     "source": "greenhouse",
     "company": "Sigma Computing",
@@ -208181,6 +208183,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1792017539,
+    "first_seen": 1792017755,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:sigmacomputing:8034205003",
+    "source": "greenhouse",
+    "company": "Sigma Computing",
+    "title": "Technical Writer Intern (Summer 2027)",
+    "category": "Software",
+    "locations": [
+      "New York, NY"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1792017542,
     "first_seen": 1792017755,
     "emailed": true
   },
@@ -233030,23 +233049,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8194291",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Data Analyst, Intern",
-    "category": "Software",
-    "locations": [
-      "New York, Seattle, South San Francisco HQ"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1790867129,
-    "first_seen": 1790872912,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8194287",
     "source": "greenhouse",
     "company": "Stripe",
@@ -233060,6 +233062,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1790867136,
+    "first_seen": 1790872912,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8194291",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Data Analyst, Intern",
+    "category": "Software",
+    "locations": [
+      "New York, Seattle, South San Francisco HQ"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1790867129,
     "first_seen": 1790872912,
     "emailed": false
   },
@@ -260551,23 +260570,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:epicgames:6138134004",
-    "source": "greenhouse",
-    "company": "Epic Games",
-    "title": "Machine Learning Intern",
-    "category": "Software",
-    "locations": [
-      "BLANK,BLANK,Multiple Locations"
-    ],
-    "terms": [],
-    "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1786119174,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:epicgames:5708589004",
     "source": "greenhouse",
     "company": "Epic Games",
@@ -260578,6 +260580,23 @@
     ],
     "terms": [],
     "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1786119174,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:epicgames:6138134004",
+    "source": "greenhouse",
+    "company": "Epic Games",
+    "title": "Machine Learning Intern",
+    "category": "Software",
+    "locations": [
+      "BLANK,BLANK,Multiple Locations"
+    ],
+    "terms": [],
+    "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
     "sponsorship": null,
     "active": true,
     "date_posted": 1786119174,
@@ -261248,23 +261267,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7984943003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Manufacturing Engineering Intern Spring 2027",
-    "category": "Other",
-    "locations": [
-      "Long Beach, CA"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789585321,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:rocketlab:7987020003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -261282,19 +261284,19 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7988835003",
+    "uid": "greenhouse:rocketlab:7984943003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
-    "title": "Manufacturing Engineering Intern Summer 2027",
+    "title": "Manufacturing Engineering Intern Spring 2027",
     "category": "Other",
     "locations": [
-      "Middle River, MD"
+      "Long Beach, CA"
     ],
     "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1789591304,
+    "date_posted": 1789585321,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -261312,6 +261314,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789585356,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:rocketlab:7988835003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Manufacturing Engineering Intern Summer 2027",
+    "category": "Other",
+    "locations": [
+      "Middle River, MD"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789591304,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -267976,23 +267995,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8130805",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Software Engineer, Intern (Summer)",
-    "category": "Software",
-    "locations": [
-      "Toronto"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8130805",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788218508,
-    "first_seen": 1789514229,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8128745",
     "source": "greenhouse",
     "company": "Stripe",
@@ -268008,6 +268010,23 @@
     "date_posted": 1788214845,
     "first_seen": 1789514229,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:stripe:8130805",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Software Engineer, Intern (Summer)",
+    "category": "Software",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788218508,
+    "first_seen": 1789514229,
+    "emailed": false
   },
   {
     "uid": "greenhouse:stripe:8097801",
@@ -370320,25 +370339,6 @@
     "date_posted": 1784020124,
     "first_seen": 1784026751,
     "emailed": false
-  },
-  {
-    "uid": "simplify:75d6263f-2c21-46a5-90cc-31fedebf6aba",
-    "source": "simplify",
-    "company": "Halliburton",
-    "title": "Data Scientist Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Oxford, UK"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://jobs.halliburton.com/job/Abingdon-Abingdon_Data-Scientist-Internship-OXF-OX14-4RW/1384809800/?ats=successfactors",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776924325,
-    "first_seen": 1784003708,
-    "emailed": true
   },
   {
     "uid": "simplify:e5d9d0bf-62a7-48bd-9f57-187b91238e3a",
