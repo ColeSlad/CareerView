@@ -1,5 +1,63 @@
 [
   {
+    "uid": "simplify:4b1ac9bf-c179-484a-9d8e-e3a0944754dd",
+    "source": "simplify",
+    "company": "Nokia",
+    "title": "Opto-Electronic Integration Research Co-op",
+    "category": "Hardware",
+    "locations": [
+      "New Providence, NJ"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797435166,
+    "first_seen": 1797686609,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:27f7972c-6c75-4105-bd5b-ad5e7966c324",
+    "source": "simplify",
+    "company": "GE Vernova",
+    "title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Washington, DC",
+      "Cambridge, UK"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796774400,
+    "first_seen": 1797686609,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:c50f8113-f8bd-4266-889a-e07717669d69",
+    "source": "simplify",
+    "company": "Zoox",
+    "title": "Process Improvement Intern - Customer Support",
+    "category": "Product",
+    "locations": [
+      "Foster City, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1795129922,
+    "first_seen": 1797686609,
+    "emailed": false
+  },
+  {
     "uid": "pittcsc:9430a201-fe3c-436a-9cb4-361fb296ee24",
     "source": "pittcsc",
     "company": "General Dynamics Mission Systems",
@@ -18698,7 +18756,7 @@
     ],
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796784919,
     "first_seen": 1797286706,
     "emailed": false
@@ -29410,7 +29468,7 @@
     ],
     "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796954655,
     "first_seen": 1796961356,
     "emailed": false
@@ -29736,7 +29794,7 @@
     ],
     "url": "https://go.vansh.nyc/1XC",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796947200,
     "first_seen": 1796961356,
     "emailed": true
@@ -88839,7 +88897,7 @@
     ],
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501161",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1789414250,
     "first_seen": 1795170239,
     "emailed": false
@@ -150321,23 +150379,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8333074",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "San Francisco, New York City, Seattle"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377166,
-    "first_seen": 1793386205,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:stripe:8333122",
     "source": "greenhouse",
     "company": "Stripe",
@@ -150353,6 +150394,23 @@
     "date_posted": 1793377161,
     "first_seen": 1793386205,
     "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8333074",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Master's Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "San Francisco, New York City, Seattle"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377166,
+    "first_seen": 1793386205,
+    "emailed": true
   },
   {
     "uid": "greenhouse:stripe:8328664",
@@ -206270,7 +206328,7 @@
     ],
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792055064,
     "first_seen": 1792058764,
     "emailed": false
@@ -233049,23 +233107,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8194291",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Data Analyst, Intern",
-    "category": "Software",
-    "locations": [
-      "New York, Seattle, South San Francisco HQ"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1790867129,
-    "first_seen": 1790872912,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8194287",
     "source": "greenhouse",
     "company": "Stripe",
@@ -233079,6 +233120,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1790867136,
+    "first_seen": 1790872912,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8194291",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Data Analyst, Intern",
+    "category": "Software",
+    "locations": [
+      "New York, Seattle, South San Francisco HQ"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1790867129,
     "first_seen": 1790872912,
     "emailed": false
   },
@@ -248412,7 +248470,7 @@
     ],
     "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1790029561,
     "first_seen": 1790052231,
     "emailed": true
@@ -289045,7 +289103,7 @@
     ],
     "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Retail-Analytics---Summer-2027-Corporate-Internship_202608785-1",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1788825600,
     "first_seen": 1788860308,
     "emailed": false
@@ -314050,7 +314108,7 @@
     ],
     "url": "https://careers.tranetechnologies.com/global/en/job/JR-7608",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788238451,
     "first_seen": 1788241153,
     "emailed": false
