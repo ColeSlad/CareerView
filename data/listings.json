@@ -1,5 +1,578 @@
 [
   {
+    "uid": "pittcsc:32b86b1e-361f-49c4-8747-1212ec8b2e09",
+    "source": "pittcsc",
+    "company": "Howmet Aerospace",
+    "title": "Product Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Muskegon, MI"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/117364",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068402,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:8a0769fc-4aa4-4b2f-a6e9-d5fcc27c11a6",
+    "source": "pittcsc",
+    "company": "Copart",
+    "title": "Technology Product Analyst Intern",
+    "category": "Product",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR108712",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068424,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:9134fe0b-b8cd-4b05-8b7d-7e264a7154b5",
+    "source": "pittcsc",
+    "company": "Lawrence Berkeley National Laboratory",
+    "title": "Environmental Data Management Student Assistant Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Berkeley, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=106503",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068489,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:8880c9fa-9858-424b-918f-c5f9157529f2",
+    "source": "pittcsc",
+    "company": "Leidos",
+    "title": "Software Developer Intern",
+    "category": "Software",
+    "locations": [
+      "Reston, VA"
+    ],
+    "terms": [
+      "Spring 2026"
+    ],
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Software-Developer-Intern_R-00181656",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068617,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:47d0c866-7f08-4bee-83fd-ee02a2fc6b55",
+    "source": "pittcsc",
+    "company": "Vistra",
+    "title": "Genbi Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Irving, TX"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Irving-Texas/GenBI-Intern_40015731",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068520,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:c5ff7859-ee64-4ded-8ead-b4cd885d8bf0",
+    "source": "pittcsc",
+    "company": "Itron",
+    "title": "AI Data Science Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Austin, TX"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Texas-Austin/Intern---AI-Data-Science_JR102427-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068171,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:b233e2b3-b9ea-4e77-a350-7610631585e5",
+    "source": "pittcsc",
+    "company": "Franklin Templeton",
+    "title": "AI Research \u2013 Undergrad Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "San Ramon, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://franklintempleton.wd5.myworkdayjobs.com/invitation-only/job/San-Ramon-California-United-States-of-America/AI-Research---Undergrad-Intern_867694",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068455,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:13a5b7ce-b277-4cec-a1ab-2890192ed3be",
+    "source": "pittcsc",
+    "company": "ICF International",
+    "title": "Intern - Appian Developer",
+    "category": "Software",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Nationwide-Remote-Office-US99/XMLNAME-2026-Summer-Intern--Appian-Developer_R2601122",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068313,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:2149d96d-30cf-4cac-996b-6c425c7eb80d",
+    "source": "pittcsc",
+    "company": "KBR",
+    "title": "National Security Solutions \u2013 Software Engineering Intern - Nss",
+    "category": "Hardware",
+    "locations": [
+      "Columbia, MD"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Columbia-Maryland/National-Security-Solutions--NSS----Software-Engineering-Internship_R2122608",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068422,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:9d4b3739-e5a0-45ef-92c9-8937c76cdc46",
+    "source": "pittcsc",
+    "company": "AMN Healthcare",
+    "title": "Associate Intern - Software Developer",
+    "category": "Software",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://amn.wd1.myworkdayjobs.com/amn_careers/job/Dallas-TX/Summer-Associate--Software-Developer-_Req23504",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068472,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:bcfe1515-6107-4d99-8f2a-df7073a8c6a8",
+    "source": "pittcsc",
+    "company": "EPRI",
+    "title": "Data Driven Decision Making Intern - Multiple Teams",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Driven-Decision-Making--3DM--Summer-Student-Employee_REQ-3953",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068580,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:306e44eb-4b5e-4e45-9a15-2804c3ffa5bf",
+    "source": "pittcsc",
+    "company": "Paccar",
+    "title": "PFC IT Intern",
+    "category": "Software",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://jobs.paccar.com/job/Bellevue-PFC-IT-Summer-Internship-Summer-Internship-2026-WA-98004/1387605533/?ats=successfactors",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068368,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:2b9c7f6c-b77f-444c-9d11-e362925f21a3",
+    "source": "pittcsc",
+    "company": "Magna",
+    "title": "Software Engineering Intern",
+    "category": "Hardware",
+    "locations": [
+      "Auburn Hills, MI"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Auburn-Hills-Michigan-US/Intern---Engineering_R00235425",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068501,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:661d20c7-bf65-4406-98da-b7b1523e10aa",
+    "source": "pittcsc",
+    "company": "Royal Bank of Canada",
+    "title": "Data Science Intern - Grm - 4 Months",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Data-Science-Intern--4-Months-_R-0000169712-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068441,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:5f407315-2fb0-44df-a2c0-62e712d4ce0e",
+    "source": "pittcsc",
+    "company": "RTX",
+    "title": "Intern Proactive Engine Performance Monitoring DPHM - Proactive Engine Performance Monitoring - Proactive DPHM",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Longueuil, QC, Canada"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage-Automne-2026---Supervision-proactive-de-la-performance-des-moteurs--DPHM-proactive---Internship-Fall-2026---Proactive-Engine-Performance-Monitoring--Proactive-DPHM_01839489",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068563,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:66154b24-f9a8-43fb-8911-8bffb75278df",
+    "source": "pittcsc",
+    "company": "TIFIN",
+    "title": "AI Engineering Intern",
+    "category": "Software",
+    "locations": [
+      "Charlotte, NC",
+      "Boulder, CO"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://tifin.com/careers/apply/?gh_jid=5981740004",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068599,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:ef28b998-9837-4977-b29f-394f8f217639",
+    "source": "pittcsc",
+    "company": "Nokia",
+    "title": "Support Software Developer Co-op/Intern",
+    "category": "Software",
+    "locations": [
+      "Ottawa, ON, Canada"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34551",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068440,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:e5e4b03c-bd0d-485b-8f30-012b61284ffd",
+    "source": "pittcsc",
+    "company": " PrizePicks",
+    "title": "Business Intelligence Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "http://prizepicks.com/position?gh_jid=7711235003",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068786,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:1e16c5c3-6d82-4dce-97cd-23e0970b85c0",
+    "source": "pittcsc",
+    "company": "Microchip Technology",
+    "title": "Engineering Intern - Business Intelligence",
+    "category": "Software",
+    "locations": [
+      "Chandler, AZ"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern---Engineering--Business-Intelligence-_R1727-26",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068398,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:15e9b6c3-508a-4220-8440-f00b7db8865e",
+    "source": "pittcsc",
+    "company": "Leidos",
+    "title": "Visualization Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Remote in USA",
+      "Reston, VA"
+    ],
+    "terms": [
+      "Spring 2026",
+      "Summer 2026"
+    ],
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Visualization-Engineer-Intern_R-00181421-1",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068617,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:e594584f-7bd4-490e-a74a-c765064e47da",
+    "source": "pittcsc",
+    "company": "Continental",
+    "title": "Surface Design Intern",
+    "category": "Product",
+    "locations": [
+      "Auburn Hills, MI"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://jobs.smartrecruiters.com/Continental/744000122717686",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068358,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:191b30b7-3ff5-46af-8a7e-86850361edaf",
+    "source": "pittcsc",
+    "company": "Franklin Templeton",
+    "title": "Digital Technology Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "San Ramon, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://franklintempleton.wd5.myworkdayjobs.com/invitation-only/job/San-Ramon-California-United-States-of-America/FTT-Digital-Technology_867691",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068457,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:40eec256-c305-4d2d-a4ac-6cb69dbedf75",
+    "source": "pittcsc",
+    "company": "Legal & General",
+    "title": "Technology Programme Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Brighton, UK"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://jobs.smartrecruiters.com/LegalAndGeneral/744000122715290",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068213,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:9e2582d1-adc6-42f5-b6af-6d64e4242c08",
+    "source": "pittcsc",
+    "company": "DuCharme, McMillen & Associates",
+    "title": "Software Development Intern",
+    "category": "Software",
+    "locations": [
+      "Fort Wayne, IN"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://dmainc.wd5.myworkdayjobs.com/dma/job/Fort-Wayne-IN/Software-Development-Intern_REQ460",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068350,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:60baf325-bc87-4ec6-b8ab-5baea248a90d",
+    "source": "pittcsc",
+    "company": "Royal Bank of Canada",
+    "title": "Data Engineer Intern - Group Risk Management - 4 Months",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Data-Engineer-Intern--4-Months-_R-0000169658-2",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068673,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:bf0d20a6-ae53-450f-8fb4-c9699a324061",
+    "source": "pittcsc",
+    "company": "TD Synnex",
+    "title": "Advanced Solutions Product Management Intern",
+    "category": "Product",
+    "locations": [
+      "Clearwater, FL"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Clearwater-Florida-United-States/Product-Management-Intern---Summer-2026_R46785",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068458,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:4d7b53f4-4839-4a21-9b3d-774c69c540bd",
+    "source": "pittcsc",
+    "company": "NVIDIA",
+    "title": "Software Engineering Intern",
+    "category": "Software",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--JAX---Fall-2026_JR2009745",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068476,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:38b047c5-faa8-47cf-a04e-dfd72ad2dd64",
+    "source": "pittcsc",
+    "company": "Royal Bank of Canada",
+    "title": "CFO \u2013 Markets Data Analyst Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-CFO--Fall-Markets-Data-Analyst--4-months-_R-0000169452",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068442,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:d34bbe21-e271-4e81-821a-4ea44e09c1b0",
+    "source": "pittcsc",
+    "company": "TikTok",
+    "title": "LLM Post-training Engineer Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://lifeattiktok.com/search/7631599293708126517",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068669,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:9c3ddbb3-e0a3-4d34-bd9e-c662e5c4113b",
+    "source": "pittcsc",
+    "company": "Dairyland Power Cooperative",
+    "title": "Regional Transmission Projects Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Winona, MN"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Regional-Transmission-Projects_JR100960",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068589,
+    "first_seen": 1797806045,
+    "emailed": false
+  },
+  {
     "uid": "vanshb03:69373fc2-af1d-46c5-a8f0-b9947fe9bf6a",
     "source": "vanshb03",
     "company": "Chicago Transit Authority",
@@ -171,25 +744,6 @@
     "emailed": true
   },
   {
-    "uid": "pittcsc:dbb176e9-6cbd-4572-b528-893a2189379c",
-    "source": "pittcsc",
-    "company": "Savannah River National Laboratory",
-    "title": "Software Developer ASPIRE Undergraduate Intern",
-    "category": "Software",
-    "locations": [
-      "North Augusta, SC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2048",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777039591,
-    "first_seen": 1797783675,
-    "emailed": false
-  },
-  {
     "uid": "simplify:a5cb8f45-0faa-41ca-9868-b2fe30f4acf0",
     "source": "simplify",
     "company": "iA Financial Group",
@@ -225,6 +779,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1777039502,
+    "first_seen": 1797783675,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:dbb176e9-6cbd-4572-b528-893a2189379c",
+    "source": "pittcsc",
+    "company": "Savannah River National Laboratory",
+    "title": "Software Developer ASPIRE Undergraduate Intern",
+    "category": "Software",
+    "locations": [
+      "North Augusta, SC"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2048",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777039591,
     "first_seen": 1797783675,
     "emailed": false
   },
@@ -24571,25 +25144,6 @@
     "emailed": false
   },
   {
-    "uid": "pittcsc:07b415ff-e84d-4b24-897f-bfd45ecf80d2",
-    "source": "pittcsc",
-    "company": "Adobe",
-    "title": "AI/ML Intern - Machine Learning Engineer",
-    "category": "AI/ML/Data",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2026-AI-ML-Intern---Machine-Learning-Engineer_R167812",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776377429,
-    "first_seen": 1797115212,
-    "emailed": false
-  },
-  {
     "uid": "pittcsc:f7d0b8fa-8892-4a14-a0c4-d21e452ef1d3",
     "source": "pittcsc",
     "company": "Continental",
@@ -25320,6 +25874,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1776377321,
+    "first_seen": 1797115212,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:07b415ff-e84d-4b24-897f-bfd45ecf80d2",
+    "source": "pittcsc",
+    "company": "Adobe",
+    "title": "AI/ML Intern - Machine Learning Engineer",
+    "category": "AI/ML/Data",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2026-AI-ML-Intern---Machine-Learning-Engineer_R167812",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776377429,
     "first_seen": 1797115212,
     "emailed": false
   },
@@ -33102,6 +33675,23 @@
     "emailed": true
   },
   {
+    "uid": "greenhouse:asana:8443434",
+    "source": "greenhouse",
+    "company": "Asana",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Reykjav\u00edk"
+    ],
+    "terms": [],
+    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1796934281,
+    "first_seen": 1796945126,
+    "emailed": false
+  },
+  {
     "uid": "greenhouse:asana:8443370",
     "source": "greenhouse",
     "company": "Asana",
@@ -33132,23 +33722,6 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1796934287,
-    "first_seen": 1796945126,
-    "emailed": false
-  },
-  {
-    "uid": "greenhouse:asana:8443434",
-    "source": "greenhouse",
-    "company": "Asana",
-    "title": "Software Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "Reykjav\u00edk"
-    ],
-    "terms": [],
-    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1796934281,
     "first_seen": 1796945126,
     "emailed": false
   },
@@ -42195,7 +42768,7 @@
     ],
     "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796601600,
     "first_seen": 1796688244,
     "emailed": false
@@ -49366,25 +49939,6 @@
     "emailed": false
   },
   {
-    "uid": "pittcsc:9b818f26-67d7-4fe9-a6e4-d14ef7200e24",
-    "source": "pittcsc",
-    "company": "Nidec",
-    "title": "Engineering Co-Op",
-    "category": "Hardware",
-    "locations": [
-      "St. Louis, MO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMissouriSt-Louis---Automation-MO/Engineering-Co-Op_R0015134",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775686143,
-    "first_seen": 1796424318,
-    "emailed": false
-  },
-  {
     "uid": "pittcsc:cbad1a17-ce7f-4c99-8b66-61424dee5dc3",
     "source": "pittcsc",
     "company": "Altom Transport",
@@ -49476,6 +50030,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1775685938,
+    "first_seen": 1796424318,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:9b818f26-67d7-4fe9-a6e4-d14ef7200e24",
+    "source": "pittcsc",
+    "company": "Nidec",
+    "title": "Engineering Co-Op",
+    "category": "Hardware",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMissouriSt-Louis---Automation-MO/Engineering-Co-Op_R0015134",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775686143,
     "first_seen": 1796424318,
     "emailed": false
   },
@@ -59497,44 +60070,6 @@
     "active": true,
     "date_posted": 1796075960,
     "first_seen": 1796248738,
-    "emailed": false
-  },
-  {
-    "uid": "simplify:8a0769fc-4aa4-4b2f-a6e9-d5fcc27c11a6",
-    "source": "simplify",
-    "company": "Copart",
-    "title": "Technology Product Analyst Intern",
-    "category": "Product",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR108712",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068424,
-    "first_seen": 1796232989,
-    "emailed": false
-  },
-  {
-    "uid": "simplify:32b86b1e-361f-49c4-8747-1212ec8b2e09",
-    "source": "simplify",
-    "company": "Howmet Aerospace",
-    "title": "Product Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "Muskegon, MI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/117364",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068402,
-    "first_seen": 1796232989,
     "emailed": false
   },
   {
@@ -151981,23 +152516,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8333074",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "San Francisco, New York City, Seattle"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377166,
-    "first_seen": 1793386205,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:stripe:8333122",
     "source": "greenhouse",
     "company": "Stripe",
@@ -152015,21 +152533,21 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8328664",
+    "uid": "greenhouse:stripe:8333074",
     "source": "greenhouse",
     "company": "Stripe",
-    "title": "PhD Machine Learning Engineer, Intern",
+    "title": "Master's Machine Learning Engineer, Intern",
     "category": "Software",
     "locations": [
-      "Toronto"
+      "San Francisco, New York City, Seattle"
     ],
     "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1793377164,
+    "date_posted": 1793377166,
     "first_seen": 1793386205,
-    "emailed": false
+    "emailed": true
   },
   {
     "uid": "greenhouse:stripe:8328662",
@@ -152047,6 +152565,23 @@
     "date_posted": 1793377168,
     "first_seen": 1793386205,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:stripe:8328664",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "PhD Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377164,
+    "first_seen": 1793386205,
+    "emailed": false
   },
   {
     "uid": "lever:cfsenergy:41725c72-2242-4ae4-815a-21064d7d7d05",
@@ -209809,23 +210344,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:sigmacomputing:8034168003",
-    "source": "greenhouse",
-    "company": "Sigma Computing",
-    "title": "Technical Writer Intern (Summer 2027)",
-    "category": "Software",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1792017539,
-    "first_seen": 1792017755,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:sigmacomputing:8034205003",
     "source": "greenhouse",
     "company": "Sigma Computing",
@@ -209839,6 +210357,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1792017542,
+    "first_seen": 1792017755,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:sigmacomputing:8034168003",
+    "source": "greenhouse",
+    "company": "Sigma Computing",
+    "title": "Technical Writer Intern (Summer 2027)",
+    "category": "Software",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1792017539,
     "first_seen": 1792017755,
     "emailed": true
   },
@@ -234688,23 +235223,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8194291",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Data Analyst, Intern",
-    "category": "Software",
-    "locations": [
-      "New York, Seattle, South San Francisco HQ"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1790867129,
-    "first_seen": 1790872912,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8194287",
     "source": "greenhouse",
     "company": "Stripe",
@@ -234718,6 +235236,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1790867136,
+    "first_seen": 1790872912,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8194291",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Data Analyst, Intern",
+    "category": "Software",
+    "locations": [
+      "New York, Seattle, South San Francisco HQ"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1790867129,
     "first_seen": 1790872912,
     "emailed": false
   },
@@ -262190,23 +262725,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:epicgames:5708589004",
-    "source": "greenhouse",
-    "company": "Epic Games",
-    "title": "Machine Learning Intern",
-    "category": "Software",
-    "locations": [
-      "London,England,United Kingdom"
-    ],
-    "terms": [],
-    "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1786119174,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:epicgames:6138134004",
     "source": "greenhouse",
     "company": "Epic Games",
@@ -262217,6 +262735,23 @@
     ],
     "terms": [],
     "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1786119174,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:epicgames:5708589004",
+    "source": "greenhouse",
+    "company": "Epic Games",
+    "title": "Machine Learning Intern",
+    "category": "Software",
+    "locations": [
+      "London,England,United Kingdom"
+    ],
+    "terms": [],
+    "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
     "sponsorship": null,
     "active": true,
     "date_posted": 1786119174,
@@ -262887,23 +263422,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7987020003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Manufacturing Engineering Intern Spring 2027",
-    "category": "Other",
-    "locations": [
-      "Middle River, MD"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789585340,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:rocketlab:7984943003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -262921,19 +263439,19 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7984564003",
+    "uid": "greenhouse:rocketlab:7987020003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
-    "title": "Manufacturing Engineering Intern Summer 2027",
+    "title": "Manufacturing Engineering Intern Spring 2027",
     "category": "Other",
     "locations": [
-      "Long Beach, CA"
+      "Middle River, MD"
     ],
     "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
     "sponsorship": null,
     "active": true,
-    "date_posted": 1789585356,
+    "date_posted": 1789585340,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -262951,6 +263469,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789591304,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:rocketlab:7984564003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Manufacturing Engineering Intern Summer 2027",
+    "category": "Other",
+    "locations": [
+      "Long Beach, CA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789585356,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -269564,23 +270099,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:stripe:8130867",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Software Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "London"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8130867",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788215438,
-    "first_seen": 1789514229,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8130883",
     "source": "greenhouse",
     "company": "Stripe",
@@ -269594,6 +270112,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1788759860,
+    "first_seen": 1789514229,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8130867",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Software Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "London"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788215438,
     "first_seen": 1789514229,
     "emailed": false
   },
@@ -269615,23 +270150,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8130805",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Software Engineer, Intern (Summer)",
-    "category": "Software",
-    "locations": [
-      "Toronto"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8130805",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788218508,
-    "first_seen": 1789514229,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8128745",
     "source": "greenhouse",
     "company": "Stripe",
@@ -269647,6 +270165,23 @@
     "date_posted": 1788214845,
     "first_seen": 1789514229,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:stripe:8130805",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Software Engineer, Intern (Summer)",
+    "category": "Software",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788218508,
+    "first_seen": 1789514229,
+    "emailed": false
   },
   {
     "uid": "greenhouse:stripe:8097801",
@@ -320386,25 +320921,6 @@
     "emailed": true
   },
   {
-    "uid": "simplify:ef28b998-9837-4977-b29f-394f8f217639",
-    "source": "simplify",
-    "company": "Nokia",
-    "title": "Support Software Developer Co-op/Intern",
-    "category": "Software",
-    "locations": [
-      "Ottawa, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34551",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068440,
-    "first_seen": 1788130939,
-    "emailed": false
-  },
-  {
     "uid": "simplify:53b70bd7-486f-4597-94c3-68cd972258e3",
     "source": "simplify",
     "company": "VF",
@@ -345780,8 +346296,8 @@
     "emailed": false
   },
   {
-    "uid": "simplify:4e0d8be2-4c96-42c3-96c6-17850b196a60",
-    "source": "simplify",
+    "uid": "pittcsc:4e0d8be2-4c96-42c3-96c6-17850b196a60",
+    "source": "pittcsc",
     "company": "Leland",
     "title": "AI Education Intern",
     "category": "AI/ML/Data",
@@ -371814,580 +372330,6 @@
     "emailed": false
   },
   {
-    "uid": "simplify:8880c9fa-9858-424b-918f-c5f9157529f2",
-    "source": "simplify",
-    "company": "Leidos",
-    "title": "Software Developer Intern",
-    "category": "Software",
-    "locations": [
-      "Reston, VA"
-    ],
-    "terms": [
-      "Spring 2026"
-    ],
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Software-Developer-Intern_R-00181656",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068617,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:47d0c866-7f08-4bee-83fd-ee02a2fc6b55",
-    "source": "simplify",
-    "company": "Vistra",
-    "title": "Genbi Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Irving, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Irving-Texas/GenBI-Intern_40015731",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068520,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:c5ff7859-ee64-4ded-8ead-b4cd885d8bf0",
-    "source": "simplify",
-    "company": "Itron",
-    "title": "AI Data Science Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Austin, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Texas-Austin/Intern---AI-Data-Science_JR102427-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068171,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:b233e2b3-b9ea-4e77-a350-7610631585e5",
-    "source": "simplify",
-    "company": "Franklin Templeton",
-    "title": "AI Research \u2013 Undergrad Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "San Ramon, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://franklintempleton.wd5.myworkdayjobs.com/invitation-only/job/San-Ramon-California-United-States-of-America/AI-Research---Undergrad-Intern_867694",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068455,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:13a5b7ce-b277-4cec-a1ab-2890192ed3be",
-    "source": "simplify",
-    "company": "ICF International",
-    "title": "Intern - Appian Developer",
-    "category": "Software",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Nationwide-Remote-Office-US99/XMLNAME-2026-Summer-Intern--Appian-Developer_R2601122",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068313,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:2149d96d-30cf-4cac-996b-6c425c7eb80d",
-    "source": "simplify",
-    "company": "KBR",
-    "title": "National Security Solutions \u2013 Software Engineering Intern - Nss",
-    "category": "Hardware",
-    "locations": [
-      "Columbia, MD"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Columbia-Maryland/National-Security-Solutions--NSS----Software-Engineering-Internship_R2122608",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068422,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:aaba810e-e8d3-42ec-ac97-6da327566019",
-    "source": "simplify",
-    "company": "Twilio",
-    "title": "Software Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/7850821",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068550,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:9d4b3739-e5a0-45ef-92c9-8937c76cdc46",
-    "source": "simplify",
-    "company": "AMN Healthcare",
-    "title": "Associate Intern - Software Developer",
-    "category": "Software",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://amn.wd1.myworkdayjobs.com/amn_careers/job/Dallas-TX/Summer-Associate--Software-Developer-_Req23504",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068472,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:bcfe1515-6107-4d99-8f2a-df7073a8c6a8",
-    "source": "simplify",
-    "company": "EPRI",
-    "title": "Data Driven Decision Making Intern - Multiple Teams",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Charlotte, NC"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Driven-Decision-Making--3DM--Summer-Student-Employee_REQ-3953",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068580,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:306e44eb-4b5e-4e45-9a15-2804c3ffa5bf",
-    "source": "simplify",
-    "company": "Paccar",
-    "title": "PFC IT Intern",
-    "category": "Software",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://jobs.paccar.com/job/Bellevue-PFC-IT-Summer-Internship-Summer-Internship-2026-WA-98004/1387605533/?ats=successfactors",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068368,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:2b9c7f6c-b77f-444c-9d11-e362925f21a3",
-    "source": "simplify",
-    "company": "Magna",
-    "title": "Software Engineering Intern",
-    "category": "Hardware",
-    "locations": [
-      "Auburn Hills, MI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Auburn-Hills-Michigan-US/Intern---Engineering_R00235425",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068501,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:0871943d-46eb-4067-aa88-d40cee3617b0",
-    "source": "simplify",
-    "company": "Cerebras",
-    "title": "AI Engineering Intern - Growth Team",
-    "category": "Software",
-    "locations": [
-      "Toronto, ON, Canada",
-      "Sunnyvale, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://boards.greenhouse.io/embed/job_app?token=7713841003",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777069285,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:661d20c7-bf65-4406-98da-b7b1523e10aa",
-    "source": "simplify",
-    "company": "Royal Bank of Canada",
-    "title": "Data Science Intern - Grm - 4 Months",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Data-Science-Intern--4-Months-_R-0000169712-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068441,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:5f407315-2fb0-44df-a2c0-62e712d4ce0e",
-    "source": "simplify",
-    "company": "RTX",
-    "title": "Intern Proactive Engine Performance Monitoring DPHM - Proactive Engine Performance Monitoring - Proactive DPHM",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Longueuil, QC, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage-Automne-2026---Supervision-proactive-de-la-performance-des-moteurs--DPHM-proactive---Internship-Fall-2026---Proactive-Engine-Performance-Monitoring--Proactive-DPHM_01839489",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068563,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:21f48dc3-d1f0-416b-91b8-797b80f4112b",
-    "source": "simplify",
-    "company": "Verkada",
-    "title": "AI Software Engineering Intern",
-    "category": "Software",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5117760007",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777069282,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:66154b24-f9a8-43fb-8911-8bffb75278df",
-    "source": "simplify",
-    "company": "TIFIN",
-    "title": "AI Engineering Intern",
-    "category": "Software",
-    "locations": [
-      "Charlotte, NC",
-      "Boulder, CO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://tifin.com/careers/apply/?gh_jid=5981740004",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068599,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:4b103d08-efc5-496b-9ff3-67de830530e2",
-    "source": "simplify",
-    "company": "IEM",
-    "title": "Application Engineering Co-Op",
-    "category": "Software",
-    "locations": [
-      "Surrey, BC, Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4232212009",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068835,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:e5e4b03c-bd0d-485b-8f30-012b61284ffd",
-    "source": "simplify",
-    "company": " PrizePicks",
-    "title": "Business Intelligence Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "http://prizepicks.com/position?gh_jid=7711235003",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068786,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:1e16c5c3-6d82-4dce-97cd-23e0970b85c0",
-    "source": "simplify",
-    "company": "Microchip Technology",
-    "title": "Engineering Intern - Business Intelligence",
-    "category": "Software",
-    "locations": [
-      "Chandler, AZ"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern---Engineering--Business-Intelligence-_R1727-26",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068398,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:15e9b6c3-508a-4220-8440-f00b7db8865e",
-    "source": "simplify",
-    "company": "Leidos",
-    "title": "Visualization Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "Remote in USA",
-      "Reston, VA"
-    ],
-    "terms": [
-      "Spring 2026",
-      "Summer 2026"
-    ],
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Visualization-Engineer-Intern_R-00181421-1",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068617,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:e594584f-7bd4-490e-a74a-c765064e47da",
-    "source": "simplify",
-    "company": "Continental",
-    "title": "Surface Design Intern",
-    "category": "Product",
-    "locations": [
-      "Auburn Hills, MI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://jobs.smartrecruiters.com/Continental/744000122717686",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068358,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:191b30b7-3ff5-46af-8a7e-86850361edaf",
-    "source": "simplify",
-    "company": "Franklin Templeton",
-    "title": "Digital Technology Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "San Ramon, CA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://franklintempleton.wd5.myworkdayjobs.com/invitation-only/job/San-Ramon-California-United-States-of-America/FTT-Digital-Technology_867691",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068457,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:40eec256-c305-4d2d-a4ac-6cb69dbedf75",
-    "source": "simplify",
-    "company": "Legal & General",
-    "title": "Technology Programme Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Brighton, UK"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://jobs.smartrecruiters.com/LegalAndGeneral/744000122715290",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068213,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:9134fe0b-b8cd-4b05-8b7d-7e264a7154b5",
-    "source": "simplify",
-    "company": "Lawrence Berkeley National Laboratory",
-    "title": "Environmental Data Management Student Assistant Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Berkeley, CA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=106503",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068489,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:9e2582d1-adc6-42f5-b6af-6d64e4242c08",
-    "source": "simplify",
-    "company": "DuCharme, McMillen & Associates",
-    "title": "Software Development Intern",
-    "category": "Software",
-    "locations": [
-      "Fort Wayne, IN"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://dmainc.wd5.myworkdayjobs.com/dma/job/Fort-Wayne-IN/Software-Development-Intern_REQ460",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068350,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:60baf325-bc87-4ec6-b8ab-5baea248a90d",
-    "source": "simplify",
-    "company": "Royal Bank of Canada",
-    "title": "Data Engineer Intern - Group Risk Management - 4 Months",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Data-Engineer-Intern--4-Months-_R-0000169658-2",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068673,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:bf0d20a6-ae53-450f-8fb4-c9699a324061",
-    "source": "simplify",
-    "company": "TD Synnex",
-    "title": "Advanced Solutions Product Management Intern",
-    "category": "Product",
-    "locations": [
-      "Clearwater, FL"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Clearwater-Florida-United-States/Product-Management-Intern---Summer-2026_R46785",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068458,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:4d7b53f4-4839-4a21-9b3d-774c69c540bd",
-    "source": "simplify",
-    "company": "NVIDIA",
-    "title": "Software Engineering Intern",
-    "category": "Software",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--JAX---Fall-2026_JR2009745",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068476,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:38b047c5-faa8-47cf-a04e-dfd72ad2dd64",
-    "source": "simplify",
-    "company": "Royal Bank of Canada",
-    "title": "CFO \u2013 Markets Data Analyst Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-CFO--Fall-Markets-Data-Analyst--4-months-_R-0000169452",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068442,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:d34bbe21-e271-4e81-821a-4ea44e09c1b0",
-    "source": "simplify",
-    "company": "TikTok",
-    "title": "LLM Post-training Engineer Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://lifeattiktok.com/search/7631599293708126517",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068669,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:ca78020b-a0c8-4bb4-9a33-d7f0e6c2ac30",
     "source": "simplify",
     "company": "Chamberlain Group",
@@ -373700,25 +373642,6 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1777367032,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:9c3ddbb3-e0a3-4d34-bd9e-c662e5c4113b",
-    "source": "simplify",
-    "company": "Dairyland Power Cooperative",
-    "title": "Regional Transmission Projects Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Winona, MN"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Regional-Transmission-Projects_JR100960",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068589,
     "first_seen": 1784003708,
     "emailed": true
   },
@@ -394292,25 +394215,6 @@
     "emailed": true
   },
   {
-    "uid": "simplify:a94583c9-74ed-4604-b403-44c0adc1ecea",
-    "source": "simplify",
-    "company": "AltaML",
-    "title": "Associate Data Operations Specialist Intern - Brilliant Harvest",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Remote in Canada"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://jobs.lever.co/altaml/238a3e1b-b76f-4265-83e9-e9d22ec27e03/apply",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068454,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:2d44d50c-33ce-44cf-ad6e-7b70912b9076",
     "source": "simplify",
     "company": "Hottinger Br\u00fcel & Kjaer (HBK)",
@@ -394462,25 +394366,6 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1777414020,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:45f66532-75e4-4ea9-924f-72adeca6fae2",
-    "source": "simplify",
-    "company": "StepStone Group",
-    "title": "Data & Risk Operations Junior Analyst",
-    "category": "AI/ML/Data",
-    "locations": [
-      "La Jolla, San Diego, CA"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://boards.greenhouse.io/embed/job_app?token=7825123",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777068750,
     "first_seen": 1784003708,
     "emailed": true
   },
@@ -426296,6 +426181,83 @@
     "emailed": true
   },
   {
+    "uid": "pittcsc:aaba810e-e8d3-42ec-ac97-6da327566019",
+    "source": "pittcsc",
+    "company": "Twilio",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/7850821",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068550,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:0871943d-46eb-4067-aa88-d40cee3617b0",
+    "source": "pittcsc",
+    "company": "Cerebras",
+    "title": "AI Engineering Intern - Growth Team",
+    "category": "Software",
+    "locations": [
+      "Toronto, ON, Canada",
+      "Sunnyvale, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://boards.greenhouse.io/embed/job_app?token=7713841003",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777069285,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:21f48dc3-d1f0-416b-91b8-797b80f4112b",
+    "source": "pittcsc",
+    "company": "Verkada",
+    "title": "AI Software Engineering Intern",
+    "category": "Software",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://job-boards.greenhouse.io/verkada/jobs/5117760007",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777069282,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:4b103d08-efc5-496b-9ff3-67de830530e2",
+    "source": "pittcsc",
+    "company": "IEM",
+    "title": "Application Engineering Co-Op",
+    "category": "Software",
+    "locations": [
+      "Surrey, BC, Canada"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4232212009",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068835,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
     "uid": "pittcsc:e017280c-734c-4023-945e-28d06b72676c",
     "source": "pittcsc",
     "company": "Anthropic",
@@ -426334,6 +426296,44 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1775772398,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:a94583c9-74ed-4604-b403-44c0adc1ecea",
+    "source": "pittcsc",
+    "company": "AltaML",
+    "title": "Associate Data Operations Specialist Intern - Brilliant Harvest",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Remote in Canada"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://jobs.lever.co/altaml/238a3e1b-b76f-4265-83e9-e9d22ec27e03/apply",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068454,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:45f66532-75e4-4ea9-924f-72adeca6fae2",
+    "source": "pittcsc",
+    "company": "StepStone Group",
+    "title": "Data & Risk Operations Junior Analyst",
+    "category": "AI/ML/Data",
+    "locations": [
+      "La Jolla, San Diego, CA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://boards.greenhouse.io/embed/job_app?token=7825123",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777068750,
     "first_seen": 1784003708,
     "emailed": true
   },
