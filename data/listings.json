@@ -1,5 +1,121 @@
 [
   {
+    "uid": "pittcsc:dbb176e9-6cbd-4572-b528-893a2189379c",
+    "source": "pittcsc",
+    "company": "Savannah River National Laboratory",
+    "title": "Software Developer ASPIRE Undergraduate Intern",
+    "category": "Software",
+    "locations": [
+      "North Augusta, SC"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2048",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777039591,
+    "first_seen": 1797783675,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:a5cb8f45-0faa-41ca-9868-b2fe30f4acf0",
+    "source": "simplify",
+    "company": "iA Financial Group",
+    "title": "Investment Data Management and Governance Analyst Student Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Montreal, QC, Canada",
+      "Qu\u00e9bec City, QC, Canada"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797724800,
+    "first_seen": 1797783675,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:22115bc7-24f2-41c3-bde2-365c65e14eb0",
+    "source": "pittcsc",
+    "company": "Stifel",
+    "title": "Data Analyst Intern - Summer 2026",
+    "category": "AI/ML/Data",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://careers-stifel.icims.com/jobs/9137/job?mobile=true&needsRedirect=false",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777039502,
+    "first_seen": 1797783675,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:842cc8f9-2dde-46a5-b0c3-824fc9313220",
+    "source": "pittcsc",
+    "company": "Robert Bosch Venture Capital",
+    "title": "Automotive Technician Intern",
+    "category": "Hardware",
+    "locations": [
+      "Plymouth, MI"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113214232",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777039656,
+    "first_seen": 1797783675,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:6d0a99c3-26b2-432f-a176-97fe6fe5ad14",
+    "source": "pittcsc",
+    "company": "Royal Bank of Canada",
+    "title": "Global Asset Management \u2013 Product Management Intern",
+    "category": "Product",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Fall 2026",
+      "Winter 2026"
+    ],
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2026-Global-Asset-Management--Product-Management-Intern-Fall-Winter--8-months-_R-0000169633",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777039550,
+    "first_seen": 1797783675,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:a9e4963e-9c03-4c04-baac-918844cc6375",
+    "source": "pittcsc",
+    "company": "Kimley-Horn",
+    "title": "Experienced Civil Engineer-in-Training - Land Development",
+    "category": "AI/ML/Data",
+    "locations": [
+      "St Paul, MN"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://careers-kimley-horn.icims.com/jobs/23627/job?mobile=true&needsRedirect=false",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777039609,
+    "first_seen": 1797783675,
+    "emailed": false
+  },
+  {
     "uid": "pittcsc:d3e3302c-314b-4f84-aa21-6fa5e88e2bb8",
     "source": "pittcsc",
     "company": "Stifel",
@@ -1719,25 +1835,6 @@
     "emailed": true
   },
   {
-    "uid": "pittcsc:ba294b32-5852-4e2b-a522-2a3f0adccafc",
-    "source": "pittcsc",
-    "company": "Robert Bosch Venture Capital",
-    "title": "Vehicle Test Engineering Intern",
-    "category": "Hardware",
-    "locations": [
-      "Plymouth, MI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000122308309",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1776895593,
-    "first_seen": 1797640911,
-    "emailed": false
-  },
-  {
     "uid": "pittcsc:80cc52f1-a521-4278-99e6-414481f54bdd",
     "source": "pittcsc",
     "company": "Jabil",
@@ -2753,6 +2850,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1776895697,
+    "first_seen": 1797640911,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:ba294b32-5852-4e2b-a522-2a3f0adccafc",
+    "source": "pittcsc",
+    "company": "Robert Bosch Venture Capital",
+    "title": "Vehicle Test Engineering Intern",
+    "category": "Hardware",
+    "locations": [
+      "Plymouth, MI"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000122308309",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1776895593,
     "first_seen": 1797640911,
     "emailed": false
   },
@@ -249745,7 +249861,7 @@
     ],
     "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1790029561,
     "first_seen": 1790052231,
     "emailed": true
@@ -320099,25 +320215,6 @@
     "emailed": true
   },
   {
-    "uid": "simplify:22115bc7-24f2-41c3-bde2-365c65e14eb0",
-    "source": "simplify",
-    "company": "Stifel",
-    "title": "Data Analyst Intern - Summer 2026",
-    "category": "AI/ML/Data",
-    "locations": [
-      "St. Louis, MO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://careers-stifel.icims.com/jobs/9137/job?mobile=true&needsRedirect=false",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777039502,
-    "first_seen": 1788130939,
-    "emailed": false
-  },
-  {
     "uid": "simplify:ef28b998-9837-4977-b29f-394f8f217639",
     "source": "simplify",
     "company": "Nokia",
@@ -371546,83 +371643,6 @@
     "emailed": false
   },
   {
-    "uid": "simplify:dbb176e9-6cbd-4572-b528-893a2189379c",
-    "source": "simplify",
-    "company": "Savannah River National Laboratory",
-    "title": "Software Developer ASPIRE Undergraduate Intern",
-    "category": "Software",
-    "locations": [
-      "North Augusta, SC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2048",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777039591,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:842cc8f9-2dde-46a5-b0c3-824fc9313220",
-    "source": "simplify",
-    "company": "Robert Bosch Venture Capital",
-    "title": "Automotive Technician Intern",
-    "category": "Hardware",
-    "locations": [
-      "Plymouth, MI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113214232",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777039656,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:6d0a99c3-26b2-432f-a176-97fe6fe5ad14",
-    "source": "simplify",
-    "company": "Royal Bank of Canada",
-    "title": "Global Asset Management \u2013 Product Management Intern",
-    "category": "Product",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026",
-      "Winter 2026"
-    ],
-    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2026-Global-Asset-Management--Product-Management-Intern-Fall-Winter--8-months-_R-0000169633",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777039550,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:a40eeecb-2655-4172-8dad-cedc88e6fc40",
-    "source": "simplify",
-    "company": "Palantir",
-    "title": "Year at Palantir \u2013 Intern",
-    "category": "Software",
-    "locations": [
-      "Washington, DC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://jobs.lever.co/palantir/9410b487-c6c0-4178-903c-3311ce6b1861/apply",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777039500,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:8880c9fa-9858-424b-918f-c5f9157529f2",
     "source": "simplify",
     "company": "Leidos",
@@ -396013,25 +396033,6 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1778946404,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:a9e4963e-9c03-4c04-baac-918844cc6375",
-    "source": "simplify",
-    "company": "Kimley-Horn",
-    "title": "Experienced Civil Engineer-in-Training - Land Development",
-    "category": "AI/ML/Data",
-    "locations": [
-      "St Paul, MN"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://careers-kimley-horn.icims.com/jobs/23627/job?mobile=true&needsRedirect=false",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1777039609,
     "first_seen": 1784003708,
     "emailed": true
   },
@@ -426101,6 +426102,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1776982439,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:a40eeecb-2655-4172-8dad-cedc88e6fc40",
+    "source": "pittcsc",
+    "company": "Palantir",
+    "title": "Year at Palantir \u2013 Intern",
+    "category": "Software",
+    "locations": [
+      "Washington, DC"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://jobs.lever.co/palantir/9410b487-c6c0-4178-903c-3311ce6b1861/apply",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1777039500,
     "first_seen": 1784003708,
     "emailed": true
   },
