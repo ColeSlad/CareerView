@@ -1,5 +1,43 @@
 [
   {
+    "uid": "simplify:2236a46e-85d3-4e14-9858-a09c48d22a69",
+    "source": "simplify",
+    "company": "KLA",
+    "title": "Research Intern - High-Voltage Conditioning & Testing",
+    "category": "Hardware",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1796083200,
+    "first_seen": 1797941371,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:c25d28e1-efc5-48f1-a32a-2301221e190c",
+    "source": "simplify",
+    "company": "Element Biosciences",
+    "title": "AI Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797602279,
+    "first_seen": 1797941371,
+    "emailed": false
+  },
+  {
     "uid": "vanshb03:0e676690-437a-480d-bee9-8fc9caa7c0da",
     "source": "vanshb03",
     "company": "BEUMER Group",
@@ -3643,7 +3681,7 @@
   {
     "uid": "vanshb03:a0d79306-417f-4f74-bd85-18f8985d9d2b",
     "source": "vanshb03",
-    "company": "Indiana Department of Correction",
+    "company": "Indiana Department of Health",
     "title": "Governor's Intern, Office of Data and Analytics",
     "category": "Software",
     "locations": [
@@ -10043,7 +10081,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797542682,
     "first_seen": 1797561012,
     "emailed": true
@@ -24690,7 +24728,7 @@
     ],
     "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797206400,
     "first_seen": 1797270978,
     "emailed": true
@@ -36741,23 +36779,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:asana:8443383",
-    "source": "greenhouse",
-    "company": "Asana",
-    "title": "Software Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "Warsaw"
-    ],
-    "terms": [],
-    "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1796934287,
-    "first_seen": 1796945126,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:asana:8443370",
     "source": "greenhouse",
     "company": "Asana",
@@ -36771,6 +36792,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1796934291,
+    "first_seen": 1796945126,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:asana:8443383",
+    "source": "greenhouse",
+    "company": "Asana",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Warsaw"
+    ],
+    "terms": [],
+    "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1796934287,
     "first_seen": 1796945126,
     "emailed": false
   },
@@ -130999,23 +131037,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8332681",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Product Design Intern",
-    "category": "Other",
-    "locations": [
-      "San Francisco, Seattle, New York City"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8332681",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793923040,
-    "first_seen": 1793925192,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8332683",
     "source": "greenhouse",
     "company": "Stripe",
@@ -131029,6 +131050,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1793923063,
+    "first_seen": 1793925192,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8332681",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Product Design Intern",
+    "category": "Other",
+    "locations": [
+      "San Francisco, Seattle, New York City"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793923040,
     "first_seen": 1793925192,
     "emailed": false
   },
@@ -209397,7 +209435,7 @@
     ],
     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern-Tools/216192",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1792159776,
     "first_seen": 1792169736,
     "emailed": false
@@ -209473,7 +209511,7 @@
     ],
     "url": "https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Benefits-Analytics-Intern_JR100866",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792108800,
     "first_seen": 1792169736,
     "emailed": false
@@ -265822,23 +265860,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:jumptrading:8027923",
-    "source": "greenhouse",
-    "company": "Jump Trading",
-    "title": "Campus Python Software Engineer (Intern)",
-    "category": "Software",
-    "locations": [
-      "Hong Kong; Shanghai"
-    ],
-    "terms": [],
-    "url": "https://www.jumptrading.com/hr/job?gh_jid=8027923",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788491312,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:jumptrading:8059384",
     "source": "greenhouse",
     "company": "Jump Trading",
@@ -265856,23 +265877,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:jumptrading:8050772",
-    "source": "greenhouse",
-    "company": "Jump Trading",
-    "title": "Campus Quantitative Trader (Intern)",
-    "category": "Software",
-    "locations": [
-      "London; Amsterdam"
-    ],
-    "terms": [],
-    "url": "https://www.jumptrading.com/hr/job?gh_jid=8050772",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1783946223,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:jumptrading:8027941",
     "source": "greenhouse",
     "company": "Jump Trading",
@@ -265886,6 +265890,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1785740424,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:jumptrading:8050772",
+    "source": "greenhouse",
+    "company": "Jump Trading",
+    "title": "Campus Quantitative Trader (Intern)",
+    "category": "Software",
+    "locations": [
+      "London; Amsterdam"
+    ],
+    "terms": [],
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8050772",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1783946223,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -265924,23 +265945,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:lyft:8767723002",
-    "source": "greenhouse",
-    "company": "Lyft",
-    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-    "category": "Software",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [],
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789145225,
-    "first_seen": 1789665337,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:lyft:8796124002",
     "source": "greenhouse",
     "company": "Lyft",
@@ -265954,6 +265958,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789145227,
+    "first_seen": 1789665337,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:lyft:8767723002",
+    "source": "greenhouse",
+    "company": "Lyft",
+    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+    "category": "Software",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [],
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789145225,
     "first_seen": 1789665337,
     "emailed": true
   },
@@ -361842,7 +361863,7 @@
     ],
     "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1785276728,
     "first_seen": 1785282199,
     "emailed": true
