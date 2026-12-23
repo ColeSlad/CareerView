@@ -1,5 +1,22 @@
 [
   {
+    "uid": "oraclecloud:eeho:354950",
+    "source": "oraclecloud",
+    "company": "Oracle",
+    "title": "Oracle Volunteering Intern",
+    "category": "Software",
+    "locations": [
+      "READING, United Kingdom"
+    ],
+    "terms": [],
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354950",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1797984000,
+    "first_seen": 1798048710,
+    "emailed": false
+  },
+  {
     "uid": "pittcsc:f4345b5f-1078-4647-87bf-c64a3aff36ca",
     "source": "pittcsc",
     "company": "HERE Technologies",
@@ -457,7 +474,7 @@
     ],
     "url": "https://go.vansh.nyc/28a",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1798041376,
     "first_seen": 1798045846,
     "emailed": false
@@ -1580,7 +1597,7 @@
     ],
     "url": "https://go.vansh.nyc/27O",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797976119,
     "first_seen": 1797983904,
     "emailed": false
@@ -2259,7 +2276,7 @@
     ],
     "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168557576",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797953430,
     "first_seen": 1797968404,
     "emailed": false
@@ -25943,7 +25960,7 @@
     ],
     "url": "https://go.vansh.nyc/20D",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797284205,
     "first_seen": 1797313375,
     "emailed": true
@@ -26020,7 +26037,7 @@
     ],
     "url": "https://go.vansh.nyc/212",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797270960,
     "first_seen": 1797313375,
     "emailed": true
@@ -48368,7 +48385,7 @@
     ],
     "url": "https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application?embed=true",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796601600,
     "first_seen": 1796688244,
     "emailed": false
@@ -158030,23 +158047,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8333074",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Master's Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "San Francisco, New York City, Seattle"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377166,
-    "first_seen": 1793386205,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:stripe:8333122",
     "source": "greenhouse",
     "company": "Stripe",
@@ -158062,6 +158062,23 @@
     "date_posted": 1793377161,
     "first_seen": 1793386205,
     "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8333074",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Master's Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "San Francisco, New York City, Seattle"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377166,
+    "first_seen": 1793386205,
+    "emailed": true
   },
   {
     "uid": "greenhouse:stripe:8328662",
@@ -245040,7 +245057,7 @@
     ],
     "url": "https://caci.wd1.myworkdayjobs.com/external/job/Omaha-NE-US/Software-Engineer-Intern---Summer-2027_332776",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790640000,
     "first_seen": 1790714550,
     "emailed": true
@@ -269108,40 +269125,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:vardaspace:7824767003",
-    "source": "greenhouse",
-    "company": "Varda Space Industries",
-    "title": "Manufacturing Engineering Internship - Spring 2027",
-    "category": "Other",
-    "locations": [
-      "El Segundo, California, United States"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003?gh_jid=7824767003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1786121222,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
-    "uid": "greenhouse:vardaspace:7824814003",
-    "source": "greenhouse",
-    "company": "Varda Space Industries",
-    "title": "Site Reliability Internship - Spring 2027",
-    "category": "Software",
-    "locations": [
-      "El Segundo, California, United States"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003?gh_jid=7824814003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1786121245,
-    "first_seen": 1789665337,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:vardaspace:7824772003",
     "source": "greenhouse",
     "company": "Varda Space Industries",
@@ -275292,23 +275275,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:stripe:8130883",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Software Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "Singapore"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8130883",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788759860,
-    "first_seen": 1789514229,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8130867",
     "source": "greenhouse",
     "company": "Stripe",
@@ -275322,6 +275288,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1788215438,
+    "first_seen": 1789514229,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8130883",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Software Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "Singapore"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788759860,
     "first_seen": 1789514229,
     "emailed": false
   },
@@ -275343,23 +275326,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8130805",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Software Engineer, Intern (Summer)",
-    "category": "Software",
-    "locations": [
-      "Toronto"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8130805",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788218508,
-    "first_seen": 1789514229,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8128745",
     "source": "greenhouse",
     "company": "Stripe",
@@ -275375,6 +275341,23 @@
     "date_posted": 1788214845,
     "first_seen": 1789514229,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:stripe:8130805",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Software Engineer, Intern (Summer)",
+    "category": "Software",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788218508,
+    "first_seen": 1789514229,
+    "emailed": false
   },
   {
     "uid": "greenhouse:stripe:8097801",
@@ -295397,23 +295380,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:datadog:8114186",
-    "source": "greenhouse",
-    "company": "Datadog",
-    "title": "Software Engineering Intern",
-    "category": "Software",
-    "locations": [
-      "Paris, France"
-    ],
-    "terms": [],
-    "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788876406,
-    "first_seen": 1788877835,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:datadog:8114161",
     "source": "greenhouse",
     "company": "Datadog",
@@ -295427,6 +295393,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1788876269,
+    "first_seen": 1788877835,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:datadog:8114186",
+    "source": "greenhouse",
+    "company": "Datadog",
+    "title": "Software Engineering Intern",
+    "category": "Software",
+    "locations": [
+      "Paris, France"
+    ],
+    "terms": [],
+    "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788876406,
     "first_seen": 1788877835,
     "emailed": false
   },
