@@ -1,5 +1,81 @@
 [
   {
+    "uid": "simplify:810e50c9-00ba-458d-bdb0-89ae72adc9f9",
+    "source": "simplify",
+    "company": "TikTok",
+    "title": "Research Scientist Intern - TikTok Recommendation, Nextgen LLM",
+    "category": "AI/ML/Data",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://lifeattiktok.com/search/7633668061979543813",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1781503904,
+    "first_seen": 1798177519,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:fccdc489-237c-452f-8e3a-9a578237801b",
+    "source": "simplify",
+    "company": "American Trim",
+    "title": "Artificial Intelligence Co-op",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Sidney, OH"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798164248,
+    "first_seen": 1798177519,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:a21ef6ca-cf2b-4e1e-839f-356225aecd9e",
+    "source": "simplify",
+    "company": "Airborne Maintenance and Engineering Services",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Wilmington, OH"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798165805,
+    "first_seen": 1798177519,
+    "emailed": true
+  },
+  {
+    "uid": "simplify:89c3ba5b-5207-46cc-a161-69b394346277",
+    "source": "simplify",
+    "company": "Grande Cheese Company",
+    "title": "Sales Analytics Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Fond du Lac, WI"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798167748,
+    "first_seen": 1798177519,
+    "emailed": false
+  },
+  {
     "uid": "simplify:9783a586-4c07-4968-855a-e85f8446064c",
     "source": "simplify",
     "company": "Type One Energy",
@@ -5103,7 +5179,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797976675,
     "first_seen": 1797983904,
     "emailed": true
@@ -40864,7 +40940,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796947248,
     "first_seen": 1796961356,
     "emailed": false
@@ -49312,7 +49388,7 @@
     ],
     "url": "https://synopsys.avature.net/careers/JobDetail/19985",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796773324,
     "first_seen": 1796777393,
     "emailed": true
@@ -75502,7 +75578,7 @@
     ],
     "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Investment-Management-Fintech-Strategies--IMFS--Internship_183331",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1796083200,
     "first_seen": 1796187725,
     "emailed": false
@@ -161729,23 +161805,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8328664",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "PhD Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "Toronto"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8328664",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377164,
-    "first_seen": 1793386205,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8328662",
     "source": "greenhouse",
     "company": "Stripe",
@@ -161761,6 +161820,23 @@
     "date_posted": 1793377168,
     "first_seen": 1793386205,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:stripe:8328664",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "PhD Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377164,
+    "first_seen": 1793386205,
+    "emailed": false
   },
   {
     "uid": "lever:cfsenergy:faa295da-2f67-41af-88aa-516f118e38e3",
@@ -259529,7 +259605,7 @@
     ],
     "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790029561,
     "first_seen": 1790052231,
     "emailed": true
@@ -278857,23 +278933,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8128745",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "Software Engineer, Intern (Summer)",
-    "category": "Software",
-    "locations": [
-      "San Francisco, Seattle, New York City"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8128745",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788214845,
-    "first_seen": 1789514229,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:stripe:8130805",
     "source": "greenhouse",
     "company": "Stripe",
@@ -278889,6 +278948,23 @@
     "date_posted": 1788218508,
     "first_seen": 1789514229,
     "emailed": false
+  },
+  {
+    "uid": "greenhouse:stripe:8128745",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "Software Engineer, Intern (Summer)",
+    "category": "Software",
+    "locations": [
+      "San Francisco, Seattle, New York City"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788214845,
+    "first_seen": 1789514229,
+    "emailed": true
   },
   {
     "uid": "greenhouse:stripe:8097801",
