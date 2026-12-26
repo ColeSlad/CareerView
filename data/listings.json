@@ -17300,6 +17300,25 @@
     "emailed": true
   },
   {
+    "uid": "vanshb03:6ce9745d-b11a-49e4-a02e-eee848e7580b",
+    "source": "vanshb03",
+    "company": "Atlas Oil",
+    "title": "AI Projects Intern",
+    "category": "Software",
+    "locations": [
+      "Houston, TX"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/25X",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797635973,
+    "first_seen": 1797702613,
+    "emailed": true
+  },
+  {
     "uid": "pittcsc:85c7ef68-e176-469b-920b-6d6e0dfda0e3",
     "source": "pittcsc",
     "company": "TikTok",
@@ -17486,25 +17505,6 @@
     "sponsorship": "Does Not Offer Sponsorship",
     "active": true,
     "date_posted": 1797632483,
-    "first_seen": 1797702613,
-    "emailed": true
-  },
-  {
-    "uid": "vanshb03:6ce9745d-b11a-49e4-a02e-eee848e7580b",
-    "source": "vanshb03",
-    "company": "Atlas Oil",
-    "title": "AI Projects Intern",
-    "category": "Software",
-    "locations": [
-      "Houston, TX"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "url": "https://go.vansh.nyc/25X",
-    "sponsorship": "Other",
-    "active": true,
-    "date_posted": 1797635973,
     "first_seen": 1797702613,
     "emailed": true
   },
@@ -133610,7 +133610,7 @@
     ],
     "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794248995,
     "first_seen": 1794269460,
     "emailed": true
