@@ -1,5 +1,45 @@
 [
   {
+    "uid": "simplify:3afb9160-cbc1-43f7-9a4c-8c7fa7c8c6ee",
+    "source": "simplify",
+    "company": "Cuyahoga Community College",
+    "title": "Computer Science Intern",
+    "category": "Software",
+    "locations": [
+      "Parma, OH"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798329140,
+    "first_seen": 1798330123,
+    "emailed": true
+  },
+  {
+    "uid": "simplify:571e087e-716f-4487-bf9f-c09142157347",
+    "source": "simplify",
+    "company": "ACS Technologies",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Florence, SC",
+      "South Carolina",
+      "Greenville, SC"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798328532,
+    "first_seen": 1798330123,
+    "emailed": true
+  },
+  {
     "uid": "pittcsc:afe35cef-79bd-4ab2-9d44-18b7a126190f",
     "source": "pittcsc",
     "company": "Hitachi",
@@ -272649,7 +272689,7 @@
     ],
     "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790029561,
     "first_seen": 1790052231,
     "emailed": true
