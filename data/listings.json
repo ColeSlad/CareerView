@@ -1,5 +1,81 @@
 [
   {
+    "uid": "simplify:e96a0815-5419-44ea-aecf-9c36ab5f5ac6",
+    "source": "simplify",
+    "company": "Genentech",
+    "title": "Public Affairs & Access: Evidence for Access Intern - Technical Institute",
+    "category": "AI/ML/Data",
+    "locations": [
+      "South SF"
+    ],
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798502400,
+    "first_seen": 1798595945,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:aa7b0a07-5766-463b-ac3f-4d6cc2eba1cf",
+    "source": "simplify",
+    "company": "ENGIE",
+    "title": "Utility Performance Engineer Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Iowa City, IA"
+    ],
+    "terms": [
+      "Winter 2027"
+    ],
+    "url": "https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798588801,
+    "first_seen": 1798595945,
+    "emailed": false
+  },
+  {
+    "uid": "simplify:93c391b7-a30b-4d2c-a2eb-6e6f6ec9a998",
+    "source": "simplify",
+    "company": "L3Harris Technologies",
+    "title": "Software Engineering Intern",
+    "category": "Hardware",
+    "locations": [
+      "Lynchburg, VA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798588767,
+    "first_seen": 1798595945,
+    "emailed": false
+  },
+  {
+    "uid": "vanshb03:42fc7d65-de37-42d6-9ffe-84e9c1e2d5d6",
+    "source": "vanshb03",
+    "company": "Takeda",
+    "title": "AI/ML for Drug Discovery Intern",
+    "category": "Software",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/2cT",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798502400,
+    "first_seen": 1798595945,
+    "emailed": true
+  },
+  {
     "uid": "simplify:fe95613c-1e1a-496e-83b3-fd9f7fae2de6",
     "source": "simplify",
     "company": "Loop",
@@ -287885,23 +287961,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7990272003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Systems Engineering Intern Summer 2027",
-    "category": "Software",
-    "locations": [
-      "Chantilly, VA"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789678706,
-    "first_seen": 1789680805,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:rocketlab:7990270003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -287915,6 +287974,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789678770,
+    "first_seen": 1789680805,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:rocketlab:7990272003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Systems Engineering Intern Summer 2027",
+    "category": "Software",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789678706,
     "first_seen": 1789680805,
     "emailed": true
   },
@@ -291580,23 +291656,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:lyft:8767723002",
-    "source": "greenhouse",
-    "company": "Lyft",
-    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-    "category": "Software",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "terms": [],
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789145225,
-    "first_seen": 1789665337,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:lyft:8796124002",
     "source": "greenhouse",
     "company": "Lyft",
@@ -291610,6 +291669,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789145227,
+    "first_seen": 1789665337,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:lyft:8767723002",
+    "source": "greenhouse",
+    "company": "Lyft",
+    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+    "category": "Software",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "terms": [],
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789145225,
     "first_seen": 1789665337,
     "emailed": true
   },
@@ -292553,7 +292629,7 @@
     "uid": "lever:hermeus:60b5d40a-1065-4bd2-8c72-6b2fb69d4761",
     "source": "lever",
     "company": "Hermeus",
-    "title": "Structures/Mechanical Engineering Intern - Spring/Fall 2027",
+    "title": "Structures/Mechanical Engineering Intern - Fall 2027",
     "category": "Other",
     "locations": [
       "Atlanta, GA"
@@ -292570,7 +292646,7 @@
     "uid": "lever:hermeus:643fd7b7-9015-43a1-aa2b-a54f117b403c",
     "source": "lever",
     "company": "Hermeus",
-    "title": "Subsystem Test Engineering Intern - Spring/Summer 2027",
+    "title": "Subsystem Test Engineering Intern - Summer 2027",
     "category": "Software",
     "locations": [
       "Atlanta, GA",
