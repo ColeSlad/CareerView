@@ -1,5 +1,22 @@
 [
   {
+    "uid": "greenhouse:muonspace:5341005007",
+    "source": "greenhouse",
+    "company": "Muon Space",
+    "title": "Product Management Intern-Information Systems (Summer 2027)",
+    "category": "Other",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5341005007",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1798652524,
+    "first_seen": 1798652871,
+    "emailed": false
+  },
+  {
     "uid": "pittcsc:1617e051-6d90-4a0d-af22-f4d8d4daa852",
     "source": "pittcsc",
     "company": "Gordon Food Service",
@@ -226,6 +243,25 @@
     "date_posted": 1798626989,
     "first_seen": 1798648105,
     "emailed": false
+  },
+  {
+    "uid": "vanshb03:94dd8f86-06b7-4765-b661-db49e75a45df",
+    "source": "vanshb03",
+    "company": "Green Bay Packaging",
+    "title": "Data Analytics Intern",
+    "category": "Software",
+    "locations": [
+      "Green Bay, WI"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/2d6",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798643240,
+    "first_seen": 1798648105,
+    "emailed": true
   },
   {
     "uid": "pittcsc:c57431e5-6a03-4a75-8abc-b4453ad8f5b1",
@@ -528,25 +564,6 @@
     "sponsorship": "Other",
     "active": true,
     "date_posted": 1798626990,
-    "first_seen": 1798648105,
-    "emailed": true
-  },
-  {
-    "uid": "vanshb03:94dd8f86-06b7-4765-b661-db49e75a45df",
-    "source": "vanshb03",
-    "company": "Green Bay Packaging",
-    "title": "Data Analytics Intern",
-    "category": "Software",
-    "locations": [
-      "Green Bay, WI"
-    ],
-    "terms": [
-      "Summer"
-    ],
-    "url": "https://go.vansh.nyc/2d6",
-    "sponsorship": "Other",
-    "active": true,
-    "date_posted": 1798643240,
     "first_seen": 1798648105,
     "emailed": true
   },
@@ -64129,23 +64146,6 @@
     "emailed": true
   },
   {
-    "uid": "greenhouse:asana:8443370",
-    "source": "greenhouse",
-    "company": "Asana",
-    "title": "Software Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "Vancouver, BC"
-    ],
-    "terms": [],
-    "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1796934291,
-    "first_seen": 1796945126,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:asana:8443383",
     "source": "greenhouse",
     "company": "Asana",
@@ -64159,6 +64159,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1796934287,
+    "first_seen": 1796945126,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:asana:8443370",
+    "source": "greenhouse",
+    "company": "Asana",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Vancouver, BC"
+    ],
+    "terms": [],
+    "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1796934291,
     "first_seen": 1796945126,
     "emailed": false
   },
@@ -118267,7 +118284,7 @@
     ],
     "url": "https://recruiting.ultipro.com/FIR1024FRME/JobBoard/d8ba2a8e-910f-42cf-9614-28c6f0ccdee4/OpportunityDetail?opportunityId=affbbaee-6ee2-45f7-a52b-7accf4458029",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1795216887,
     "first_seen": 1795220357,
     "emailed": false
@@ -133660,7 +133677,7 @@
     ],
     "url": "https://huaweicanada.recruitee.com/o/co-op-engineer-compiler-7",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1781539148,
     "first_seen": 1794556211,
     "emailed": false
@@ -153600,7 +153617,7 @@
     ],
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097-1",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1793923200,
     "first_seen": 1794013759,
     "emailed": false
@@ -280018,7 +280035,7 @@
     ],
     "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790029561,
     "first_seen": 1790052231,
     "emailed": true
@@ -288804,23 +288821,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7990272003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Systems Engineering Intern Summer 2027",
-    "category": "Software",
-    "locations": [
-      "Chantilly, VA"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789678706,
-    "first_seen": 1789680805,
-    "emailed": true
-  },
-  {
     "uid": "greenhouse:rocketlab:7990270003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -288834,6 +288834,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789678770,
+    "first_seen": 1789680805,
+    "emailed": true
+  },
+  {
+    "uid": "greenhouse:rocketlab:7990272003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Systems Engineering Intern Summer 2027",
+    "category": "Software",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789678706,
     "first_seen": 1789680805,
     "emailed": true
   },
@@ -292822,23 +292839,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:rocketlab:7984564003",
-    "source": "greenhouse",
-    "company": "Rocket Lab Corporation",
-    "title": "Manufacturing Engineering Intern Summer 2027",
-    "category": "Other",
-    "locations": [
-      "Long Beach, CA"
-    ],
-    "terms": [],
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1789585356,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:rocketlab:7988835003",
     "source": "greenhouse",
     "company": "Rocket Lab Corporation",
@@ -292852,6 +292852,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1789591304,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:rocketlab:7984564003",
+    "source": "greenhouse",
+    "company": "Rocket Lab Corporation",
+    "title": "Manufacturing Engineering Intern Summer 2027",
+    "category": "Other",
+    "locations": [
+      "Long Beach, CA"
+    ],
+    "terms": [],
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1789585356,
     "first_seen": 1789665337,
     "emailed": false
   },
@@ -306222,19 +306239,21 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:dvtrading:4733138005",
-    "source": "greenhouse",
+    "uid": "simplify:b1d0db5d-2ecc-4ad8-8fdd-ad33cabd3059",
+    "source": "simplify",
     "company": "DV Trading",
-    "title": "Software Developer Intern - Summer 2027 (DV Equities)",
+    "title": "Software Developer Intern",
     "category": "Software",
     "locations": [
-      "New York"
+      "NYC"
     ],
-    "terms": [],
+    "terms": [
+      "Summer 2027"
+    ],
     "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733138005",
-    "sponsorship": null,
+    "sponsorship": "Other",
     "active": true,
-    "date_posted": 1789138109,
+    "date_posted": 1789165753,
     "first_seen": 1789169832,
     "emailed": true
   },
@@ -306335,19 +306354,21 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:dvtrading:4733133005",
-    "source": "greenhouse",
+    "uid": "simplify:6bce32c0-e1f5-4a9e-aa1c-6627186af48b",
+    "source": "simplify",
     "company": "DV Trading",
-    "title": "Quantitative Research Intern - Summer 2027 (DV Equities)",
-    "category": "Software",
+    "title": "Quantitative Research Intern - DV Equities",
+    "category": "Quant",
     "locations": [
-      "New York"
+      "NYC"
     ],
-    "terms": [],
+    "terms": [
+      "Summer 2027"
+    ],
     "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733133005",
-    "sponsorship": null,
+    "sponsorship": "Other",
     "active": true,
-    "date_posted": 1789137934,
+    "date_posted": 1789165752,
     "first_seen": 1789169832,
     "emailed": true
   },
@@ -306409,19 +306430,21 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:dvtrading:4702083005",
-    "source": "greenhouse",
+    "uid": "simplify:4a95ac52-7825-4a68-a0be-ce8dd225c94e",
+    "source": "simplify",
     "company": "DV Trading",
-    "title": "Quantitative Trading Intern - Summer 2027 (DV Equities)",
-    "category": "Software",
+    "title": "Quantitative Trading Intern - DV Equities",
+    "category": "Quant",
     "locations": [
-      "New York"
+      "NYC"
     ],
-    "terms": [],
+    "terms": [
+      "Summer 2027"
+    ],
     "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4702083005",
-    "sponsorship": null,
+    "sponsorship": "Other",
     "active": true,
-    "date_posted": 1789137514,
+    "date_posted": 1789165752,
     "first_seen": 1789169832,
     "emailed": true
   },
@@ -319281,23 +319304,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:datadog:8114186",
-    "source": "greenhouse",
-    "company": "Datadog",
-    "title": "Software Engineering Intern",
-    "category": "Software",
-    "locations": [
-      "Paris, France"
-    ],
-    "terms": [],
-    "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1788876406,
-    "first_seen": 1788877835,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:datadog:8114161",
     "source": "greenhouse",
     "company": "Datadog",
@@ -319311,6 +319317,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1788876269,
+    "first_seen": 1788877835,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:datadog:8114186",
+    "source": "greenhouse",
+    "company": "Datadog",
+    "title": "Software Engineering Intern",
+    "category": "Software",
+    "locations": [
+      "Paris, France"
+    ],
+    "terms": [],
+    "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1788876406,
     "first_seen": 1788877835,
     "emailed": false
   },
