@@ -22146,7 +22146,7 @@
     ],
     "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1798213265,
     "first_seen": 1798217591,
     "emailed": true
@@ -66699,23 +66699,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:asana:8443434",
-    "source": "greenhouse",
-    "company": "Asana",
-    "title": "Software Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "Reykjav\u00edk"
-    ],
-    "terms": [],
-    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1796934281,
-    "first_seen": 1796945126,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:asana:8443383",
     "source": "greenhouse",
     "company": "Asana",
@@ -66729,6 +66712,23 @@
     "sponsorship": null,
     "active": true,
     "date_posted": 1796934287,
+    "first_seen": 1796945126,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:asana:8443434",
+    "source": "greenhouse",
+    "company": "Asana",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Reykjav\u00edk"
+    ],
+    "terms": [],
+    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1796934281,
     "first_seen": 1796945126,
     "emailed": false
   },
@@ -108643,7 +108643,7 @@
     ],
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794873600,
     "first_seen": 1795830808,
     "emailed": true
@@ -108721,7 +108721,7 @@
     ],
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1794960000,
     "first_seen": 1795830808,
     "emailed": false
@@ -184851,23 +184851,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:stripe:8328664",
-    "source": "greenhouse",
-    "company": "Stripe",
-    "title": "PhD Machine Learning Engineer, Intern",
-    "category": "Software",
-    "locations": [
-      "Toronto"
-    ],
-    "terms": [],
-    "url": "https://stripe.com/jobs/search?gh_jid=8328664",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1793377164,
-    "first_seen": 1793386205,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:stripe:8328662",
     "source": "greenhouse",
     "company": "Stripe",
@@ -184883,6 +184866,23 @@
     "date_posted": 1793377168,
     "first_seen": 1793386205,
     "emailed": true
+  },
+  {
+    "uid": "greenhouse:stripe:8328664",
+    "source": "greenhouse",
+    "company": "Stripe",
+    "title": "PhD Machine Learning Engineer, Intern",
+    "category": "Software",
+    "locations": [
+      "Toronto"
+    ],
+    "terms": [],
+    "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1793377164,
+    "first_seen": 1793386205,
+    "emailed": false
   },
   {
     "uid": "lever:veeva:c6d6b813-d235-4bee-a1bb-54390232152e",
@@ -222940,7 +222940,7 @@
     ],
     "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792627200,
     "first_seen": 1792717291,
     "emailed": true
@@ -294622,23 +294622,6 @@
     "emailed": false
   },
   {
-    "uid": "greenhouse:epicgames:6138134004",
-    "source": "greenhouse",
-    "company": "Epic Games",
-    "title": "Machine Learning Intern",
-    "category": "Software",
-    "locations": [
-      "BLANK,BLANK,Multiple Locations"
-    ],
-    "terms": [],
-    "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
-    "sponsorship": null,
-    "active": true,
-    "date_posted": 1786119174,
-    "first_seen": 1789665337,
-    "emailed": false
-  },
-  {
     "uid": "greenhouse:epicgames:5708589004",
     "source": "greenhouse",
     "company": "Epic Games",
@@ -294649,6 +294632,23 @@
     ],
     "terms": [],
     "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
+    "sponsorship": null,
+    "active": true,
+    "date_posted": 1786119174,
+    "first_seen": 1789665337,
+    "emailed": false
+  },
+  {
+    "uid": "greenhouse:epicgames:6138134004",
+    "source": "greenhouse",
+    "company": "Epic Games",
+    "title": "Machine Learning Intern",
+    "category": "Software",
+    "locations": [
+      "BLANK,BLANK,Multiple Locations"
+    ],
+    "terms": [],
+    "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
     "sponsorship": null,
     "active": true,
     "date_posted": 1786119174,
@@ -317752,7 +317752,7 @@
     ],
     "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32262",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788963395,
     "first_seen": 1788965119,
     "emailed": false
@@ -317927,7 +317927,7 @@
     ],
     "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32382",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1788963398,
     "first_seen": 1788965119,
     "emailed": true
