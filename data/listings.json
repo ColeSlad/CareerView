@@ -1,5 +1,123 @@
 [
   {
+    "uid": "simplify:6ad29600-4b23-4ec1-9c26-8a41dbc7b90e",
+    "source": "simplify",
+    "company": "Stuller",
+    "title": "Design Technologist Intern",
+    "category": "Software",
+    "locations": [
+      "Lafayette, LA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798762376,
+    "first_seen": 1798769548,
+    "emailed": true
+  },
+  {
+    "uid": "simplify:f5bb4d30-a840-4cc8-8446-13cb80d6d91d",
+    "source": "simplify",
+    "company": "City of Seattle",
+    "title": "Data Analyst Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://www.governmentjobs.com/careers/seattle/jobs/5589660-0",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1797926400,
+    "first_seen": 1798769548,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:010d4c32-fa2d-4b62-8c40-3d8039798011",
+    "source": "pittcsc",
+    "company": "Leidos",
+    "title": "Full Stack Development Intern",
+    "category": "Software",
+    "locations": [
+      "Orlando, FL"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Orlando-FL/Full-Stack-Development-Intern_R-00182542",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1778029697,
+    "first_seen": 1798769548,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:fd5a8521-4005-4532-8abf-fbe39bd79e6e",
+    "source": "pittcsc",
+    "company": "Leidos",
+    "title": "Junior Cyber Electromagnetic Activities Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "Stillwater, OK",
+      "Edmond, OK",
+      "Oklahoma City, OK",
+      "Lawton, OK",
+      "Norman, OK"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Junior-CEMA-Software-Engineer-Intern_R-00182554",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1778029696,
+    "first_seen": 1798769548,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:841512a1-c8d5-4de1-82ab-6d5025bacc53",
+    "source": "pittcsc",
+    "company": "Royal Bank of Canada",
+    "title": "Capital Markets Intern - Global Equities - Fall Sales & Trading Analyst",
+    "category": "Quant",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "terms": [
+      "Fall 2026"
+    ],
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Capital-Markets--Global-Equities--Fall-Sales---Trading-Analyst--4-Months-_R-0000171251",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1778029712,
+    "first_seen": 1798769548,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:66357c67-5998-4524-8bd2-55280de56b1a",
+    "source": "pittcsc",
+    "company": "Mercury Insurance",
+    "title": "Marketing Data Analyst Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://careers-mercuryinsurance.icims.com/jobs/6417/job?mobile=true&needsRedirect=false",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1778029552,
+    "first_seen": 1798769548,
+    "emailed": false
+  },
+  {
     "uid": "pittcsc:b8c2bb33-dd95-4e73-8662-5eb55ca38231",
     "source": "pittcsc",
     "company": "Premier",
@@ -32788,7 +32906,7 @@
     ],
     "url": "https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Software-Engineer-BH23-6BU/1376915557/?ats=successfactors",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797897447,
     "first_seen": 1797902273,
     "emailed": false
@@ -32845,7 +32963,7 @@
     ],
     "url": "https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Data-Analytics-Engineer-BH23-6BU/1376915157/?ats=successfactors",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1797897448,
     "first_seen": 1797902273,
     "emailed": false
@@ -84292,25 +84410,6 @@
     "emailed": false
   },
   {
-    "uid": "pittcsc:2d5e2f1f-10d4-4f00-b3cb-a04b6b824d05",
-    "source": "pittcsc",
-    "company": "AAA Club Alliance",
-    "title": "Data Engineer Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Newport Beach, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Data-Engineer-Intern_JR202635866",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1775685938,
-    "first_seen": 1796424318,
-    "emailed": false
-  },
-  {
     "uid": "pittcsc:d73b1e38-392a-4a2f-8a4d-ce5dd9e8f8d7",
     "source": "pittcsc",
     "company": "Al Warren Oil Company",
@@ -85166,6 +85265,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1775686070,
+    "first_seen": 1796424318,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:2d5e2f1f-10d4-4f00-b3cb-a04b6b824d05",
+    "source": "pittcsc",
+    "company": "AAA Club Alliance",
+    "title": "Data Engineer Intern",
+    "category": "AI/ML/Data",
+    "locations": [
+      "Newport Beach, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Data-Engineer-Intern_JR202635866",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1775685938,
     "first_seen": 1796424318,
     "emailed": false
   },
@@ -216980,7 +217098,7 @@
     ],
     "url": "https://go.vansh.nyc/hq",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792713600,
     "first_seen": 1792820575,
     "emailed": true
@@ -353759,26 +353877,6 @@
     "emailed": true
   },
   {
-    "uid": "simplify:2b1522e6-dea2-45f4-ad2e-0ffa0f132863",
-    "source": "simplify",
-    "company": "Skydio",
-    "title": "Software Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "terms": [
-      "Fall 2026",
-      "Winter 2027"
-    ],
-    "url": "https://jobs.ashbyhq.com/skydio/f6320e9b-4eed-408d-8d37-d509fb0406ee/application",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1778029702,
-    "first_seen": 1788130939,
-    "emailed": false
-  },
-  {
     "uid": "simplify:44dc6bbf-bf67-45ed-bd4f-36102982e97a",
     "source": "simplify",
     "company": "Metropolitan Transportation Authority",
@@ -355194,6 +355292,26 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1777933226,
+    "first_seen": 1788130939,
+    "emailed": false
+  },
+  {
+    "uid": "pittcsc:2b1522e6-dea2-45f4-ad2e-0ffa0f132863",
+    "source": "pittcsc",
+    "company": "Skydio",
+    "title": "Software Engineer Intern",
+    "category": "Software",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "terms": [
+      "Fall 2026",
+      "Winter 2027"
+    ],
+    "url": "https://jobs.ashbyhq.com/skydio/f6320e9b-4eed-408d-8d37-d509fb0406ee/application",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1778029702,
     "first_seen": 1788130939,
     "emailed": false
   },
@@ -404748,124 +404866,6 @@
     "emailed": false
   },
   {
-    "uid": "simplify:010d4c32-fa2d-4b62-8c40-3d8039798011",
-    "source": "simplify",
-    "company": "Leidos",
-    "title": "Full Stack Development Intern",
-    "category": "Software",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Orlando-FL/Full-Stack-Development-Intern_R-00182542",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1778029697,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:fd5a8521-4005-4532-8abf-fbe39bd79e6e",
-    "source": "simplify",
-    "company": "Leidos",
-    "title": "Junior Cyber Electromagnetic Activities Software Engineer Intern",
-    "category": "Software",
-    "locations": [
-      "Stillwater, OK",
-      "Edmond, OK",
-      "Oklahoma City, OK",
-      "Lawton, OK",
-      "Norman, OK"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Junior-CEMA-Software-Engineer-Intern_R-00182554",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1778029696,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:841512a1-c8d5-4de1-82ab-6d5025bacc53",
-    "source": "simplify",
-    "company": "Royal Bank of Canada",
-    "title": "Capital Markets Intern - Global Equities - Fall Sales & Trading Analyst",
-    "category": "Quant",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "terms": [
-      "Fall 2026"
-    ],
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Capital-Markets--Global-Equities--Fall-Sales---Trading-Analyst--4-Months-_R-0000171251",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1778029712,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:586c78f1-b914-4638-bb73-ad7e0060772e",
-    "source": "simplify",
-    "company": "Tubi",
-    "title": "Marketing AI Analytics Coordinator Intern",
-    "category": "Software",
-    "locations": [
-      "SF"
-    ],
-    "terms": [
-      "N/A"
-    ],
-    "url": "https://job-boards.greenhouse.io/tubitv/jobs/7875720",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1778029814,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:66a0eb9c-5ff8-4599-b202-dad5751182ee",
-    "source": "simplify",
-    "company": "SK hynix",
-    "title": "Hardware/Software Engineer Intern",
-    "category": "Hardware",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5211162008",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1778029834,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
-    "uid": "simplify:66357c67-5998-4524-8bd2-55280de56b1a",
-    "source": "simplify",
-    "company": "Mercury Insurance",
-    "title": "Marketing Data Analyst Intern",
-    "category": "AI/ML/Data",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://careers-mercuryinsurance.icims.com/jobs/6417/job?mobile=true&needsRedirect=false",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1778029552,
-    "first_seen": 1784003708,
-    "emailed": true
-  },
-  {
     "uid": "simplify:4ee73191-7ff9-4ce8-8b64-486237017f92",
     "source": "simplify",
     "company": "AAA Club Alliance",
@@ -452130,6 +452130,44 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1778019029,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:586c78f1-b914-4638-bb73-ad7e0060772e",
+    "source": "pittcsc",
+    "company": "Tubi",
+    "title": "Marketing AI Analytics Coordinator Intern",
+    "category": "Software",
+    "locations": [
+      "SF"
+    ],
+    "terms": [
+      "N/A"
+    ],
+    "url": "https://job-boards.greenhouse.io/tubitv/jobs/7875720",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1778029814,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:66a0eb9c-5ff8-4599-b202-dad5751182ee",
+    "source": "pittcsc",
+    "company": "SK hynix",
+    "title": "Hardware/Software Engineer Intern",
+    "category": "Hardware",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5211162008",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1778029834,
     "first_seen": 1784003708,
     "emailed": true
   },
