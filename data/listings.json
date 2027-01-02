@@ -1,5 +1,24 @@
 [
   {
+    "uid": "vanshb03:505e1b07-6f5f-4672-be59-d36ae0b7875b",
+    "source": "vanshb03",
+    "company": "Textron",
+    "title": "Data Analyst Intern, Sales",
+    "category": "Software",
+    "locations": [
+      "Wichita, KS"
+    ],
+    "terms": [
+      "Summer"
+    ],
+    "url": "https://go.vansh.nyc/2ed",
+    "sponsorship": "Other",
+    "active": true,
+    "date_posted": 1798783200,
+    "first_seen": 1798888664,
+    "emailed": true
+  },
+  {
     "uid": "pittcsc:737289a9-12b7-44e6-8943-670d8b56be8f",
     "source": "pittcsc",
     "company": "Comcast",
@@ -12712,7 +12731,7 @@
     ],
     "url": "https://go.vansh.nyc/2be",
     "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
+    "active": false,
     "date_posted": 1798185600,
     "first_seen": 1798397843,
     "emailed": true
@@ -16669,7 +16688,7 @@
     ],
     "url": "https://go.vansh.nyc/2ac",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1798280607,
     "first_seen": 1798297151,
     "emailed": true
@@ -17185,7 +17204,7 @@
     ],
     "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1798280606,
     "first_seen": 1798289431,
     "emailed": false
@@ -217759,7 +217778,7 @@
     ],
     "url": "https://go.vansh.nyc/hG",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1792793407,
     "first_seen": 1792922181,
     "emailed": true
@@ -223528,7 +223547,7 @@
     ],
     "url": "https://lifeattiktok.com/search/7684612598114240821",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1789398639,
     "first_seen": 1792762643,
     "emailed": false
@@ -279016,7 +279035,7 @@
     ],
     "url": "https://careers.acuityinc.com/job/Brossard-Stagiaire-d%C3%A9veloppement-mat%C3%A9riel-(hardware)-Qu%C3%A9b-J4Y-0C4/1433678100/?ats=successfactors",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1790287974,
     "first_seen": 1790292815,
     "emailed": false
@@ -285419,7 +285438,7 @@
     ],
     "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
     "sponsorship": "Other",
-    "active": false,
+    "active": true,
     "date_posted": 1790029561,
     "first_seen": 1790052231,
     "emailed": true
@@ -389080,7 +389099,7 @@
     ],
     "url": "https://lifeattiktok.com/search/7668582086899763461",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1785737700,
     "first_seen": 1785742708,
     "emailed": true
@@ -406270,25 +406289,6 @@
     "date_posted": 1784020124,
     "first_seen": 1784026751,
     "emailed": false
-  },
-  {
-    "uid": "simplify:13b36132-b9cb-42d8-bc06-e610c7b94edc",
-    "source": "simplify",
-    "company": "Endpoint Clinical",
-    "title": "AI Intern",
-    "category": "Software",
-    "locations": [
-      "Remote in USA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "url": "https://jobs.lever.co/endpointclinical/d8e94671-b722-4bd9-94a6-c0f27008acbf/apply",
-    "sponsorship": "Other",
-    "active": false,
-    "date_posted": 1778144595,
-    "first_seen": 1784003708,
-    "emailed": true
   },
   {
     "uid": "simplify:2319a8e1-d5d6-4141-a974-fe48b736704d",
@@ -435969,7 +435969,7 @@
     ],
     "url": "https://jobs.ashbyhq.com/hiverge/ea6edea4-5216-4cdc-b368-909ba91c78a3/application",
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "date_posted": 1782310149,
     "first_seen": 1784003708,
     "emailed": true
@@ -452318,6 +452318,25 @@
     "sponsorship": "Other",
     "active": false,
     "date_posted": 1778105268,
+    "first_seen": 1784003708,
+    "emailed": true
+  },
+  {
+    "uid": "pittcsc:13b36132-b9cb-42d8-bc06-e610c7b94edc",
+    "source": "pittcsc",
+    "company": "Endpoint Clinical",
+    "title": "AI Intern",
+    "category": "Software",
+    "locations": [
+      "Remote in USA"
+    ],
+    "terms": [
+      "Summer 2026"
+    ],
+    "url": "https://jobs.lever.co/endpointclinical/d8e94671-b722-4bd9-94a6-c0f27008acbf/apply",
+    "sponsorship": "Other",
+    "active": false,
+    "date_posted": 1778144595,
     "first_seen": 1784003708,
     "emailed": true
   },
